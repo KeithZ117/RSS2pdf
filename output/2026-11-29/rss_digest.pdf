@@ -1,0 +1,436 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4654 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-11-29 16:22:43) Tj
+T*
+() Tj
+T*
+(1. Code-driven AI illustrations are more useful than images from dedicated image models) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-11-28T17:45:40+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) Tj
+T*
+(An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to) Tj
+T*
+(be much better at visual reasoning and creative "design" than their predecessors. If you ask) Tj
+T*
+(these text-output models to create a 2D image \(or a 3D model, as discussed here previously \),) Tj
+T*
+(you're very likely to get a useful result, and you may even get one that's aesthetically) Tj
+T*
+(impressive. Most importantly, because these images are defined using code you \(or the model\)) Tj
+T*
+(can make further edits to them without any of the weirdness that comes from iterating with a) Tj
+T*
+(text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some) Tj
+T*
+(buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the) Tj
+T*
+(prompt: Create an SVG poster promoting the Kakapo recovery project, research details first,) Tj
+T*
+(make the poster look really cool and give it a 1970s graphic design It took some iteration,) Tj
+T*
+(partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes) Tj
+T*
+(without assistance. Make the kakapo a bit more realistic, especially the face \(image search for) Tj
+T*
+(references\) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2],...) Tj
+T*
+() Tj
+T*
+(2. datasette-charts-pie 0.1a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-11-28T06:28:23+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) Tj
+T*
+(Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out) Tj
+T*
+(of datasette-charts - but then I needed to build a plugin to exercise the ability to add new) Tj
+T*
+(chart types... and here we are! Here are live demos \(in Datasette Lite\) of Pie , Donut ,) Tj
+T*
+(Sunburst , Rose . Tags: datasette-charts , datasette , visualization) Tj
+T*
+() Tj
+T*
+(3. Just pick the smarter model) Tj
+T*
+(Source: seangoedecke.com RSS feed | Published: Sun, 29 Nov 2026 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/just-pick-the-smarter-model/) Tj
+T*
+(Every time a new model comes out, the same group of people say something like ?I don?t see the) Tj
+T*
+(point, existing models 1 are already smart enough for any task you might want.? Choosing the) Tj
+T*
+(smallest possible model for the task is sometimes seen as a core AI skill. I think all this is) Tj
+T*
+(nonsense. In almost 2 all cases, you should just pick the smartest model you can afford. More) Tj
+T*
+(expensive models are often cheaper. There are two ways you can solve a problem: you can) Tj
+T*
+(painstakingly grind away at it over time, or you can just see the answer immediately. When you) Tj
+T*
+(pay for a model, you pay per-token, not per-solution. Very smart models may be five times as) Tj
+T*
+(expensive, but if they can solve your problems in one-tenth of the tokens 3 , they end up being) Tj
+T*
+(twice as cost-efficient. You don?t know what problems you really have. Real world problems are) Tj
+T*
+(really hard because reality has a surprising amount of detail . You might think your problem is) Tj
+T*
+(?when a user tries to sign up, sometimes they hit a bug?, but usually this problem conceals a) Tj
+T*
+(mountain of other problems: your database is under-provisioned, or parts of your codebase only) Tj
+T*
+(work accidentally, or you?re secretly dropping a bunch of signup attem...) Tj
+T*
+() Tj
+T*
+(4. ?The Economy Is a Hostage Situation?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-24T19:16:24Z) Tj
+T*
+(Link: https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/?gi) Tj
+T*
+(ft=aQyUJR7AIw1mJWdQ6Ed6yMQrokNaYAmgr0aVusAzQCY&) Tj
+T*
+(Charlie Warzel, writing for The Atlantic \(gift link\): The rationale for this rally is that) Tj
+T*
+(Huang is the central figure of the AI boom ? that Nvidia, which powers the AI economy and props) Tj
+T*
+(it up with the company?s investments, is basically an exoskeleton around Huang. With him, AI) Tj
+T*
+(progress and U.S. tech leadership can continue apace; without him, the music stops, investor) Tj
+T*
+(confidence falters, and the AI bubble pops. On November 9, I wrote that, in the eyes of Silicon) Tj
+T*
+(Valley and Trump, Huang was too big to fail. For 11 days ? the window between Huang?s departure) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4670 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(and his return ? it looked like I was wrong and the shameless era of lol nothing matters in) Tj
+T*
+(American politics and technology was winding down. Nope! The professed logic of those calling) Tj
+T*
+(for Huang?s return was nonsensical . The venture capitalists and shareholders argued that) Tj
+T*
+(American dominance in the AI race against China depended on Huang?s ability to do whatever he) Tj
+T*
+(pleased. This impunity included allowing Nvidia leeway to potentially skirt U.S. export) Tj
+T*
+(controls and get chips into China, and sleeping with an alleged Chinese intelligence asset. You) Tj
+T*
+(might be forgiven for missing the genius of the argument. The other side of this...) Tj
+T*
+() Tj
+T*
+(5. I Told You to Bet the Over) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-24T19:12:09Z) Tj
+T*
+(Link: https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?st=HzeUyV) Tj
+T*
+(The Wall Street Journal, ?The Frantic White House Push to Get Jensen Huang Back? \(gift link\):) Tj
+T*
+(What followed were a frantic 48 hours in which the president, the vice president and other top) Tj
+T*
+(administration officials relayed Blanche?s assurances to board members as they rushed to rescue) Tj
+T*
+(a leader Trump hadn?t even heard of when he began his second term. ?The response from the) Tj
+T*
+(market has been very positive,? Trump said in an interview with The Wall Street Journal Monday) Tj
+T*
+(evening. ?That really shows the decision was right.? Nvidia stock notched the largest one-day) Tj
+T*
+(market cap gain on record for a U.S. company. If the entire stock market and U.S. economy is) Tj
+T*
+(held together by investor faith in Jensen Huang, it?s a bubble and it will burst. On Sunday) Tj
+T*
+(afternoon, the board met for a marathon session and spent hours talking to Huang, people) Tj
+T*
+(familiar with the matter said. Huang disclosed to the board additional affairs beyond the two) Tj
+T*
+(that had been widely reported, but he was contrite about his behavior, people with knowledge of) Tj
+T*
+(the discussion said. After conversations with Huang about the importance of candor and honesty,) Tj
+T*
+(the board ultimately decided that having him return was the best path, the...) Tj
+T*
+() Tj
+T*
+(6. Restoring a 1982 ?Star Wars? Poster From Japan) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-24T17:29:01Z) Tj
+T*
+(Link: https://www.instagram.com/p/DcUk0WjBwVI/) Tj
+T*
+(Speaking of Nilay Patel, he sent me this video with the comment ?Some of the most Gruber shit) Tj
+T*
+(I?ve ever seen.? It?s good to have friends who get you. ?) Tj
+T*
+() Tj
+T*
+(7. Pluralistic: Stop hitting yourself \(28 Nov 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Sat, 28 Nov 2026 13:15:44) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/11/28/power-player/) Tj
+T*
+(Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at) Tj
+T*
+(this: Delights to delectate. Object permanence: "Ghost Map"; Political material banned from) Tj
+T*
+(Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts) Tj
+T*
+(of interest; Cops target reporters at Standing Rock; Normie diffusion and technophilia.) Tj
+T*
+(Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've) Tj
+T*
+(been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said,) Tj
+T*
+(I'll keep writin' 'em. Colophon: All the rest. Stop hitting yourself \(permalink\) Galbraith) Tj
+T*
+(famously called conservatism "the search for a superior moral justification for selfishness";) Tj
+T*
+(he could just as easily have called it, "the search for a philosophy that pretends that power) Tj
+T*
+(doesn't exist." After all, if power doesn't exist, then nearly everything you do is a voluntary) Tj
+T*
+(choice, which means that this world \(in which most of us are very poor and some of us are very) Tj
+T*
+(rich\) is a world where some people are rewarded for making good choices and others are punished) Tj
+T*
+(for making bad choices. It's not an unfair world; quite the contrary, it's th...) Tj
+T*
+() Tj
+T*
+(8. An elementary refutation of ETH) Tj
+T*
+(Source: John D. Cook | Published: Sat, 28 Nov 2026 22:48:04 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/) Tj
+T*
+(One month ago both Anthropic and OpenAI posted proofs that the exponential time hypothesis) Tj
+T*
+(\(ETH\) is false. I wrote about these proofs here. Noam Mazor and Rafael Pass have posted a new) Tj
+T*
+(proof. Their 18-page paper begins: We here provide an alternative elementary and self-contained) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4448 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(proof for the refutation of ETH. The paper concludes with [?] The post An elementary refutation) Tj
+T*
+(of ETH first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(9. Cryptography in the Age of AI) Tj
+T*
+(Source: John D. Cook | Published: Sat, 28 Nov 2026 20:07:12 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/) Tj
+T*
+(There is speculation that AI labs are sitting on cryptography results that are too dangerous to) Tj
+T*
+(publish. One bit of evidence for this suspicion is that cryptography is conspicuously missing) Tj
+T*
+(from the list of areas of math that have published AI-assisted proofs recently. But supporting) Tj
+T*
+(evidence is not proof. It is well known that public [?] The post Cryptography in the Age of AI) Tj
+T*
+(first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(10. Measures of graph robustness) Tj
+T*
+(Source: John D. Cook | Published: Sat, 28 Nov 2026 18:22:51 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/11/28/graph-robustness/) Tj
+T*
+(There are multiple ways to quantify how badly a network fragments after a targeted attack on) Tj
+T*
+(its nodes. They?re all defined using a small set of concepts. Basic definitions Given a graph) Tj
+T*
+(G, let S denote a subset of the nodes of G. G ? S denotes the new graph formed by removing the) Tj
+T*
+(nodes in S and all [?] The post Measures of graph robustness first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(11. This Week in Package Management: 28 November 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-11-28T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/11/28/this-week-in-package-management.html) Tj
+T*
+(This week?s package management news, gathered from the package manager OPML feed collection ,) Tj
+T*
+(my posts and boosts on Mastodon , and anything people sent me. Version control and forge news) Tj
+T*
+(is in the Wednesday This Week in Source Control roundup. Security Hex.pm disclosed that on 23) Tj
+T*
+(November an attacker ran commands on its web servers through CVE-2026-129514. The decoder for) Tj
+T*
+(the application/vnd.hex+erlang content type ran before routing and authentication, and accepted) Tj
+T*
+(maps with a __struct__ key. A crafted struct then reached error reporting code that applied a) Tj
+T*
+(module, function and arguments taken from the request. The attacker sent 69 requests over 13) Tj
+T*
+(minutes before all six servers were replaced with a patched build. The team checked packages) Tj
+T*
+(and the database and found both unchanged. All 23 releases published during the incident match) Tj
+T*
+(audit log entries, and package and registry files match their checksums. Database reads are not) Tj
+T*
+(logged, so email addresses, bcrypt password hashes and 2FA secrets may have been read. Hex) Tj
+T*
+(users should change their password and reset 2FA, and until a Hex client release with a new) Tj
+T*
+(signing system arrives in the coming days, the post advises fetching from...) Tj
+T*
+() Tj
+T*
+(12. Reading List 11/28/2026) Tj
+T*
+(Source: Construction Physics | Published: Sat, 28 Nov 2026 18:16:29 GMT) Tj
+T*
+(Link: https://www.construction-physics.com/p/reading-list-11282026) Tj
+T*
+(Prefab startup Boxabl?s struggles, Asian electricity demand, SpaceX?s ?Starmind? satellite) Tj
+T*
+(constellation, Anthropic?s internal compute use, and more.) Tj
+T*
+() Tj
+T*
+(13. The Shaving of Yaks is a difficult matter) Tj
+T*
+(Source: Giles' blog | Published: Sat, 28 Nov 2026 19:20:00 +0000) Tj
+T*
+(Link: https://www.gilesthomas.com/2026/11/yak-shaving) Tj
+T*
+(If you read many blogs, you'll have seen the pattern before. The author proudly posts about) Tj
+T*
+(some milestone, promises new posts soon, and then goes quiet for a year or two. I posted just) Tj
+T*
+(over two weeks ago celebrating 20 years of writing here, and I wanted to reassure those who are) Tj
+T*
+(eagerly awaiting the next article that I ATEN'T DEAD -- I'm simply deep in yak-shaving . What) Tj
+T*
+(happened was that I started poking into the logit lens , an LLM interpretability technique. It) Tj
+T*
+(was clear to me that to make the point I wanted to make, I would need two LLMs -- one with) Tj
+T*
+(weight tying , and one without, but otherwise both as similar as I could make them. However, I) Tj
+T*
+(hadn't trained a weight-tied model since March and I've made a bunch of changes to my training) Tj
+T*
+(setup since then. So I started training a new one. As it turns out, weight-tied models are) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1126 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(trickier to train than models that have an independent output head, and digging into that was) Tj
+T*
+(interesting. So the logit lens post was put on hold while I investigated, so that I could write) Tj
+T*
+(up some findings about training weight-tied models. Then I spotted something odd -- when a) Tj
+T*
+(model training run failed, it was failing in what looked like an impossible...) Tj
+T*
+() Tj
+T*
+(14. How to easily measure temperature with a Raspberry Pi) Tj
+T*
+(Source: Bert Hubert's writings | Published: Sat, 28 Nov 2026 13:50:00 +0100) Tj
+T*
+(Link: https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/) Tj
+T*
+(For a long time I wanted to do something simple - measure room temperature affordably using a) Tj
+T*
+(Raspberry Pi or something like that. But for some reason, I could never find the right) Tj
+T*
+(solution. I?m not an electronics person, and I?ve long made a policy decision that I?m not) Tj
+T*
+(going to solder anything. However, I could apparently not reasonably spend myself out of this) Tj
+T*
+(problem by buying some kind of USB thermometer.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000140 00000 n 
+0000000210 00000 n 
+0000004916 00000 n 
+0000005042 00000 n 
+0000009764 00000 n 
+0000009890 00000 n 
+0000014390 00000 n 
+0000014516 00000 n 
+0000015695 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+15823
+%%EOF
