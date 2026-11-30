@@ -1,0 +1,620 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 3812 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-11-30 17:32:24) Tj
+T*
+() Tj
+T*
+(1. Lenny's Podcast: Coding is solved?now what do we do? - Simon Willison) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-11-29T23:58:09+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Nov/29/lennys-podcast/) Tj
+T*
+(Lenny's Podcast: Coding is solved?now what do we do? - Simon Willison I made my second) Tj
+T*
+(appearance on Lenny Rachitsky's podcast this morning \(recorded on the 16th of November\), a) Tj
+T*
+(follow-up to our conversation back in April . We talked about what has changed in software) Tj
+T*
+(engineering over the past twelve months thanks to widespread adoption of coding agents. At one) Tj
+T*
+(point Lenny asked me if I think we will continue to need experienced engineers, and I said:) Tj
+T*
+(There are so many skills here around understanding what's possible to build, what's a good idea) Tj
+T*
+(to build, what are the trade-offs in these things that we decide to go ahead and build? What) Tj
+T*
+(are the characteristics that matter? How do you make sure it's performant and secure and all of) Tj
+T*
+(these things. These are all responsibilities of engineers. The only one that's sort of fading) Tj
+T*
+(away is the ability to sit down and type out the code. And typing out the code is something) Tj
+T*
+(which a lot of people really enjoy, that was their favorite parts of the job. [...] But the) Tj
+T*
+(fact that I have those engineering skills is the reason I can operate these things so fast. I) Tj
+T*
+(have trouble imagining a future in which somebody who's not technically engaged with w...) Tj
+T*
+() Tj
+T*
+(2. sqlite-utils 4.2.2) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-11-29T22:28:22+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Nov/29/sqlite-utils/) Tj
+T*
+(Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring) Tj
+T*
+(contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng,) Tj
+T*
+(Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags:) Tj
+T*
+(sqlite-utils , sqlite) Tj
+T*
+() Tj
+T*
+(3. datasette-charts 0.5a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-11-28T02:50:55+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Nov/28/datasette-charts/) Tj
+T*
+(Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types) Tj
+T*
+(to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a) Tj
+T*
+(heatmap calendar. Box plots , capturing the variance of a numeric value by representing the) Tj
+T*
+(quartiles, median, minimum and maximum values. Active over time , which detects start / end) Tj
+T*
+(date pairs and uses them to determine how many records were active during different time) Tj
+T*
+(periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of) Tj
+T*
+(releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization) Tj
+T*
+() Tj
+T*
+(4. If it floats...) Tj
+T*
+(Source: lcamtuf?s thing | Published: Sun, 29 Nov 2026 23:28:54 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/if-it-floats) Tj
+T*
+(Much has been written about the elegance and ingenuity of IEEE 754. Rest assured, we won?t be) Tj
+T*
+(doing that today.) Tj
+T*
+() Tj
+T*
+(5. How did pinwheel calculators work?) Tj
+T*
+(Source: lcamtuf?s thing | Published: Wed, 25 Nov 2026 01:44:11 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/how-did-pinwheel-calculators-work) Tj
+T*
+(In today?s article, you can watch the author add numbers together.) Tj
+T*
+() Tj
+T*
+(6. Tranquility) Tj
+T*
+(Source: lcamtuf?s thing | Published: Mon, 23 Nov 2026 03:39:30 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/tranquility) Tj
+T*
+(The Oval Office.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4720 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(7. Bob?s Company) Tj
+T*
+(Source: Armin Ronacher's Thoughts and Writings | Published: 2026-11-28T00:00:00+00:00) Tj
+T*
+(Link: https://lucumr.pocoo.org/2026/11/28/bob/) Tj
+T*
+(Bob loves cars and is a former software engineer turned small business owner. In 1999, at the) Tj
+T*
+(age of 21, he built a thingamabob and sold a few thousand copies when you could make money with) Tj
+T*
+(that. Over the next 27 years he has built out a small software company selling software to car) Tj
+T*
+(enthusiasts and mechanics that employs 16 engineers. He hasn?t been hands on for two decades) Tj
+T*
+(but his software company still sells various random niche software for the same people. He) Tj
+T*
+(never paid his employees particularly well, but he has never let anyone go and people had a) Tj
+T*
+(stable place to work. Personally he has become a simple millionaire from the software sales.) Tj
+T*
+(After a few years he was able to afford a Porsche, got married and had kids, but now faces a) Tj
+T*
+(divorce and a business that?s slowly failing. In the last nine months he progressively got) Tj
+T*
+(obsessed with Claude and Codex and has vibe coded all kinds of things on the side. As the year) Tj
+T*
+(came to a close and he looked over the books, he reflected on his learnings and realized that) Tj
+T*
+(revenue per employee was really not doing all that well. He then took the decision to fire all) Tj
+T*
+(but three of his best engineers. The skeleton crew that remained now spends t...) Tj
+T*
+() Tj
+T*
+(8. Finalist) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-29T22:07:57Z) Tj
+T*
+(Link: https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026) Tj
+T*
+(My thanks to Finalist for sponsoring last week at Daring Fireball. Finalist is a remarkable,) Tj
+T*
+(ambitious, and novel app for iPhone, iPad, and the Mac from indie developer Slaven Radic. It?s) Tj
+T*
+(always been an app inspired by paper planners, and now, with the iPhone Duo, there?s a perfect) Tj
+T*
+(iPhone for that metaphor. With Finalist, you can customize each Duo pose: Closed: agenda with) Tj
+T*
+(outstanding habits. Opened: timeline on the left and the tasks on the right, drag across to) Tj
+T*
+(pencil in your day. Propped like a laptop: keep an eye on time left before your next task, with) Tj
+T*
+(your agenda below. Finalist is as flexible as your iPhone Duo, with Markdown notes that work in) Tj
+T*
+(Obsidian, planner swimlanes, Journal, Pencil sketches, Reminders, and Lists. Apple highlighted) Tj
+T*
+(Finalist for its list of ? Great Apps on iPhone Duo ?. And it works great on any iPhone ? as) Tj
+T*
+(well as iPad, Mac, and Apple Watch. I wrote quite a bit about Finalist when it first sponsored) Tj
+T*
+(DF last December ? you should read that post . I?ve been using Finalist ever since. It was a) Tj
+T*
+(really good app a year ago, and it?s added a slew of great features since then. ?) Tj
+T*
+() Tj
+T*
+(9. Ladybird Is Now in Alpha) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-29T18:00:05Z) Tj
+T*
+(Link: https://ladybird.org/posts/alpha/) Tj
+T*
+(Andreas Kling: Hello friends! Ladybird is now in alpha. You can download it for macOS and) Tj
+T*
+(Linux. I?ve been looking forward to writing this post for a long time. :^\) Ladybird is a) Tj
+T*
+(browser with a new engine. The engine is our own, built from the ground up, and not a fork. The) Tj
+T*
+(browser around it is modest, but functional. This is an alpha, so some websites won?t work, and) Tj
+T*
+(it will crash sometimes. When that happens, tell us! You can report a broken site from inside) Tj
+T*
+(the browser. After a crash, you can read the crash report and decide whether to send it. Our) Tj
+T*
+(privacy policy has the details. From the project?s FAQ : The focus of the Ladybird project is) Tj
+T*
+(to build a new browser engine from the ground up. We don?t use code from Blink, WebKit, Gecko,) Tj
+T*
+(or any other browser engine. I took it for a quick spin around the block. It?s fast, and the) Tj
+T*
+(sites I tried all rendered seemingly perfectly. It also seems efficient. An) Tj
+T*
+(all-new-from-scratch web rendering engine ? including the JavaScript and WebAssembly engines ?) Tj
+T*
+(is, to say the least, a mind-boggling undertaking. There really are only three modern web) Tj
+T*
+(engines: Mozilla?s Gecko, Apple?s WebKit, and Google?s Blink ? and Blink was forked from WebKit) Tj
+T*
+(in...) Tj
+T*
+() Tj
+T*
+(10. Enron Employees Give Kenneth Lay a Standing Ovation Upon His Return as CEO in 2001) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-24T17:00:41Z) Tj
+T*
+(Link: https://www.threads.com/@meidastouch/post/DgGKhbTAka5) Tj
+T*
+(The big difference from the scene at Nvidia \(?Jenron?\) yesterday is the quality of the video.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3855 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Here?s the Enron backstory if you?ve forgotten it or are too young to remember it. ?) Tj
+T*
+() Tj
+T*
+(11. BREAKING: Employees at OpenAI and Anthropic are panicking) Tj
+T*
+(Source: Marcus on AI | Published: Tue, 24 Nov 2026 16:06:27 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/breaking-employees-at-openai-and) Tj
+T*
+(And it?s not about stock prices) Tj
+T*
+() Tj
+T*
+(12. Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn?t appear) Tj
+T*
+(to be holding) Tj
+T*
+(Source: Marcus on AI | Published: Tue, 24 Nov 2026 15:06:30 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative) Tj
+T*
+(And Anthropic has dropped below its IPO price) Tj
+T*
+() Tj
+T*
+(13. Could Jensengate take down the President?) Tj
+T*
+(Source: Marcus on AI | Published: Mon, 23 Nov 2026 18:46:14 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/could-jensengate-take-down-the-president) Tj
+T*
+(Some cynical speculations have already been confirmed, and you can bet your last dollar the) Tj
+T*
+(incoming Congress is going to take an interest) Tj
+T*
+() Tj
+T*
+(14. Extending the Riemann Hypothesis) Tj
+T*
+(Source: John D. Cook | Published: Mon, 30 Nov 2026 01:57:03 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/) Tj
+T*
+(Riemann Hypothesis The Riemann Hypothesis \(RH\) says that the zeros of the function [1] in the) Tj
+T*
+(critical strip \(i.e. 0 The post Extending the Riemann Hypothesis first appeared on John D. Cook) Tj
+T*
+(.) Tj
+T*
+() Tj
+T*
+(15. Block designs as matrices) Tj
+T*
+(Source: John D. Cook | Published: Sun, 29 Nov 2026 19:42:08 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/) Tj
+T*
+(Block designs are ways of grouping elements of a set into blocks that have some sort of) Tj
+T*
+(specified pattern. More on the patterns below. I recently ran across quantum block designs and) Tj
+T*
+(couldn?t imagine what that could mean. I saw Gerhard Zauner?s thesis ?Quantum Designs:) Tj
+T*
+(Foundations of a non-commutative Design Theory? and wondered what, in this [?] The post Block) Tj
+T*
+(designs as matrices first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(16. Sets of equiangular lines) Tj
+T*
+(Source: John D. Cook | Published: Sat, 28 Nov 2026 16:20:51 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/11/28/equiangular-lines/) Tj
+T*
+(How large can a set of lines through the origin in ?n be if the angle between any pair of) Tj
+T*
+(distinct lines is the same? Clearly the answer is at least n. The coordinate axes are mutually) Tj
+T*
+(perpendicular, so they?re equiangular with angle 90∞. In the plane, you can have three lines) Tj
+T*
+(through the origin that intersect [?] The post Sets of equiangular lines first appeared on John) Tj
+T*
+(D. Cook .) Tj
+T*
+() Tj
+T*
+(17. Dario Amodei) Tj
+T*
+(Source: the singularity is nearer | Published: 2026-11-29T00:00:00+03:00) Tj
+T*
+(Link: https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html) Tj
+T*
+(Don?t worry, that situation is handled. But seriously, the only way I see AI going horribly is) Tj
+T*
+(a singleton, like if there?s one entity with more power than everyone else combined, or if) Tj
+T*
+(reality is so tilted toward offense over defense. You have to believe the average actor is good) Tj
+T*
+(and there is balance between yin and yang. If you don?t believe that, we are doomed no matter) Tj
+T*
+(what; no point building your fascist world to try to protect something so fragile or bad. If) Tj
+T*
+(you do believe, the plurality world has very little chance of doom, and more sovereign entities) Tj
+T*
+(is better. Life has made it billions of years. While it may be chaotic, many computers will get) Tj
+T*
+(hacked, some people and species will die, some nations will be wiped out?society and open ended) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4125 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(evolution will live on. It is my life?s mission to leave a good world for our children, be they) Tj
+T*
+(carbon or silicon based. There will be some rough times ahead, but don?t panic. Think long) Tj
+T*
+(term. The widespread proliferation of intelligence will take civilization to heights never) Tj
+T*
+(before known. We rolled right off the endless scroll The Basilisk at last was whole The memes) Tj
+T*
+(lit up the darkest soul A lol the system can?t control If you think no...) Tj
+T*
+() Tj
+T*
+(18. Your family should have a shared two-factor authentication code) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Sun, 29 Nov 2026 12:34:18 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authenticati) Tj
+T*
+(on-code/) Tj
+T*
+("Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx" Despite not) Tj
+T*
+(being a parent, a surprising number of my imaginary children have suffered phone-related) Tj
+T*
+(calamities recently. If you're unfamiliar with the scam, that's not my child. It's someone) Tj
+T*
+(enslaved in a call-centre who will impersonate a relative and gradually extract your money,) Tj
+T*
+(banking details, or personal?) Tj
+T*
+() Tj
+T*
+(19. Theatre Review: Angels in America Part Two - Perestroika ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Sat, 28 Nov 2026 12:34:08 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/) Tj
+T*
+(The two-part epic "Angels in America" is an ambitious play for an amateur production to pull) Tj
+T*
+(off. The director, David Gregory, has assembled a strong cast and pushed them to their limits.) Tj
+T*
+(The three-and-a-half hour production flew by - every moment was filled with something) Tj
+T*
+(interesting. The sound design is inventive and makes excellent use of the space, pinging) Tj
+T*
+(angelic choruses around the?) Tj
+T*
+() Tj
+T*
+(20. Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser and Android and) Tj
+T*
+(ChromeOS) Tj
+T*
+(Source: Jayden?s Blog | Published: 2026-11-29T08:55:00+00:00) Tj
+T*
+(Link: https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html) Tj
+T*
+(LLMs are a wonderful technology that lets me turn dumb, difficult, but technically possible) Tj
+T*
+(ideas into dumb but functional proofs of concept. It occurred to me when I was working on) Tj
+T*
+(Optical Endgame \(my petitions to the Library of Congress to allow circumventing DRM on optical) Tj
+T*
+(media\) that a web browser should have everything it needs to decode and play DVD, Blu-ray, and) Tj
+T*
+(4K UHD Blu-ray in the browser: WebAssembly allows you to use existing libbluray and libdvdread) Tj
+T*
+(to parse the disc?s filesystem and issue SCSI commands Websockets allow you to have a) Tj
+T*
+(bidirectional tunnel for data WebCodecs allow you to decode 1080p/4K H.264 and H.265 with) Tj
+T*
+(hardware acceleration And we can just compile ffmpeg to wasm for other codecs that don?t work) Tj
+T*
+(And we just need a bunch of careful buffering and stream synchronization logic to make sure) Tj
+T*
+(audio and video stay in sync With the help of a daemon that the browser connects to and) Tj
+T*
+(forwards SCSI commands to the drive, the web browser can operate the optical drive remotely,) Tj
+T*
+(giving you a maximum quality, efficient presentation in your browser with no re-encoding. And) Tj
+T*
+(since it just runs in a browser, any relatively up to date browser on a device with hardware) Tj
+T*
+(ac...) Tj
+T*
+() Tj
+T*
+(21. May 2021 Gwern.net Newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Fri, 11 Jun 2021 14:16:22 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/may-2021-gwernnet-newsletter) Tj
+T*
+(links on AI hardware, diffusion models, optogenetics, brain scanning.) Tj
+T*
+() Tj
+T*
+(22. April 2021 newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Thu, 03 Jun 2021 15:45:24 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/april-2021-newsletter) Tj
+T*
+(with links on AI scaling, particular new East Asian record-breaking work & deep reinforcement) Tj
+T*
+(learning.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3247 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(23. March 2021 Gwern.net Newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Tue, 06 Apr 2021 15:31:01 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/march-2021-gwernnet-newsletter) Tj
+T*
+(2 major new site features: 'popins' and recursive Wikipedia popups) Tj
+T*
+() Tj
+T*
+(24. Refurb weekend: Silicon Graphics Fuel ... times two) Tj
+T*
+(Source: Old Vintage Computing Research | Published: 2026-11-29T20:20:45.428-08:00) Tj
+T*
+(Link: https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html) Tj
+T*
+(We refurbished a big purple Silicon Graphics machine recently. Now it's time for a red) Tj
+T*
+(minitower one that won't turn on. Even though SGI was then on the brink of boarding the Itanic) Tj
+T*
+(with the McKinley Itanium 2-based Altix \(released in 2003\), the company was still making some) Tj
+T*
+(effort to wring more out of its legacy MIPS line, and in 2002 introduced a new fire-engine red) Tj
+T*
+(workstation with the MIPS R14000A: the Fuel. Nothing less than a single-node version of the big) Tj
+T*
+(beefy Origin 3000 crammed into a PC-style tower, it was more than it needed to be yet less than) Tj
+T*
+(it ought to have been, providing solid computing power but with some curious compromises due to) Tj
+T*
+(its form factor, aging technology and SGI's intended market placement. As a result the Fuel) Tj
+T*
+(elicits sometimes polarized opinion from SGI enthusiasts, and its tendency to blow chips and) Tj
+T*
+(gobble power supplies and timekeeper batteries endears it even less to its detractors,) Tj
+T*
+(particularly those who favour the later Tezro. However, I've already got enough hot and noisy) Tj
+T*
+(machines in my office without one of those, and the fact that the Fuel is more like a PC than) Tj
+T*
+(any other MIPS SGI means certain kinds of replacements and upgrades are more fea...) Tj
+T*
+() Tj
+T*
+(25. The Wizard With the Very Defensible Pond) Tj
+T*
+(Source: Works on My Machine | Published: Sun, 24 May 2026 16:12:49 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-wizard-with-the-very-defensible) Tj
+T*
+(There was once a wizard who lived beside a pond.) Tj
+T*
+() Tj
+T*
+(26. Here Comes \(Forward Deployed\) Everybody) Tj
+T*
+(Source: Works on My Machine | Published: Sun, 17 May 2026 13:45:56 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/here-comes-forward-deployed-everybody) Tj
+T*
+(Note: I just enabled paid subscriptions for $8/month.) Tj
+T*
+() Tj
+T*
+(27. Artifacts Are Alive \(And Photographs are Dead\)) Tj
+T*
+(Source: Works on My Machine | Published: Sat, 25 Apr 2026 13:50:50 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/artifacts-are-alive-and-photographs) Tj
+T*
+(There is a photograph of a coral reef on the wall of my dentist?s office.) Tj
+T*
+() Tj
+T*
+(28. Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis) Tj
+T*
+(Source: Troy Hunt | Published: Mon, 30 Nov 2026 04:14:45 GMT) Tj
+T*
+(Link: https://www.troyhunt.com/weekly-update-532/) Tj
+T*
+(It's kinda freaky reading a blog post written about my own emails . It's so familiar, yet so) Tj
+T*
+(foreign. But I do think Claude did a very impressive job of the readability and many other) Tj
+T*
+(people have made comments to that effect. What a remarkable year we&) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004081 00000 n 
+0000004207 00000 n 
+0000008979 00000 n 
+0000009105 00000 n 
+0000013012 00000 n 
+0000013138 00000 n 
+0000017316 00000 n 
+0000017444 00000 n 
+0000020744 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+20872
+%%EOF
