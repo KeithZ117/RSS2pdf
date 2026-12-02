@@ -1,0 +1,718 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4288 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-03 06:28:05) Tj
+T*
+() Tj
+T*
+(1. Large CSV imports in Datasette \(Datasette Advent Day 1\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-01T23:59:01+00:00) Tj
+T*
+(Link:) Tj
+T*
+(https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) Tj
+T*
+(Large CSV imports in Datasette \(Datasette Advent Day 1\) My open source project Datasette has) Tj
+T*
+(accumulated a lot of new features this year that I haven't done a great job in explaining. I've) Tj
+T*
+(decided to fix that this December through an advent calendar format: every day up to Christmas) Tj
+T*
+(I'll be publishing a short video demonstrating a new feature of Datasette or the wider) Tj
+T*
+(Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a) Tj
+T*
+(few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a) Tj
+T*
+(Datasette table using the browser upload tool - the files are streamed and parsed in your) Tj
+T*
+(browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of) Tj
+T*
+(iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze) Tj
+T*
+(data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube ,) Tj
+T*
+(datasette , inaturalist) Tj
+T*
+() Tj
+T*
+(2. datasette 1.0a46) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-01T23:08:10+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/1/datasette-2/) Tj
+T*
+(Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I) Tj
+T*
+(demonstrate in the first video in a new advent calendar series that I'm planning on running up) Tj
+T*
+(to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows,) Tj
+T*
+(in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators) Tj
+T*
+(database page for Alexandria Ocasio-Cortez : Tags: datasette) Tj
+T*
+() Tj
+T*
+(3. ty 1.0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-01T21:53:09+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/1/ty/) Tj
+T*
+(ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for) Tj
+T*
+(production use". ty is now the default and most widely-deployed type checker at OpenAI,) Tj
+T*
+(providing coverage for many millions of lines of critical Python. Internally, migrating to ty) Tj
+T*
+(resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in) Tj
+T*
+(support for Django provided the django-types package is also installed. Via Hacker News Tags:) Tj
+T*
+(django , python , openai , astral , ty) Tj
+T*
+() Tj
+T*
+(4. Christopher Nolan on Michael Caine) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-02T16:36:06Z) Tj
+T*
+(Link: https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/) Tj
+T*
+(Deadline: ??How lucky were we to work with Michael Caine?? A simple question from Emma that) Tj
+T*
+(brought tears as only the right word can,? Nolan said today with a reference to his spouse and) Tj
+T*
+(producing partner Emma Thomas. ?Everything about knowing and working with Michael was drenched) Tj
+T*
+(in luck ? his extraordinary blend of charisma and empathy that connected him to the whole world) Tj
+T*
+(defied analysis and was best left unexamined in the shadow of terms like magic or luck,? the) Tj
+T*
+(director added in his thoughtful praise of his fellow Brit. Nolan noted: ?But to work with) Tj
+T*
+(Michael for twenty years was to see firsthand how much work went into being that lucky- always) Tj
+T*
+(first to set, absolutely ready.? Already a legend of cinema by the time he first collaborated) Tj
+T*
+(with Nolan on 2005?s Batman Begins , Caine went on to star in seven more of the director?s) Tj
+T*
+(films. As well as three appearances as Alfred Pennyworth in Begins , 2008?s The Dark Knight and) Tj
+T*
+(2012?s The Dark Knight Rises , Caine was in Nolan?s 2006 picture The Prestige , 2010?s) Tj
+T*
+(Inception , 2014?s Intersteller, 2017?s Dunkirk and 2020?s Tenet . Though Nolan wanted the East) Tj
+T*
+(End-born Caine to be in Oppenheimer , the actor sat out the 2023 Oscar winner....) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4531 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(5. Michael Caine Dies at 93) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-01T23:59:38Z) Tj
+T*
+(Link: https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1) Tj
+T*
+(.UlE.m8Ww.5zzFQOu4zsMl) Tj
+T*
+(Robert Berkvist, writing for The New York Times \(gift link\): Michael Caine, who rose from) Tj
+T*
+(postwar poverty to dryly underplay his way into becoming one of the most successful British) Tj
+T*
+(actors of his time, making well over 100 films and appearing as the playboy title character in) Tj
+T*
+(?Alfie,? a philandering husband in ?Hannah and Her Sisters? and Bruce Wayne?s manservant,) Tj
+T*
+(Alfred, in three Batman movies, died on Tuesday at his home in London. He was 93. I?d have gone) Tj
+T*
+(with ?butler?, not ?manservant?, but that?s as fine a short summary of an incredible movie) Tj
+T*
+(career as you can get. Hannah and Her Sisters is a really good Woody Allen movie and Caine is) Tj
+T*
+(so good as a bastard in it. \(It?s also a classic Thanksgiving movie.\) He made his performances) Tj
+T*
+(look effortless by working hard before the cameras rolled and then doing his best to inhabit) Tj
+T*
+(his role without histrionics. The critic Roger Ebert wrote that Mr. Caine?s late-career) Tj
+T*
+(performance as a jaded journalist in ?The Quiet American? \(2002\) seemed to ?descend perfectly) Tj
+T*
+(formed.? ?There is no artifice in it, no unneeded energy, no tricks, no effort,? Mr. Ebert) Tj
+T*
+(added. ?It is there.? Mr. Caine once said, ?To me the difficulty and joy of movie acting i...) Tj
+T*
+() Tj
+T*
+(6. Warren Buffett Dies at 96) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-01T23:29:50Z) Tj
+T*
+(Link: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000) Tj
+T*
+(128f166) Tj
+T*
+(CNBC: Warren Buffett, the lovable tycoon and philanthropist who became one of the world?s) Tj
+T*
+(richest and most respected investors, has died. He was 96. His death was announced by Berkshire) Tj
+T*
+(Hathaway. [...] Buffett generated a nearly 20% compounded annual return in six decades leading) Tj
+T*
+(Berkshire, almost double the S&P 500. In August 2024, Berkshire became the first nontechnology) Tj
+T*
+(company to top a $1 trillion market capitalization. It closed Tuesday worth $1.2 trillion.) Tj
+T*
+(Buffett was inarguably the best investor of all time, and his philosophy was simple and pure.) Tj
+T*
+(Find good companies, with good products and services, run by good people, and either invest in) Tj
+T*
+(them, or, if he could, buy the whole company. He was also a terrific writer. He wrote) Tj
+T*
+(Berkshire?s annual reports , and they were always worth reading regardless of whether you owned) Tj
+T*
+(a single share of their stock. Buffet remained CEO until last year, when he was 95. Greg Abel,) Tj
+T*
+(Buffett?s chosen successor as Berkshire CEO, wrote a fine remembrance posted on Berkshire?s) Tj
+T*
+(perfect website : History will record Warren as the greatest investor of all time. Those who) Tj
+T*
+(knew him, in person or through his letters, will remember something rarer: a man...) Tj
+T*
+() Tj
+T*
+(7. Lawmakers Probe Data Security at ID Verification Firms) Tj
+T*
+(Source: Krebs on Security | Published: Wed, 02 Dec 2026 15:17:48 +0000) Tj
+T*
+(Link:) Tj
+T*
+(https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/) Tj
+T*
+(Lawmakers in the House and Senate are investigating the data security and privacy practices of) Tj
+T*
+(leading ID verification companies, following the recent data breach at IDScan.net that exposed) Tj
+T*
+(digital scans of more than 153 million drivers licenses from people in the United States and) Tj
+T*
+(Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk) Tj
+T*
+(market finds many do not publish information about their image handling and retention policies,) Tj
+T*
+(and that these decisions are often left up to commercial customers and system integrators.) Tj
+T*
+() Tj
+T*
+(8. The dialog manager doesn?t remember the resource ID, but that doesn?t stop you from) Tj
+T*
+(leaving your own breadcrumbs) Tj
+T*
+(Source: The Old New Thing | Published: Wed, 02 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/) Tj
+T*
+(Stashing information in a hidden control. The post The dialog manager doesn?t remember the) Tj
+T*
+(resource ID, but that doesn?t stop you from leaving your own breadcrumbs appeared first on The) Tj
+T*
+(Old New Thing .) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4246 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(9. Why is Windows Explorer displaying a message about a software conflict with Roblox?) Tj
+T*
+(Source: The Old New Thing | Published: Tue, 01 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/) Tj
+T*
+(Deflecting blame onto the process you injected into. The post Why is Windows Explorer) Tj
+T*
+(displaying a message about a software conflict with Roblox? appeared first on The Old New Thing) Tj
+T*
+(.) Tj
+T*
+() Tj
+T*
+(10. Something appears to be rotten in the state of Nvidia) Tj
+T*
+(Source: Marcus on AI | Published: Wed, 02 Dec 2026 16:44:23 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/something-appears-to-be-rotten-in) Tj
+T*
+(The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon) Tj
+T*
+() Tj
+T*
+(11. Generative AI?s ?Total Addressable Profitable Market? remains low) Tj
+T*
+(Source: Marcus on AI | Published: Tue, 01 Dec 2026 21:21:41 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/generative-ais-total-addressable) Tj
+T*
+(Tech stocks may be back up \(to some degree\), but profits aren?t) Tj
+T*
+() Tj
+T*
+(12. Breaking: Jensen is back. And the market is way up. But things will never be the same.) Tj
+T*
+(Source: Marcus on AI | Published: Mon, 23 Nov 2026 16:38:04 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/breaking-jensen-is-back-and-the-market) Tj
+T*
+(In lieu of writing about the stunning news, here?s a 5 minute guest appearance that I just did) Tj
+T*
+(on CNN International.) Tj
+T*
+() Tj
+T*
+(13. Temporary credentials travel with requests) Tj
+T*
+(Source: Xe Iaso's blog | Published: Tue, 01 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://www.tigrisdata.com/blog/temp-creds/) Tj
+T*
+(Securing your API keys is an annoying affair. We're all guilty of making one big credential and) Tj
+T*
+(then reusing it across different agents and services because it's just convenient . Hell, I'm) Tj
+T*
+(guilty of this even though I have enough SRE experience to know that doing so is a bad idea.) Tj
+T*
+(What if it was easy to just make temporary credentials that you can use from anywhere and rest) Tj
+T*
+(easy knowing that they will expire at some point? This is why we've developed Temporary) Tj
+T*
+(Credentials . They're like the wristband at a music festival. Our STS endpoint checks your) Tj
+T*
+(admission ticket \(an access key\) at the door, gives your agent the wristband, and then it's off) Tj
+T*
+(to do whatever it wants and can get back into its bucket easily with just the wristband. The) Tj
+T*
+(catch is that the wristband never stops being tied to your ticket. Every time your agent) Tj
+T*
+(flashes it, Tigris checks your ticket too, so if you cancel the ticket, every wristband it got) Tj
+T*
+(you is dead. Why temporary credentials? If it's not easy to do things the "right way", people) Tj
+T*
+(won't do it. They just won't. You can do all the user education you want, but if the UX sucks) Tj
+T*
+(nobody will take the time to implement it. Tigris temporary credentials let you j...) Tj
+T*
+() Tj
+T*
+(14. Prepper Cryptography) Tj
+T*
+(Source: John D. Cook | Published: Wed, 02 Dec 2026 21:39:07 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/) Tj
+T*
+(The NSA is urging that everyone move to post-quantum cryptography \(PQC\) sooner rather than) Tj
+T*
+(later. My hunch is that this is not because cryptographically relevant quantum computers) Tj
+T*
+(\(CRQCs\) are around the corner. Rather it is because there are rumors of mathematical) Tj
+T*
+(breakthroughs that could allow someone with a conventional computer to break the same) Tj
+T*
+(encryption methods [?] The post Prepper Cryptography first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(15. Java and JavaScript are similar, actually) Tj
+T*
+(Source: Evan Hahn \(dot com\) | Published: Wed, 02 Dec 2026 00:00:00 -0600) Tj
+T*
+(Link: https://evanhahn.com/java-and-javascript-are-similar-actually/) Tj
+T*
+(I am here to perform the forbidden comparison. Everyone says that JavaScript has nothing to do) Tj
+T*
+(with Java, even though their names are similar: ?The two languages are entirely distinct.?) Tj
+T*
+(?Java is to JavaScript as ham is to hamster.? JavaScript?s name was ?an attempt to piggyback on) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3954 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(the popularity of Java, an entirely unrelated language.? This long-held belief is, in my) Tj
+T*
+(opinion, inaccurate. Java and JavaScript have a lot in common. Wake up to the truth!!! They) Tj
+T*
+(have similar syntax According to JavaScript?s creator , ?the diktat from upper engineering) Tj
+T*
+(management was that the language must ?look like Java?.? This happened! JavaScript looks like) Tj
+T*
+(Java! A lot of code works identically in the two languages. Comments are identical: //) Tj
+T*
+(Single-line comments are the same. /** Block comments are also the same. */ Many expressions) Tj
+T*
+(work the exact same way : "Hello world" 12 + 34 true && false myObject.myMethod\(1, 2, 3\);) Tj
+T*
+(Conditionals are also identical : if \(coinflip\(\)\) { return "heads" ; } else { return "tails" ;) Tj
+T*
+(} Variable declaration can be the same. This line works in both languages: var foo = "bar" ;) Tj
+T*
+(Many code snippets aren?t identical, but they?re similar. And they?re even more similar if) Tj
+T*
+(yo...) Tj
+T*
+() Tj
+T*
+(16. Not all frontiers are worth pacing) Tj
+T*
+(Source: lcamtuf?s thing | Published: Mon, 30 Nov 2026 22:02:22 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing) Tj
+T*
+(If you follow this blog, you know that I do my best to stay clear of AI punditry.) Tj
+T*
+() Tj
+T*
+(17. Spreadsheets and other models of morality) Tj
+T*
+(Source: lcamtuf?s thing | Published: Sat, 14 Nov 2026 08:36:24 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/spreadsheets-and-other-models-of) Tj
+T*
+(Not related to the recent Office365 outage.) Tj
+T*
+() Tj
+T*
+(18. It came from the token void!) Tj
+T*
+(Source: lcamtuf?s thing | Published: Wed, 11 Nov 2026 03:44:15 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/it-came-from-the-token-void) Tj
+T*
+(I like old comics.) Tj
+T*
+() Tj
+T*
+(19. This Week in Source Control: 2 December 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-02T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/02/this-week-in-source-control.html) Tj
+T*
+(This week?s version control and forge news, gathered from release feeds for source control) Tj
+T*
+(clients and forges, the Lobsters vcs tag , Hacker News, and my boosts on Mastodon . Package) Tj
+T*
+(management news is in the Saturday This Week in Package Management roundup. Security SAP told) Tj
+T*
+(dpa \(article in German\) on 26 November that it had identified suspicious activities and taken) Tj
+T*
+(measures to protect customers. According to an internal notice that dpa saw in part, the) Tj
+T*
+(activity was found within GitHub, described there as SAP?s platform for developer productivity) Tj
+T*
+(and software delivery, and employees were told to check whether they need to change) Tj
+T*
+(credentials. SAP said it has found no sign of unauthorised access to customers? business data.) Tj
+T*
+(Der Spiegel had reported the incident as a hacker attack, which SAP did not confirm. Clients) Tj
+T*
+(Git v2.98.0-rc0 is the first preview of 2.98, described in its release notes as the) Tj
+T*
+(antepenultimate release before Git 3.0. Changes include: git history squash combines a range of) Tj
+T*
+(commits into one and replays any descendants on top. git history now signs the commits it) Tj
+T*
+(rewrites when commit.gpgSign is set. git blame uses a .git-blame-ignore-revs file from the) Tj
+T*
+(working tre...) Tj
+T*
+() Tj
+T*
+(20. \(Untitled\)) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Wed, 02 Dec 2026 12:34:40 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/invisible-blog-posts/) Tj
+T*
+(?) Tj
+T*
+() Tj
+T*
+(21. A\(I\)rt-Directed Blog Posts) Tj
+T*
+(Source: Jim Nielsen?s Blog | Published: Wed, 02 Dec 2026 19:00:00 GMT) Tj
+T*
+(Link: https://blog.jim-nielsen.com/2026/art-directed-blog-posts/) Tj
+T*
+(Remember art-directed blog posts ? The idea is to create a bespoke design for each post unique) Tj
+T*
+(to its contents. Here?s an example from Jason Santa Maria?s site . I remember briefly trying) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4094 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(this. \(Sorry, I don?t have any links to share that are still alive; bad for you, probably) Tj
+T*
+(saving face for me.\) In trying, I learned a personal lesson I articulated years later in my) Tj
+T*
+(post ?Things Learned Blogging? : this is precisely why I avoid ?art directed? blog posts [?]) Tj
+T*
+(For me, anything that gets in the way of publishing, even the slightest bit, is a danger to) Tj
+T*
+(blogging. My blog was always meant to be, first and foremost, an outlet for refining my) Tj
+T*
+(thinking by writing. I found that once I started to gate publishing a post with editorial and) Tj
+T*
+(design work to make each post ?art-directed?, I began to flounder in my goal to write and) Tj
+T*
+(publish. But the thought came to me the other day: With LLMs, might it be worth trying) Tj
+T*
+(art-directed posts again? I could let the LLM do most of the ?work?, and I just nudge it in the) Tj
+T*
+(right direction? \(?Work? in quotes there because I?ll address the soundness of that logic) Tj
+T*
+(later.\) I figured I?d have a little fun and experiment with the idea by throwing a few posts at) Tj
+T*
+(the...) Tj
+T*
+() Tj
+T*
+(22. Pluralistic: Every book I reviewed in 2026 \(02 Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Wed, 02 Dec 2026 10:23:46) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/02/too-busy-writing/) Tj
+T*
+(Today's links Every book I reviewed in 2026: A shorter list than usual, to my lasting regret.) Tj
+T*
+(Hey look at this: Delights to delectate. Object permanence: Time Cube; Steve Albini v RIAA; V&A) Tj
+T*
+(drops reproduction fees; Egyptian port workers refuse to handle tear-gas; Little Printer;) Tj
+T*
+(Bandwidth hogs aren't; "Moving House"; Twitter buys company that hacked the Arab Spring;) Tj
+T*
+(Virtual toilets; Waverley Type-Writer; Edgar Bronfman, pirate; Fox, pirates; MPAA, pirates;) Tj
+T*
+(Dutch anti-pirates, pirates; MPAA, fraudsters; Sprint pre-loaded malware; Huge Croation) Tj
+T*
+(anti-corruption data-set; Chase exec admits fraud; Kids synthesize $2 version of Shkreli's $750) Tj
+T*
+(antimalarial; Trump loves torture; Fintech is a scam; Ireland's Facebook regulator can't) Tj
+T*
+(criticize Facebook. Upcoming appearances: Oxford, Santa Barbara, Montreal. Recent appearances:) Tj
+T*
+(Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like) Tj
+T*
+(I said, I'll keep writin' 'em. Colophon: All the rest. Every book I reviewed in 2026) Tj
+T*
+(\(permalink\) I didn't read enough books in 2026, and I'm feeling the lack. I read and reviewed) Tj
+T*
+(nearly two dozen books in 2025, and in 2026, it was just twelve. In my defense, I was writing) Tj
+T*
+(\(...) Tj
+T*
+() Tj
+T*
+(23. Anthropic & OpenAI should release their secret internal models) Tj
+T*
+(Source: Dwarkesh Podcast | Published: Wed, 02 Dec 2026 19:23:03 GMT) Tj
+T*
+(Link: https://www.dwarkesh.com/p/no-internal-external-gap) Tj
+T*
+(Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek) Tj
+T*
+(alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!) Tj
+T*
+() Tj
+T*
+(24. February 2021 Gwern.net Newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Sat, 13 Mar 2021 15:18:44 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/february-2021-gwernnet-newsletter) Tj
+T*
+(links on AI scaling, semaglutide, and ethicist ethics) Tj
+T*
+() Tj
+T*
+(25. Jan 2021 Gwern.net Newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Thu, 04 Feb 2021 20:23:01 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/jan-2021-gwernnet-newsletter) Tj
+T*
+(January 2021 gwern.net newsletter with links on AI scaling up and down.) Tj
+T*
+() Tj
+T*
+(26. December newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Sun, 10 Jan 2021 17:31:06 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/december-newsletter) Tj
+T*
+(December 2020 gwern.net newsletter with links on AI and technology; major new site feature:) Tj
+T*
+(fully-generalized recursive popups.) Tj
+T*
+() Tj
+T*
+(27. The Illusionist and the Conjurer) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 2292 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Source: Works on My Machine | Published: Tue, 24 Mar 2026 13:16:47 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-illusionist-and-the-conjurer) Tj
+T*
+(Penn & Teller have this philosophy about their craft.) Tj
+T*
+() Tj
+T*
+(28. The Collective Superstitions of People Who Talk to Machines) Tj
+T*
+(Source: Works on My Machine | Published: Sat, 14 Mar 2026 13:40:37 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-collective-superstitions-of-people) Tj
+T*
+(You had a technique.) Tj
+T*
+() Tj
+T*
+(29. The Ghost in the Funnel) Tj
+T*
+(Source: Works on My Machine | Published: Sat, 07 Mar 2026 14:35:35 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-ghost-in-the-funnel) Tj
+T*
+(Your Free Tier is Someone Else's Twenty-Minute Side Project) Tj
+T*
+() Tj
+T*
+(30. advent of places - elk ridge mobile home park) Tj
+T*
+(Source: computers are bad | Published: 01 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-01-advent-1.html) Tj
+T*
+(Here is a concept, or at least an idea: an advent calendar of places. These will be short,) Tj
+T*
+(minimally researched, and I will probably miss at least one day and catch up the next one. But) Tj
+T*
+(I think it will be fun, and perhaps compensate for the limited time I have to write full) Tj
+T*
+(articles around the holidays. Out of respect for everyone's inboxes, I will not email these out) Tj
+T*
+(each day - instead, I will email out a digest once or twice. And without further ado... There) Tj
+T*
+(are two ways to drive into the town of Los Alamos, Main Hill Road and what is commonly called) Tj
+T*
+(the truck route. Main Hill Road has a charismatic historic guard tower, which postdates the) Tj
+T*
+(famous Los Alamos Project gatehouse by a couple of decades but is genuinely historic, unlike) Tj
+T*
+(the reproduction of the better known structure across the road from it. The truck route is of) Tj
+T*
+(similar, later vintage. One of the reasons that Los Alamos was well suited for a secret) Tj
+T*
+(government laboratory is that it is genuinely hard to get to. The town sits on a series of) Tj
+T*
+(finger mesas, the "wrist" of the hand is a steep mountain and the fingers are surrounded by) Tj
+T*
+(steep cliffs. Main Hill Road wasn't easy to put in, and it still isn't that easy to drive,...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000154 00000 n 
+0000000224 00000 n 
+0000004564 00000 n 
+0000004690 00000 n 
+0000009273 00000 n 
+0000009399 00000 n 
+0000013697 00000 n 
+0000013823 00000 n 
+0000017830 00000 n 
+0000017958 00000 n 
+0000022105 00000 n 
+0000022233 00000 n 
+0000024578 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+24706
+%%EOF
