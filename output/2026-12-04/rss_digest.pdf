@@ -1,0 +1,548 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4344 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-04 09:48:28) Tj
+T*
+() Tj
+T*
+(1. Creating tables and data entry in Datasette \(Datasette Advent Day 3\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-03T23:59:21+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) Tj
+T*
+(Creating tables and data entry in Datasette \(Datasette Advent Day 3\) Today's video covers) Tj
+T*
+(creating tables in Datasette, inserting and updating data, altering tables, and setting up) Tj
+T*
+(foreign key and many-to-many relationships. It also features the new ability to set the "label) Tj
+T*
+(column" for a table \( added in Datasette 1.0a47 \), so that when that table is included in a) Tj
+T*
+(relationship Datasette knows which columns to use to summarize it. In this video I used this) Tj
+T*
+(uvx command to launch Datasette without needing to first install it: uvx --pre datasette) Tj
+T*
+(sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it) Tj
+T*
+(to create that sightings.db database if it does not yet exist, and the --root option gives me a) Tj
+T*
+(URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to) Tj
+T*
+(create and alter tables and insert data. Tags: youtube , datasette) Tj
+T*
+() Tj
+T*
+(2. datasette-graphql 3.1a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-03T19:04:57+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/3/datasette-graphql/) Tj
+T*
+(Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette) Tj
+T*
+(GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on) Tj
+T*
+(instances and tables that require authentication - whether the actor signed in with a cookie or) Tj
+T*
+(an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends) Tj
+T*
+(queries to the correct endpoint when Datasette is running with a base_url , including in) Tj
+T*
+(Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with) Tj
+T*
+(Datasette Lite was worthwhile because it means I can now link to live demos of different) Tj
+T*
+(queries without needing to run a dedicated server. The README has links to those in a bunch of) Tj
+T*
+(places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because) Tj
+T*
+(GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a) Tj
+T*
+(good story for running on a mobile phone. Tags: datasette , graphql) Tj
+T*
+() Tj
+T*
+(3. Quoting Matthew Prince) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-03T05:06:41+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/3/matthew-prince/) Tj
+T*
+(Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it?s a big) Tj
+T*
+(deal. No, we can?t give you all the details yet. But it is urgent to move encrypted systems to) Tj
+T*
+(post-quantum \(maybe more appropriately called post-AI\) standards. ? Matthew Prince , Cloudflare) Tj
+T*
+(CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft,) Tj
+T*
+(OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic ,) Tj
+T*
+(encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon ,) Tj
+T*
+(cloudflare) Tj
+T*
+() Tj
+T*
+(4. What does Windows ?posix-style delete? mean, and how do I get it?) Tj
+T*
+(Source: The Old New Thing | Published: Thu, 03 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/) Tj
+T*
+(Make the name go away faster. The post What does Windows ?posix-style delete? mean, and how do) Tj
+T*
+(I get it? appeared first on The Old New Thing .) Tj
+T*
+() Tj
+T*
+(5. Joint Statement on Transition to Post-Quantum Cryptography) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-03T15:47:14Z) Tj
+T*
+(Link: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) Tj
+T*
+(A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and) Tj
+T*
+(Oracle: We strongly support the guidance issued by the U.S. government urging organizations to) Tj
+T*
+(move to the algorithms in the National Institute of Standards and Technology \(NIST\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4705 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Post-Quantum Cryptography \(PQC\) standards and to accelerate the migration as soon as possible.) Tj
+T*
+(We are working to support organizations and governments in implementing this change across the) Tj
+T*
+(internet. The National Security Agency: ? Immediate Actions to Push Toward Post-Quantum ?.) Tj
+T*
+(Filippo Valsorda : Frustratingly, the implications are somewhat hard to interpret, especially) Tj
+T*
+(without background on what the NSA?s standing recommendations are. In this \(hastily drafted,) Tj
+T*
+(sorry\) post I will try to help decipher them, because the message is pretty clear reading) Tj
+T*
+(between the lines, and it is important and urgent. The audience is mostly other cryptography) Tj
+T*
+(engineers or security practitioners. For everyone else: as usual, make sure you can update) Tj
+T*
+(things. Techmeme?s roundup . ?) Tj
+T*
+() Tj
+T*
+(6. Jensen Huang?s Full Prepared Statement for Closed-Door Session With Lawmakers) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-03T00:31:16Z) Tj
+T*
+(Link: https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-stateme) Tj
+T*
+(nt-for-closed-door-session-with-lawmakers) Tj
+T*
+(Jensen Huang, 900 words in to his 1,200-word statement: I also recognize that this hearing) Tj
+T*
+(concerns not only our policy views, but questions about NVIDIA?s conduct and my own. Let me) Tj
+T*
+(address the concerns about possible chip diversion by Megaspeed and my relationship with Alice) Tj
+T*
+(Huang. It is my belief that: NVIDIA has complied with all applicable export control and) Tj
+T*
+(national security laws; NVIDIA has not sold restricted chips to any customer it believed was) Tj
+T*
+(diverting or would divert chips to China; Megaspeed did not divert chips to China, to the best) Tj
+T*
+(of my knowledge; and I do not believe that I ever provided sensitive or confidential) Tj
+T*
+(information about NVIDIA or anything else to Alice Huang. During my interactions with Alice) Tj
+T*
+(Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received) Tj
+T*
+(what is known as a defensive intelligence briefing about her from the U.S. government. I?m) Tj
+T*
+(dubious about points 2 and 3, but I hope it?s true. But it?s really weird and unusual that) Tj
+T*
+(Huang never received such a briefing. ?) Tj
+T*
+() Tj
+T*
+(7. Top Five Takeaways From Jensen Huang?s Transcribed Interview With the House Foreign) Tj
+T*
+(Affairs Committee) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-02T23:05:41Z) Tj
+T*
+(Link: https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang) Tj
+T*
+(-s-transcribed-interview-with-the-house-foreign-affairs-committee) Tj
+T*
+(Press release from the House Committee on Foreign Affairs \(which, until January, remains under) Tj
+T*
+(Republican control \): 1. Jensen Huang Could Not Recall Key Details About the Business He Built) Tj
+T*
+(and Currently Runs: Mr. Huang has had 27 days to prepare for this transcribed interview. Yet he) Tj
+T*
+(told two Congressional committees that he did not recall or know the following basic facts: how) Tj
+T*
+(many AI chips NVIDIA sold to Megaspeed, whether Megaspeed had any subsidiaries, what due) Tj
+T*
+(diligence on Megaspeed or Alice Huang that NVIDIA undertook, why NVIDIA stopped selling chips) Tj
+T*
+(to Megaspeed, and how much revenue NVIDIA derived from sales to Megaspeed. He said that he) Tj
+T*
+(thought before that Megaspeed had ?good operations.? 2. Does Not Recall if He Violated Terms of) Tj
+T*
+(His Security Clearance: Mr. Huang does not recall if he has an active security clearance but) Tj
+T*
+(stated he has had one at various points. He did not recall if he disclosed his extramarital) Tj
+T*
+(affairs that occurred while he held a security clearance to the United States government, as) Tj
+T*
+(required by the terms of such a clearance. He did not recall if he received training pursuant) Tj
+T*
+(to his security clearance, a standard step in receiving one. He did not rec...) Tj
+T*
+() Tj
+T*
+(8. The rehabilitation of a curve) Tj
+T*
+(Source: John D. Cook | Published: Thu, 03 Dec 2026 13:01:50 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/) Tj
+T*
+(In the NSA?s recent announcement urging everyone to adopt post-quantum encryption ASAP, there?s) Tj
+T*
+(one little line I?d like to expand on: Use Curve P-384 for all classification levels. There?s) Tj
+T*
+(an interesting story behind this technical detail. The term P-384 means nothing to most people.) Tj
+T*
+(Maybe the name reminds them of PT-109, a patrol boat commanded [?] The post The rehabilitation) Tj
+T*
+(of a curve first appeared on John D. Cook .) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4216 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(9. Regular primes) Tj
+T*
+(Source: John D. Cook | Published: Thu, 03 Dec 2026 11:29:40 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/03/regular-primes/) Tj
+T*
+(Bernoulli numbers often pop up in unexpected places. This post will discuss a connection) Tj
+T*
+(between Bernoulli numbers and Fermat?s last theorem. Bernoulli numbers When you take a calculus) Tj
+T*
+(class and get to Taylor series, you?ll no doubt see the series for sine and cosine. Maybe the) Tj
+T*
+(instructor presents the series for sine and you?re asked [?] The post Regular primes first) Tj
+T*
+(appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(10. Privacy horse trading) Tj
+T*
+(Source: John D. Cook | Published: Thu, 03 Dec 2026 02:48:07 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/) Tj
+T*
+(A prospective client used the term ?horse trading? on a call today to refer to trade-offs in) Tj
+T*
+(data privacy. I like it. You can?t answer the question ?is this piece of data PHI? in) Tj
+T*
+(isolation. When someone says ?is this field PHI? what they really mean is ?can a data set) Tj
+T*
+(containing this field meet [?] The post Privacy horse trading first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(11. PURL and VERS in Practice) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-03T11:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html) Tj
+T*
+(Let me share my pain with you. I maintain libraries for Package URLs and VERS version ranges in) Tj
+T*
+(Ruby \( purl , vers \) and Go \( purl , vers \), and ecosyste.ms and git-pkgs use them anywhere) Tj
+T*
+(manifests, lockfiles, SBOMs, registry metadata and advisories have to be joined up. In theory) Tj
+T*
+(the two specs make that kind of cross-ecosystem tooling easy. In practice there are more than) Tj
+T*
+(forty package types, every one of them has its own rules for names, case, versions and ranges,) Tj
+T*
+(and the specs cover some of those rules and leave the rest to me. Both specs are also still) Tj
+T*
+(changing, so I?m chasing them as well as the ecosystems. Pretty much every fix gets made twice,) Tj
+T*
+(once per language, then checked against whatever the ecosystem?s own tool does, and then) Tj
+T*
+(checked again a few months later when the spec text or its test suite has moved. Everything in) Tj
+T*
+(this post caught me out at least once, and I?ve linked the bug or spec thread where it) Tj
+T*
+(happened. Hardly any of it failed loudly, either: most of these bugs returned a successful) Tj
+T*
+(response with wrong or missing data in it, like an empty advisory list for a package that has) Tj
+T*
+(advisories or a cache entry for a different package, and a scanner reads an empty li...) Tj
+T*
+() Tj
+T*
+(12. The Internet of Letterboxes - ZG-102ZM review ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Thu, 03 Dec 2026 12:34:08 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/) Tj
+T*
+(My quest to review every ultra-cheap Zigbee device continues! Wouldn't you like to know when a) Tj
+T*
+(courier puts a letter or package through your letterbox? Of course you would! This is the) Tj
+T*
+(Hobeian ZG-102ZM - a vibration sensor which works with HomeAssistant. It costs around £3. It's) Tj
+T*
+(small and unobtrusively designed. Barely bigger than the two AAA batteries which slip into it.) Tj
+T*
+(It comes with a ?) Tj
+T*
+() Tj
+T*
+(13. The LessWrong House Style) Tj
+T*
+(Source: Fernando Borretti | Published: Fri, 04 Dec 2026 00:00:00 +1100) Tj
+T*
+(Link: https://borretti.me/article/the-lesswrong-house-style) Tj
+T*
+(Epistemic status: ingroup.) Tj
+T*
+() Tj
+T*
+(14. Pluralistic: A year in illustration \(2026 edition\) \(03 Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Thu, 03 Dec 2026 12:00:59) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/03/eating-the-elephant/) Tj
+T*
+(Today's links A year in illustration \(2026 edition\): Portrait of the artist as an old man. Hey) Tj
+T*
+(look at this: Delights to delectate. Object permanence: Gene Wolfe x Pringles; US AG funds) Tj
+T*
+(lurid anti-piracy ad; Only Twitter refuses to make a list of Muslims for Trump; Parliament) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4909 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(exempts itself from Snooper's Charter; My 2025 book reviews. Upcoming appearances: Oxford,) Tj
+T*
+(Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin') Tj
+T*
+(em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All) Tj
+T*
+(the rest. A year in illustration \(2026 edition\) \(permalink\) Yesterday, I posted my regrets) Tj
+T*
+(about how little reading I got done in 2026; today, though, I get to write about how happy I am) Tj
+T*
+(that I spent so much of 2026 making collages to illustrate my essays for Pluralistic:) Tj
+T*
+(https://pluralistic.net/2026/12/02/too-busy-writing/#read-only I am not a visual person by) Tj
+T*
+(nature. I've got terrible vision, and also terrible visual acuity and spatial sense. I know) Tj
+T*
+(this because I can compare myself to my wife. Not only is she a talented visual artist and) Tj
+T*
+(excellent draughtswoman, she also has the gift of spatial perception, such that she can look) Tj
+T*
+(acros...) Tj
+T*
+() Tj
+T*
+(15. Stable element ids in blog article lists) Tj
+T*
+(Source: Entropic Thoughts | Published: Thu, 03 Dec 2026 00:00:00 +0100) Tj
+T*
+(Link: https://entropicthoughts.com/stable-element-ids-in-article-list) Tj
+T*
+(I fixed something mildly annoying with the generation of this site again. Since I promised to) Tj
+T*
+(reveal what I changed any time I did, here it is. The focus of this change was a hacky function) Tj
+T*
+(that takes a dictionary linking tags to articles and converts it to an Org mode syntax tree,) Tj
+T*
+(with top-level headlines for the tags and headlines for each article under that. The easiest) Tj
+T*
+(way to intuit the result is probably to go to the tag listing on this site. Here?s the) Tj
+T*
+(function, in all its terrible unglory. In[1]: \(defun tw-article-entry-headlines \(entries\)) Tj
+T*
+("Create org-element API headlines for alist ENTRIES." \(append '\(org-data nil\) \(mapcar \(lambda) Tj
+T*
+(\(entry\) ;; An entry is an association list of tag ◊ articles. ;; For each such entry, make a) Tj
+T*
+(headline for the tag ... \(let \(\(tag-string \(format "%s" \(car entry\)\)\)\) \(tw-org-element-headline) Tj
+T*
+(1 tag-string `\(\("CUSTOM_ID" . ,\(concat "tag-" \(tw-slugify tag-string\)\)\)\) ;; ... and then a) Tj
+T*
+(headline for each article under it. \(mapcar \(lambda \(article\) \(let \(\(slug \(file-name-base) Tj
+T*
+(\(plist-get article :file\)\)\)\) \(tw-org-element-headline 2 \(tw-post-list-format-entry article\)) Tj
+T*
+(`\(\("HTML_CONTAINER_CLASS" . "article-entry"\) \("CUSTOM_ID" . ,\(concat "article-" slug\)\)\)\)\)\)...) Tj
+T*
+() Tj
+T*
+(16. advent of places - the GAPA site) Tj
+T*
+(Source: computers are bad | Published: 03 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-03-advent-3.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches. The) Tj
+T*
+(western side of Utah is a unique place. Besides the clashing influences of Utah Mormons and) Tj
+T*
+(Nevada gambling magnates, the influence of the Great Salt Lake has covered about 40 square) Tj
+T*
+(miles with nearly 150 million tons of salt. Known as the Bonneville Salt Flats for an Army) Tj
+T*
+(officer who surveyed them, the vast expanse of a flat white plane is especially useful for two) Tj
+T*
+(things: land speed record and waste disposal. The size and flatness of the salt flats makes) Tj
+T*
+(them an attractive place to drive very fast, and so people have, since 1914. The Bonneville) Tj
+T*
+(Speedway organizes a variety of events, the most famous of which are world record speed) Tj
+T*
+(attempts. The salt flats have seen a rocket-powered car scream by at 630 MPH, a speed at which) Tj
+T*
+(the long axis of the salt flats would go by in just over a minute. That record no longer) Tj
+T*
+(stands, but "Turbinator II's" 493.996 MPH run in 2018 remains the world record for a vehicle) Tj
+T*
+(propelled by its wheels. A rest stop along I-80's arrow-straight pass through the flats fos...) Tj
+T*
+() Tj
+T*
+(17. advent of places - cinelease studios) Tj
+T*
+(Source: computers are bad | Published: 02 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-02-advent-2.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches.) Tj
+T*
+(Albuquerque has a series of streets named after the materials that once made the region's) Tj
+T*
+(economy: from north to south, Gold, Silver, Lead, Coal, Iron, Stover. Wait, not that last one,) Tj
+T*
+(it's just named after someone, a late-19th-century character who had a hand in establishing) Tj
+T*
+(several governments here. Is Linda Stover, the county clerk who for years put her face on) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 743 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(billboards all over town, a descendant? For that matter, what about Bob Stover, former chief of) Tj
+T*
+(police? I think the answer to both questions is "yes," but I have not verified that because) Tj
+T*
+(these short posts are not supposed to require hours of research, even if I have a hard time) Tj
+T*
+(saying "no" to a good trivia question. Instead, I want to turn our focus to another material,) Tj
+T*
+(like Gold and Silver an element, that became a major factor in the growth of this city. If the) Tj
+T*
+(downtown streets had not long since been named in the 1980s, we would probably have a Silicon) Tj
+T*
+(Avenue instead of Stover. There are a lot of places named after that metal: besides...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004613 00000 n 
+0000004739 00000 n 
+0000009496 00000 n 
+0000009622 00000 n 
+0000013890 00000 n 
+0000014016 00000 n 
+0000018978 00000 n 
+0000019106 00000 n 
+0000019901 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+20029
+%%EOF
