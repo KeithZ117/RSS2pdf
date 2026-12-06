@@ -1,0 +1,426 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4513 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-06 16:36:53) Tj
+T*
+() Tj
+T*
+(1. Datasette Agent - an AI assistant for analyzing data in SQLite \(Datasette Advent Day 4\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-05T23:57:34+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/5/datasette-agent/) Tj
+T*
+(Datasette Agent - an AI assistant for analyzing data in SQLite \(Datasette Advent Day 4\) A video) Tj
+T*
+(introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and) Tj
+T*
+(explore data held in a SQLite database. This demo also shows Datasette Agent's integration with) Tj
+T*
+(Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in) Tj
+T*
+(the visualized data. I recorded the video using the agent.datasette.io preview instance, which) Tj
+T*
+(you can sign in to with GitHub \(authentication is there purely to discourage abuse\) to try out) Tj
+T*
+(Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent) Tj
+T*
+(calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent ,) Tj
+T*
+(datasette-charts) Tj
+T*
+() Tj
+T*
+(2. datasette-llm 0.2a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-05T23:12:52+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/5/datasette-llm/) Tj
+T*
+(Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm) Tj
+T*
+(dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to) Tj
+T*
+(Datasette which makes all of the standard LLM commands available. This means that you can) Tj
+T*
+(configure an API key like this: datasette llm keys set openai # Paste key here Previously you) Tj
+T*
+(needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool) Tj
+T*
+(install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm ,) Tj
+T*
+(datasette , generative-ai , datasette-agent , ai , llms) Tj
+T*
+() Tj
+T*
+(3. Quoting Joint statement from OpenAI and Anthropic) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-05T18:13:53+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) Tj
+T*
+(In recent months, while testing unreleased models, researchers at OpenAI and Anthropic) Tj
+T*
+(separately found weaknesses in some of the cryptography that protects the internet. The) Tj
+T*
+(weaknesses are in the underlying mathematics and have always existed. These findings do not) Tj
+T*
+(affect NIST?s post-quantum standards and they aren?t an immediate threat to the public. [...]) Tj
+T*
+(We strongly support the government?s call? to speed up the move to post-quantum) Tj
+T*
+(cryptography?the new standards rely on different math principles that do not share the same) Tj
+T*
+(weaknesses. These weaknesses are also unrelated to Anthropic?s recent papers on lattice) Tj
+T*
+(cryptography? . ? Joint statement from OpenAI and Anthropic , on recent advances in) Tj
+T*
+(cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai) Tj
+T*
+() Tj
+T*
+(4. OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven?t Found) Tj
+T*
+(an Even Vaguely Satisfying Replacement) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-05T18:20:23Z) Tj
+T*
+(Link: https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-c) Tj
+T*
+(hat-and-work-tabs-in-new-app/) Tj
+T*
+(Marcus Mendes, a month ago, at 9to5Mac: And as much as it felt like the writing had been on the) Tj
+T*
+(wall for its demise, now we have a date. According to a new message displayed to users when) Tj
+T*
+(they open ChatGPT Classic, the app will officially be retired on January 30, 2027. The banner) Tj
+T*
+(reads: ?This app will retire on January 30, 2027. Get the latest features in the new ChatGPT) Tj
+T*
+(app. Your full chat history comes with you, so you can pick up where you left off.? Clicking on) Tj
+T*
+(the banner leads users to the ChatGPT downloads page , where they can download the latest) Tj
+T*
+(version of the desktop app. I?ve been living with this for a month and it?s just terrible. It?s) Tj
+T*
+(bad enough that they only gave us three final months with their excellent native Mac app, but) Tj
+T*
+(they decided to leave a stinky dickover turd on the carpet for those three months. Not only) Tj
+T*
+(does ChatGPT Classic?s dickover banner obstruct your chats each time you launch the app, but) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4470 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(even if you leave it running, the dickover reappears each day. The only way to dismiss it is to) Tj
+T*
+(click it and open the dumb ChatGPT download web page. And you more or less have to dismiss it) Tj
+T*
+(because you can?t read the content at the top of the chat until you do. I...) Tj
+T*
+() Tj
+T*
+(5. David Sacks?s Pool Boy Is Cocky) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-24T16:30:58Z) Tj
+T*
+(Link: https://www.threads.com/@karaswisher/post/DgGBe_XI147) Tj
+T*
+(Kara Swisher, linking to a clip of Jason Calacanis almost getting kicked off a panel on MS NOW:) Tj
+T*
+(Jason Calacanis has been an unctuous toady and billionaire fellator for so long that it?s hard) Tj
+T*
+(to imagine him being anything else. Nilay Patel was on the same panel, and here?s a smart clip) Tj
+T*
+(of him handing Calacanis his bootlicking hat . Calacanis?s central argument is ? no) Tj
+T*
+(exaggeration ? that the fate not just of democracy but humanity itself rests on Jensen Huang) Tj
+T*
+(remaining in charge at Nvidia. That?s an argument that is taken as gospel in the AI-pilled wing) Tj
+T*
+(of X, but that looks absurd when made on national television in the face of reasoned pushback.) Tj
+T*
+(How this guy doesn?t get punched in the face once or twice a week I don?t know. ?) Tj
+T*
+() Tj
+T*
+(6. Jason Zengerle Profiles Treasury Secretary Scott Bessent for The New Yorker) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-24T15:43:21Z) Tj
+T*
+(Link: https://www.newyorker.com/magazine/2026/11/30/scott-bessent-profile) Tj
+T*
+(Bessent comes across as a far more interesting man than I gave him credit for: But, in the past) Tj
+T*
+(two years, Bessent has become one of the most consequential figures in the Trump) Tj
+T*
+(Administration. A former White House official called him ?the smartest person in the) Tj
+T*
+(Administration, by far.? Jason Miller, a longtime Trump adviser, said, of the Treasury) Tj
+T*
+(Secretary, ?There?s no other person whose name comes up more often for V.P. in ?28.? Steve) Tj
+T*
+(Bannon, Trump?s former chief strategist, went further: ?If Scott Bessent wanted it, I think he) Tj
+T*
+(could be the Republican nominee in 2028.? Let?s take that with a grain of salt. A year ago) Tj
+T*
+(Bannon was spouting off that it was a sure thing Trump was going to run for ? and win ? a third) Tj
+T*
+(term in 2028. Bannon?s a fucking nut. But it?s hard not to see Bessent as the most likable man) Tj
+T*
+(in a despicable administration: Even members of the Trump Administration have been subject to) Tj
+T*
+(Bessent?s wrath. In the early days of Trump?s second term, when Musk and the Department of) Tj
+T*
+(Government Efficiency were taking a chainsaw to the federal bureaucracy, Musk installed as) Tj
+T*
+(acting I.R.S. commissioner a senior official who had publicly accused the Biden Administration) Tj
+T*
+(of slow-wal...) Tj
+T*
+() Tj
+T*
+(7. Fun fact: HTML DOM addEventListener discards duplicates) Tj
+T*
+(Source: The Old New Thing | Published: Fri, 04 Dec 2026 15:00:32 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/) Tj
+T*
+(Can't do it twice, but what if you want to? The post Fun fact: HTML DOM addEventListener) Tj
+T*
+(discards duplicates appeared first on The Old New Thing .) Tj
+T*
+() Tj
+T*
+(8. Cryptography rumors are getting more specific) Tj
+T*
+(Source: John D. Cook | Published: Sat, 05 Dec 2026 13:55:09 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/05/dlp-attack/) Tj
+T*
+(Over the last couple weeks rumors of cryptographic progress have been getting more specific. At) Tj
+T*
+(first there were vague posts saying ?encryption is broken?, then ?RSA and ECC are broken?, and) Tj
+T*
+(now something more particular and more believable. What I?m hearing now is speculation that a) Tj
+T*
+(new algorithm reduces the security of an N-bit elliptic [?] The post Cryptography rumors are) Tj
+T*
+(getting more specific first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(9. This Week in Package Management: 5 December 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-05T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/05/this-week-in-package-management.html) Tj
+T*
+(This week?s package management news, gathered from the package manager OPML feed collection ,) Tj
+T*
+(my posts and boosts on Mastodon , and anything people sent me. Version control and forge news) Tj
+T*
+(is in the Wednesday This Week in Source Control roundup. Security mise 2026.11.15 to 2026.12.3) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4449 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(removes the ubi: backend , which downloaded and unpacked release binaries outside mise?s own) Tj
+T*
+(hardened download code. It had been deprecated since 2026.4.0, and configs that use it need to) Tj
+T*
+(switch to github: or gitlab: . OpenTofu 1.13.11 and 1.12.13 fix SSH connections for) Tj
+T*
+(provisioners, which checked a bastion host against host_key when bastion_host_key was the) Tj
+T*
+(setting meant for it. Provider metadata downloads from a network mirror are now bounded by the) Tj
+T*
+(Content-Length header. pixi 0.86.0 fixes GHSA-4mwr-4w2g-w948 , where pixi on Windows read a) Tj
+T*
+(system config file that any user could create. pixi lock --with-constraint re-locks with an) Tj
+T*
+(extra version constraint and minimal other changes, for moving off a dependency version named) Tj
+T*
+(in an advisory. Releases pnpm 12.25.0 to 12.27.0 installs command-line tools from outside the) Tj
+T*
+(npm registry. pnpm add gh@aqua:cli/cli installs a tool from its publisher?s release arc...) Tj
+T*
+() Tj
+T*
+(10. Reading List 12/05/2026) Tj
+T*
+(Source: Construction Physics | Published: Sat, 05 Dec 2026 13:02:24 GMT) Tj
+T*
+(Link: https://www.construction-physics.com/p/reading-list-12052026) Tj
+T*
+(BAAJA becoming law, a shrinking US population, China?s robot export controls, Taiwan?s return) Tj
+T*
+(to nuclear power, and more.) Tj
+T*
+() Tj
+T*
+(11. Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris) Tj
+T*
+(?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Sat, 05 Dec 2026 12:34:17 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-) Tj
+T*
+(matters-by-joel-morris/) Tj
+T*
+(This is a thoroughly interesting book about the basic structure of comedy. It's a bit like a) Tj
+T*
+(cook-book which goes into great chemical detail about how butter melts and why it tastes so) Tj
+T*
+(good, what temperature to use it, and which risks there are if you over-indulge - but without) Tj
+T*
+(teaching you how to fry an egg. This isn't a book for someone who wants to learn the structure) Tj
+T*
+(of writing a sitcom?) Tj
+T*
+() Tj
+T*
+(12. Pluralistic: Californians have the legal right to bypass customer service chatbots \(05) Tj
+T*
+(Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Sat, 05 Dec 2026 14:24:20) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/05/thank-you-come-again/) Tj
+T*
+(Today's links Californians have the legal right to bypass customer service chatbots: AI is what) Tj
+T*
+(you use if you don't care whether the job is done well. Hey look at this: Delights to) Tj
+T*
+(delectate. Object permanence: Lesbian sheep; Krishnas x Beatle-ashes; Gingerbread TIE Fighter;) Tj
+T*
+("Sun of Suns"; Trump didn't win, Democrats lost. Upcoming appearances: Oxford, San Francisco,) Tj
+T*
+(Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep) Tj
+T*
+(readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em.) Tj
+T*
+(Colophon: All the rest. Californians have the legal right to bypass customer service chatbots) Tj
+T*
+(\(permalink\) Any time a company fires a human and replaces them with AI, you can safely assume) Tj
+T*
+(the company doesn't care whether that task is done well. There are exceptions, but they are few) Tj
+T*
+(and far between. Broadly: When a company doesn't care about something, they use AI to do it.) Tj
+T*
+(Take customer service: for the vast majority of large firms, the point of "customer service") Tj
+T*
+(isn't to service customers. "Customer service" is how companies wage wars of attrition against) Tj
+T*
+(their customers. That's how a company can be "experiencing an unusually high call...) Tj
+T*
+() Tj
+T*
+(13. advent of places - mesa verde) Tj
+T*
+(Source: computers are bad | Published: 05 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-05-advent-5.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches. There) Tj
+T*
+(are 27 UNESCO World Heritage Sites, and my local loyalties require me to note that there are) Tj
+T*
+(three in New Mexico?the most of any state in the union. We're not talking about any of those) Tj
+T*
+(today, though. Our subject is close to the state line, but still decisively in Colorado: Mesa) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 832 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Verde National Park. Mesa Verde is located on a high plateau in the southwestern corner of) Tj
+T*
+(Colorado. In 1854, a Mormon missionary by the name of William D. Houghton was exploring the) Tj
+T*
+(region in the interest of proselytizing to the Navajo. Along the way, he happened across a set) Tj
+T*
+(of ancestral Puebloan ruins. The ancestors of today's Pueblo people occupied the area as early) Tj
+T*
+(as 10,000 years ago, but started to build structures close to 500 CE. The Four Corners region) Tj
+T*
+(saw extensive construction of stone structures, often very impressive in their size and fine) Tj
+T*
+(detail, around 1000 CE. Houghton's discovery was the first of many. In 1889, ruins at Goodman) Tj
+T*
+(Point became the first archaeological sites to receive protection from th...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000140 00000 n 
+0000000210 00000 n 
+0000004775 00000 n 
+0000004901 00000 n 
+0000009423 00000 n 
+0000009549 00000 n 
+0000014050 00000 n 
+0000014176 00000 n 
+0000015060 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+15188
+%%EOF
