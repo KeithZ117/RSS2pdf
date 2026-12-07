@@ -1,0 +1,658 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4517 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-07 17:32:21) Tj
+T*
+() Tj
+T*
+(1. Relentless positivity in big tech companies) Tj
+T*
+(Source: seangoedecke.com RSS feed | Published: Mon, 07 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/relentless-positivity-in-big-tech-companies/) Tj
+T*
+(In big tech companies, relentless positivity is at the same time a cultural norm, a political) Tj
+T*
+(tactic, and a survival strategy. As a general rule, you should to try to be as positive as you) Tj
+T*
+(can at all times. Better yet, you should build a reflex of positivity, so you can react in the) Tj
+T*
+(right way without having to think about it. Positivity is a defense mechanism You should) Tj
+T*
+(develop a reflex of positivity for the same reason that a boxer develops the reflex of) Tj
+T*
+(?shelling up?: bringing your gloves in tight against your temples and tucking your elbows close) Tj
+T*
+(to your ribs. When you get hit in the face, you naturally want to turn your head away and hold) Tj
+T*
+(your palms out, which is why you have to drill the other reaction until it becomes instinctive.) Tj
+T*
+(Likewise, when something bad happens at work ? when someone attempts to sabotage your project,) Tj
+T*
+(for instance ? the natural reaction is to complain or express discontent. Instead, you must be) Tj
+T*
+(able to deploy a learned reflex of positivity while you figure out what to do next. In) Tj
+T*
+(practice, this means being able to talk about someone as if they?ve been the most helpful,) Tj
+T*
+(friendly, polite, and useful colleague you?ve ever worked with, even if you deeply r...) Tj
+T*
+() Tj
+T*
+(2. LLM UI Smells & How to Avoid Them) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-07T05:33:18+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/7/llm-ui-smells/) Tj
+T*
+(LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text -) Tj
+T*
+("worth naming", "No X, no Y", "that's why X mattered", etc . The more you lean into tools like) Tj
+T*
+(Claude to help with UI design the more you start to notice the tells that show up in that) Tj
+T*
+(context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty) Tj
+T*
+(that I've encountered in my own experiments : Monospace "Eyebrows" & Tactical Furniture - those) Tj
+T*
+(weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.) Tj
+T*
+(Context Leakage in Copy & Headers where the model can't resist adding "All files processed) Tj
+T*
+(locally in your browser" to any tool that uses without uploading to a server. "Fingernail") Tj
+T*
+(Cards & Card Inception - Claude loves those cards with a colored curved border on the top!) Tj
+T*
+(Performative Marketing Copy , which Taylor describes as "Every screen reads like an insecure) Tj
+T*
+(startup landing page". The Gist is designed to be pasted into an agent to have it run an audit) Tj
+T*
+(pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.) Tj
+T*
+(Via Hacker News Tags: ai , generative-ai , llms , claude) Tj
+T*
+() Tj
+T*
+(3. Datasette Apps - build custom HTML+JS apps against your data in Datasette \(Datasette) Tj
+T*
+(Advent Day 6\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-06T21:40:29+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/6/datasette-apps/) Tj
+T*
+(Datasette Apps - build custom HTML+JS apps against your data in Datasette \(Datasette Advent Day) Tj
+T*
+(6\) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a) Tj
+T*
+(sandbox that allows them controlled access to run queries against attached databases. In this) Tj
+T*
+(video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican) Tj
+T*
+(sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette ,) Tj
+T*
+(datasette-apps) Tj
+T*
+() Tj
+T*
+(4. November sponsors-only newsletter) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-04T18:48:52+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/4/november/) Tj
+T*
+(I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor) Tj
+T*
+(\(or start a sponsorship now\) you can access it here . This month: LLM inflection points at AIE) Tj
+T*
+(Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External) Tj
+T*
+(sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3809 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(November My October newsletter can now be seen here , as a preview of what you'll get. Pay) Tj
+T*
+($10/month to stay a month ahead of the free copy! Tags: newsletter) Tj
+T*
+() Tj
+T*
+(5. Cursed circuits #7: incandescent gain control) Tj
+T*
+(Source: lcamtuf?s thing | Published: Sat, 05 Dec 2026 04:42:02 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain) Tj
+T*
+(Long is the way, and hard, that out of hell leads up to light.) Tj
+T*
+() Tj
+T*
+(6. Ontology #2: wish you were here) Tj
+T*
+(Source: lcamtuf?s thing | Published: Tue, 10 Nov 2026 03:16:45 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/ontology-2-wish-you-were-here) Tj
+T*
+(We offer no answers. Have a good day.) Tj
+T*
+() Tj
+T*
+(7. Quasi-logarithmic kitchen timer) Tj
+T*
+(Source: lcamtuf?s thing | Published: Thu, 05 Nov 2026 01:10:27 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/quasi-logarithmic-kitchen-timer) Tj
+T*
+(Like some of you, we have several kitchen appliances with integrated digital timers.) Tj
+T*
+() Tj
+T*
+(8. We Are Still Trying to Hire Software Engineers) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Mon, 07 Dec 2026) Tj
+T*
+(09:00:00 GMT) Tj
+T*
+(Link: https://idiallo.com/blog/we-are-still-hiring-software-engineers) Tj
+T*
+(Dear developers, we are still trying to hire you. It's just that there are five layers of) Tj
+T*
+(management between us. Whenever I hear someone say that AI is going to replace junior) Tj
+T*
+(developers, I am confused. Everything a junior developer does can be done by AI. I'd argue that) Tj
+T*
+(everything a senior developer does can also be done with AI at this point. I often answer with) Tj
+T*
+(a joke: "Is junior in the room with us right now?" I remember when the junior on my team was) Tj
+T*
+(let go during a layoff. To everyone in management, it felt like it had no impact whatsoever.) Tj
+T*
+(But if you were judging solely by metrics, there was a big dip in productivity \(tickets) Tj
+T*
+(resolved\). No one can type as fast as an LLM, but only the worst workplaces judge their) Tj
+T*
+(employees by lines of code. When I'm working on an aging product, I rarely need someone who can) Tj
+T*
+(type fast. Instead, I need someone who can take responsibility for the product and understand) Tj
+T*
+(the risks involved in working with it. For that, you need someone with experience in the field.) Tj
+T*
+(We still need to fill these positions, but by the time the job description travels through a) Tj
+T*
+(few hiring managers, it is refracted right back to us as a Claude subscription. One thing t...) Tj
+T*
+() Tj
+T*
+(9. Jensen Huang?s timeline may be falling apart) Tj
+T*
+(Source: Marcus on AI | Published: Thu, 03 Dec 2026 17:07:36 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) Tj
+T*
+(As I write this, Nvidia?s CEO Jensen Huang is testifying live in the US Senate. Senator Warren) Tj
+T*
+(opened the proceedings by calling him a liar. Both parties are grilling him.) Tj
+T*
+() Tj
+T*
+(10. Levent Alpˆge has solved the Riemann Hypothesis with help of Claude! What does it) Tj
+T*
+(mean?) Tj
+T*
+(Source: Marcus on AI | Published: Sun, 22 Nov 2026 18:37:02 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann) Tj
+T*
+(And why isn?t it immediately rescuing the market?) Tj
+T*
+() Tj
+T*
+(11. Breaking: Anthropic stock is crashing, and AI stocks have lost over 50% in 5 months.) Tj
+T*
+(Source: Marcus on AI | Published: Fri, 20 Nov 2026 14:20:06 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/breaking-anthropic-stock-is-crashing) Tj
+T*
+(Anthropic, which dropped steadily after its opening yesterday, is set to drop nearly 10% more) Tj
+T*
+(at the opening bell.) Tj
+T*
+() Tj
+T*
+(12. WorkOS: Internal Apps, Protected From Day One) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4680 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Source: Daring Fireball | Published: 2026-12-06T21:20:13Z) Tj
+T*
+(Link:) Tj
+T*
+(http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) Tj
+T*
+(My thanks to WorkOS for sponsoring DF this past week. Anyone can vibe-code an internal app now.) Tj
+T*
+(But how is it protected? That?s what WorkOS solved with Atlas: company sign-in and access) Tj
+T*
+(controls baked into every app from the first deployment, so you never rebuild auth app-by-app.) Tj
+T*
+(It extends to every connection, API, and integration. Admins approve which tools your apps can) Tj
+T*
+(reach, and builders use them without putting an API key in the app. Keys live in one place, so) Tj
+T*
+(there?s no per-app key rotation and no permissions to manage across your fleet. Get access and) Tj
+T*
+(find out more today . ?) Tj
+T*
+() Tj
+T*
+(13. Winners of the 2026 App Store Awards ? Including Not Boring Camera as iPhone App of) Tj
+T*
+(the Year) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-06T21:17:20Z) Tj
+T*
+(Link:) Tj
+T*
+(https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/) Tj
+T*
+(Apple Newsroom: The 2026 App Store Award winners reflect the breadth and quality of what?s) Tj
+T*
+(offered on the App Store, showing the remarkable range of what developers are building across) Tj
+T*
+(Apple platforms. \(Not Boring\) Camera helps iPhone users unlock their most creative techniques) Tj
+T*
+(through colorful design and delightful effects. With Siri AI, it?s even easier to capture) Tj
+T*
+(images, switch cameras, set timers, and more. Mockup empowers everyone to design the app or) Tj
+T*
+(website of their dreams on iPad, and with expanded Siri integration, creating a new sketch or) Tj
+T*
+(searching for a project is seamless. Things 3 makes to-do lists more manageable on Mac with its) Tj
+T*
+(elegant task manager, helping users stay organized. Museas on Apple Vision Pro whisks users to) Tj
+T*
+(immersive spatial galleries, allowing them to experience the world?s greatest works of art from) Tj
+T*
+(their own homes. Bevel excels on Apple Watch, translating health metrics into an actionable) Tj
+T*
+(road map. Letterboxd turns the process of discovering great films into a shared passion by) Tj
+T*
+(bringing the insights of millions of movie lovers to Apple TV. What a delightful list of) Tj
+T*
+(winners. Things is far from new ? their Mac release notes start with version 0.8a gai...) Tj
+T*
+() Tj
+T*
+(14. Semafor: ?Hours Before Huang?s Reinstatement, Trump Called Nvidia?s Board to Argue for) Tj
+T*
+(His Return?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-11-23T16:00:29Z) Tj
+T*
+(Link: https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvidia-ceo) Tj
+T*
+(Rohan Goswami and Shelby Talcott, reporting for Semafor this morning: US President Donald Trump) Tj
+T*
+(had dialed into Nvidia?s board meeting to argue for Jensen Huang?s return, hours before the) Tj
+T*
+(company reinstated the ousted CEO, according to people familiar with the matter. [...]) Tj
+T*
+(?President Trump was totally involved and this is a great decision by the NVIDIA board. We have) Tj
+T*
+(to protect our geniuses,? White House communications director Steven Cheung said. I remember) Tj
+T*
+(when Republicans were the party that thought the government should stay out of business matters) Tj
+T*
+(. If you wouldn?t support \(say\) President Gavin Newsom or Jon Ossoff calling into a Sunday) Tj
+T*
+(night emergency board meeting to put his thumb on the scale of a hiring decision, you can only) Tj
+T*
+(support Trump doing it if you?re an avowed hypocrite. \(Which, admittedly, is part of the) Tj
+T*
+(admission requirements for MAGA.\) ?The Board believes Jensen is the right person to lead) Tj
+T*
+(Nvidia, and that his reinstatement is in the best interests of our stockholders, employees,) Tj
+T*
+(partners and customers,? Harvey Jones, who was elevated at the time of Huang?s Nov. 12 ouster) Tj
+T*
+(to board chairman, said in a statement. Harvey Jones, six days ago, on Nvidia?s earnings...) Tj
+T*
+() Tj
+T*
+(15. Goldilocks and Elliptic Curve Cryptography) Tj
+T*
+(Source: John D. Cook | Published: Sun, 06 Dec 2026 13:49:36 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/06/ed448/) Tj
+T*
+(Until very recently, it was widely believed that elliptic curve cryptography \(ECC\) over a field) Tj
+T*
+(with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES) Tj
+T*
+(with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most) Tj
+T*
+(elliptic curves currently used [?] The post Goldilocks and Elliptic Curve Cryptography first) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3641 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(16. Born Against) Tj
+T*
+(Source: Fernando Borretti | Published: Mon, 07 Dec 2026 00:00:00 +1100) Tj
+T*
+(Link: https://borretti.me/article/born-against) Tj
+T*
+(On fate, human agency, and what we owe to the dead.) Tj
+T*
+() Tj
+T*
+(17. Every Book I Read in the Last Year) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Sun, 06 Dec 2026 12:34:21 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/) Tj
+T*
+(I've read 74 books since this time last year. Someone once asked my how I read so much - the) Tj
+T*
+(boring answer is that I prefer reading to most other things \(other than blogging\). My eReader) Tj
+T*
+(can hold more books than I'll ever finish in my lifetime. That's equally comforting and) Tj
+T*
+(terrifying. Here's a pretty montage of all their covers, then we'll get on to the stats.) Tj
+T*
+(Fiction / Non-Fiction: 36:38?) Tj
+T*
+() Tj
+T*
+(18. November newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Fri, 04 Dec 2020 00:40:13 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/november-newsletter) Tj
+T*
+(November 2020 gwern.net newsletter with links on DL and genomics scaling, dark mode rewrite, 1) Tj
+T*
+(essay, and 1 opera review \('The Ring' cycle\).) Tj
+T*
+() Tj
+T*
+(19. October 2020 news) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Sun, 01 Nov 2020 21:42:39 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/october-2020-news) Tj
+T*
+(October 2020 gwern.net newsletter with links on AI scaling, Euclid; further site reorganization) Tj
+T*
+(& improvement.) Tj
+T*
+() Tj
+T*
+(20. September 2020 News) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Mon, 26 Oct 2020 13:40:32 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/september-2020-news) Tj
+T*
+(September 2020 gwern.net newsletter with links on DRL and AI scaling, psychiatric disorders; no) Tj
+T*
+(reviews.) Tj
+T*
+() Tj
+T*
+(21. Seeing Red) Tj
+T*
+(Source: Tedium: The Dull Side of the Internet. | Published: Sun, 06 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform) Tj
+T*
+(Why I built a custom stack, an Astro-based CMS, for my many random content websites. Including) Tj
+T*
+(this one, which just got it today.) Tj
+T*
+() Tj
+T*
+(22. Six Years of Mathematics) Tj
+T*
+(Source: Susam Pal | Published: 2026-12-06T00:00:00Z) Tj
+T*
+(Link: https://susam.net/msc-maths.html) Tj
+T*
+(Earlier this year, I completed my Master's in Mathematics at the Open University in Milton) Tj
+T*
+(Keynes, United Kingdom. In the final year of the six-year programme, I worked on a dissertation) Tj
+T*
+(in algebraic graph theory, which I submitted in May. In July, I learnt that I had earned a) Tj
+T*
+(Distinction for my dissertation and an overall Distinction for the degree. I received my degree) Tj
+T*
+(certificate in September. All of this began six years ago as a hobby, prompted by a comment I) Tj
+T*
+(read on the Internet. Contents An Intriguing Internet Comment Six Modules, Six Years Analytic) Tj
+T*
+(Number Theory Calculus of Variations Coding Theory Galois Theory The Dissertation An Intriguing) Tj
+T*
+(Internet Comment I signed up for my first module after reading this intriguing comment by) Tj
+T*
+(EliRivers on Hacker News \(HN\): I did a Masters in Maths with the OU, continuously over five and) Tj
+T*
+(a half years. It was brutal. The percentage of people who make it all the way to the end is) Tj
+T*
+(savagely low \(although you can cash in your chips part-way through for a lesser, but still) Tj
+T*
+(impressive, post-graduate award\). It's guided, and the tutors are available to help, and) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4122 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(there's the help of your fellows in the forums, but it's very much on you; this doe...) Tj
+T*
+() Tj
+T*
+(23. Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come) Tj
+T*
+(from?) Tj
+T*
+(Source: Downtown Doug Brown | Published: Sun, 06 Dec 2026 23:35:11 +0000) Tj
+T*
+(Link: https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up) Tj
+T*
+(-where-did-their-cpld-bitstream-come-from/) Tj
+T*
+(Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through) Tj
+T*
+(an extremely tedious reverse engineering project that would have otherwise been way too crazy) Tj
+T*
+(to work on \(even by my standards\), and in the process discovered what I believe are two GPL) Tj
+T*
+(violations. If you don?t enjoy reading [?]) Tj
+T*
+() Tj
+T*
+(24. Open Source, SaaS, and the Silence After Unlimited Code Generation) Tj
+T*
+(Source: Works on My Machine | Published: Sat, 28 Feb 2026 14:50:23 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/open-source-saas-and-the-silence) Tj
+T*
+(The End of Feedback) Tj
+T*
+() Tj
+T*
+(25. From Nodes to Stories, Fiction as a Tool for Thinking) Tj
+T*
+(Source: Works on My Machine | Published: Thu, 26 Feb 2026 15:01:48 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/from-nodes-to-stories-fiction-as) Tj
+T*
+(On Saturday I wrote about what happens when a fundamental input gets cheap and new categories) Tj
+T*
+(of activity explode in ways nobody predicts.) Tj
+T*
+() Tj
+T*
+(26. The Great Zipper of Capitalism) Tj
+T*
+(Source: Works on My Machine | Published: Sun, 22 Feb 2026 14:45:23 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-great-zipper-of-capitalism) Tj
+T*
+(On Pizzas, CSVs, and Building for Markets That Don't Exist Yet) Tj
+T*
+() Tj
+T*
+(27. advent of places - the taos gorge bridge) Tj
+T*
+(Source: computers are bad | Published: 06 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-06-advent-6.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches. I) Tj
+T*
+(grew up in a bridge city. Portland has so many bridges that they form a part of the civic) Tj
+T*
+(identity. I went to a bridge summer camp, twice. We toured the city's eclectic collection of) Tj
+T*
+(trusses, arches, bascules. Here in Duke City, we have something in common with the Rose City:) Tj
+T*
+(Albuquerque is also bisected by a river. What we do not share is a fondness for bridges. I) Tj
+T*
+(found this to be very strange when I first moved here. Albuquerque has surprisingly few river) Tj
+T*
+(crossings, and they're all very low key. Every crossing of the Rio Grande is a simple beam) Tj
+T*
+(bridge. None of them have names, which might not be so bad if one of the them didn't carry) Tj
+T*
+(Bridge Boulevard, leading to the uncomfortable temptation to call it the "Bridge bridge" \(this) Tj
+T*
+(conundrum is usually solved by calling it the Barelas bridge\). Because of a sister city) Tj
+T*
+(relationship, Sasebo, in Japan, has a bridge called the Albuquerque bridge. Despite carrying) Tj
+T*
+(only pedestrians, it is much finer and more interesting than any of the bridges we have her...) Tj
+T*
+() Tj
+T*
+(28. If Europe does not support the ICC, then what good is Europe?) Tj
+T*
+(Source: Bert Hubert's writings | Published: Sun, 06 Dec 2026 11:25:00 +0100) Tj
+T*
+(Link:) Tj
+T*
+(https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/) Tj
+T*
+(The US threats against the International Crime Court are vile: Washington has denounced the) Tj
+T*
+(court over arrest warrants issued for Israeli officials including Prime Minister Benjamin) Tj
+T*
+(Netanyahu, and an investigation into actions of US soldiers in Afghanistan, which the ICC says) Tj
+T*
+(is ?deprioritized.? The US sanctions, designed to stifle the ICC?s ability to operate, ?will) Tj
+T*
+(take ?effect in April 2027. Rubio suggested that if the court tried to enforce its rulings) Tj
+T*
+(against Americans, Washington would respond with force.) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 37 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+() Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000154 00000 n 
+0000000224 00000 n 
+0000004793 00000 n 
+0000004919 00000 n 
+0000008780 00000 n 
+0000008906 00000 n 
+0000013638 00000 n 
+0000013764 00000 n 
+0000017458 00000 n 
+0000017586 00000 n 
+0000021761 00000 n 
+0000021889 00000 n 
+0000021977 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+22105
+%%EOF

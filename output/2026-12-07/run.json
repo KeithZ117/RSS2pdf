@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-07T17:32:21",
+  "entry_count": 28,
+  "error_count": 9,
+  "errors": [
+    "[network] https://rachelbythebay.com/w/atom.xml -> <urlopen error [Errno 101] Network is unreachable>",
+    "[network] https://skyfall.dev/rss.xml -> HTTP Error 404: Not Found",
+    "[network] https://joanwestenberg.com/rss -> HTTP Error 404: Not Found",
+    "[xml] https://dfarq.homeip.net/feed/ -> not well-formed (invalid token): line 1, column 0",
+    "[network] https://hey.paris/index.xml -> <urlopen error [Errno -5] No address associated with hostname>",
+    "[network] https://beej.us/blog/rss.xml -> HTTP Error 429: Too Many Requests",
+    "[network] https://www.tedunangst.com/flak/rss -> <urlopen error [Errno -2] Name or service not known>",
+    "[network] https://aresluna.org/main.rss -> HTTP Error 429: Too Many Requests",
+    "[network] https://www.filfre.net/feed/ -> <urlopen error [Errno 101] Network is unreachable>"
+  ]
+}
