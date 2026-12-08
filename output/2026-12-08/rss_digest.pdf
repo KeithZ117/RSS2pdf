@@ -1,0 +1,546 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4571 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-08 19:41:41) Tj
+T*
+() Tj
+T*
+(1. The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette) Tj
+T*
+(\(Datasette Advent Day 7\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-07T23:57:32+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/7/llm/) Tj
+T*
+(The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette \(Datasette) Tj
+T*
+(Advent Day 7\) I've expanded the scope of my advent calendar series to include other projects in) Tj
+T*
+(the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest) Tj
+T*
+(features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning) Tj
+T*
+(support: LLM can now display reasoning tokens from models as grey text on standard error, and) Tj
+T*
+(those get logged and made available via the Python API as well. The second is the llm openai) Tj
+T*
+(endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint) Tj
+T*
+(in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command) Tj
+T*
+(I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a) Tj
+T*
+(photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model) Tj
+T*
+(Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a) Tj
+T*
+(demo of a feature I added to datasette-llm today: an interface for managing with models are) Tj
+T*
+(available within LLM for which purposes. Tags: youtube , ai , datasette , openai , ge...) Tj
+T*
+() Tj
+T*
+(2. A web app for running live transcription through Cohere Transcribe 2) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-07T21:46:56+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/7/transcribe-2/) Tj
+T*
+(Cohere released their new Transcribe 2 family of speech-to-text models this morning - two) Tj
+T*
+(models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude) Tj
+T*
+(Opus 5.5 help build a web app for exercising the models which upgrades them to handle live) Tj
+T*
+(transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full) Tj
+T*
+(model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I) Tj
+T*
+(read about the new models on my phone this morning, and since I have Claude Code Remote Control) Tj
+T*
+(configured I kicked off a remote session on my MacBook Pro to have Claude install the model and) Tj
+T*
+(figure out how to run it. After some iteration - almost all of it through my phone, previewing) Tj
+T*
+(the app via Tailscale - I had something that worked really well. The code is at) Tj
+T*
+(simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to) Tj
+T*
+(transcribe audio against either of the two models \(or both of them at once\). The best feature) Tj
+T*
+(is the live transcription mode, which displays results directly as you talk. Live transcription) Tj
+T*
+(isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect sm...) Tj
+T*
+() Tj
+T*
+(3. datasette-llm 0.3a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-07T07:03:41+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/7/datasette-llm-2/) Tj
+T*
+(Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the) Tj
+T*
+(default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings) Tj
+T*
+(in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the) Tj
+T*
+(page shows a history of who changed what. #14 Today's advent calendar video includes a demo of) Tj
+T*
+(this feature at 4m26s . It looks like this: Tags: llm , datasette) Tj
+T*
+() Tj
+T*
+(4. The Raspberry Pi 5 can FINALLY go to sleep) Tj
+T*
+(Source: Jeff Geerling | Published: Mon, 07 Dec 2026 14:50:00 -0600) Tj
+T*
+(Link: https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/) Tj
+T*
+(The Raspberry Pi 5 finally has sleep?more specifically, Suspend to RAM . It's in beta for the) Tj
+T*
+(Pi 5, 500, 500+, and Compute Module 5?any Pi running the BCM2712. This has been possible since) Tj
+T*
+(launch, it just needed firmware and kernel support. I remember asking about it back when I) Tj
+T*
+(visited the Pi headquarters in 2023. They told me it wasn't a priority at the time. Apparently) Tj
+T*
+(2026 is when it became a priority, and I tested how it works.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4542 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+() Tj
+T*
+(5. Lisa Jackson Is Taking the Helm of Laurene Powell Jobs?s Foundation to Combat Climate) Tj
+T*
+(Change) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-08T00:29:27Z) Tj
+T*
+(Link: https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-stre) Tj
+T*
+(et.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO) Tj
+T*
+(David Gelles, reporting for The New York Times \(gift link\): Laurene Powell Jobs, one of the) Tj
+T*
+(world?s richest women and the widow of the Apple co-founder Steve Jobs, intends to spend more) Tj
+T*
+(than $3.4 billion to combat climate change over the next decade. She has named Lisa P. Jackson,) Tj
+T*
+(who ran the Environmental Protection Agency under President Barack Obama, to lead the effort.) Tj
+T*
+(Ms. Jackson will take over in April as chief executive of Waverley Street Foundation, a) Tj
+T*
+(nonprofit organization funded by Ms. Powell Jobs that is focused on expanding access to clean) Tj
+T*
+(energy and promoting sustainable agriculture. Ms. Powell Jobs started Waverley Street with $3.5) Tj
+T*
+(billion in 2021, and the foundation has spent roughly $1 billion of that to date, though,) Tj
+T*
+(because of investment gains, the foundation still has about $3.4 billion in assets. The goal is) Tj
+T*
+(to disburse the remaining funds within a decade. One thing Powell Jobs and Jackson have in) Tj
+T*
+(common is that they both strike me as very practical minded. I don?t know what a foundation) Tj
+T*
+(like this can do about a problem so large and, at the moment, seemingly intractable. But a lot) Tj
+T*
+(of large seemingly-intractable problems have been solved, or at least mitigated,...) Tj
+T*
+() Tj
+T*
+(6. [Sponsor] Copilot Money) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-07T22:04:07Z) Tj
+T*
+(Link: https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_cam) Tj
+T*
+(paign=daringfireball_120726&promo=DARING) Tj
+T*
+(Copilot Money brings your spending, budgets, investments, and net worth together on iPhone,) Tj
+T*
+(iPad, Mac, and Web. Now it has a Money Assistant, live first on iPhone. It?s a proactive AI) Tj
+T*
+(agent that tidies up your transactions, notices when your spending shifts, and lines up) Tj
+T*
+(suggestions for you to approve. Have a bigger question, like whether you?re on track to retire?) Tj
+T*
+(Just ask. Your financial data stays yours, and isn?t sold or used to train outside AI models.) Tj
+T*
+(Using Claude or ChatGPT? The Copilot Connector brings your data there as well. DF readers get) Tj
+T*
+(two months free with code DARING . ?) Tj
+T*
+() Tj
+T*
+(7. ?Down the Drain?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-07T19:50:06Z) Tj
+T*
+(Link: https://leancrew.com/all-this/2026/12/down-the-drain/) Tj
+T*
+(Dr. Drang: I?ve complained a couple of times about poorly made graphs on Paul Krugman?s blog,) Tj
+T*
+(so it?s only fair that I recognize a really good one. It wasn?t made by him, but at least he) Tj
+T*
+(had the good taste to include it. [...] It?s from Charles Kindleberger?s The World in) Tj
+T*
+(Depression: 1929?1939 , first published in 1973 and apparently a classic in the field of) Tj
+T*
+(economics. I can?t judge Kindleberger as an economist, but he sure makes a good plot. Excellent) Tj
+T*
+(information design. Drang calls out a few clever details I didn?t immediately notice, including) Tj
+T*
+(the way that this design does not allow seasonal variation to distract from the narrative. ?) Tj
+T*
+() Tj
+T*
+(8. Pluralistic: Ben Hatke's "Home/World" \(07 Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Mon, 07 Dec 2026 10:01:18) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/07/phineas-fogged/) Tj
+T*
+(Today's links Ben Hatke's "Home/World": A graphic memoir of a modern circumnavigation. Hey look) Tj
+T*
+(at this: Delights to delectate. Object permanence: OED x sf; KPMG v linking; Yahoo v webrings;) Tj
+T*
+(Media execs steal entire music catalogs; USAF melts your face; Alan Moore on Frank Miller v) Tj
+T*
+(Occupy; Copyright v human rights; W3C as arms-dealer; One size all = universal; The Reverse) Tj
+T*
+(Centaur's Guide to Criticizing AI; Documentaries v copyright; "You will"; "Planesrunner"; What) Tj
+T*
+(is "political capitalism?" Upcoming appearances: Oxford, San Francisco, Alameda, Santa Barbara,) Tj
+T*
+(Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep) Tj
+T*
+(writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Ben) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4465 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Hatke's "Home/World" \(permalink\) One day, Ben Hatke \(a renowned kids' graphic novel creator,) Tj
+T*
+(circus arts aficionado and archer\) walked out of the eastern door of his home in Virginia and) Tj
+T*
+(started walking; he kept walking \(and sailing, driving and taking trains\) until he'd gone all) Tj
+T*
+(the way around the world and come to the western door of his home. Home/World is his graphic) Tj
+T*
+(memoir of the journey: https://us.macmillan.com/books/9781250370181/homewo...) Tj
+T*
+() Tj
+T*
+(9. API design note: Avoiding the mutex trap) Tj
+T*
+(Source: The Old New Thing | Published: Mon, 07 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/) Tj
+T*
+(Avoid giving important information to someone who can't do anything about it. The post API) Tj
+T*
+(design note: Avoiding the mutex trap appeared first on The Old New Thing .) Tj
+T*
+() Tj
+T*
+(10. Goldilocks and Solinas Primes) Tj
+T*
+(Source: John D. Cook | Published: Mon, 07 Dec 2026 21:05:48 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/) Tj
+T*
+(The original Goldilocks prime Mark Hamburg called the prime number p = 2448 ? 2224 ? 1 the) Tj
+T*
+(Goldilocks prime for two reasons. First, the number has the form of the polynomial whose root) Tj
+T*
+(defines the golden ratio ?≤ ? ? ? 1. Second, the elliptic curve he designed for encryption,) Tj
+T*
+(Ed448, has a base field of order [?] The post Goldilocks and Solinas Primes first appeared on) Tj
+T*
+(John D. Cook .) Tj
+T*
+() Tj
+T*
+(11. Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Mon, 07 Dec 2026 12:34:11 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/) Tj
+T*
+(Here's a tiny display, with WiFi, powered by USB-C, which is pretty hackable and costs less) Tj
+T*
+(than a fiver. Well, depending on what AliExpress's algorithm thinks you'll pay. I got this for) Tj
+T*
+(£3 from the fine retailer at "Shop1105404926" - purveyors of high quality, low price, certainly) Tj
+T*
+(not explosive, discount electronics. Operation is simple - plug in to USB-C power supply \(it) Tj
+T*
+(happily took a PD ?) Tj
+T*
+() Tj
+T*
+(12. In Defence of Lockfiles) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-07T18:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html) Tj
+T*
+(I got nerd sniped by Mike McQuaid last week and I?ve been thinking about it all weekend, mostly) Tj
+T*
+(while walking the dogs. He posted : For the manyth time this year, upgrading your dependencies) Tj
+T*
+(is a good idea. Maybe lockfiles were a bad idea. I?ve written about lockfiles quite a few times) Tj
+T*
+(over the past year: Docker as the lockfile for system packages , whether lockfiles could just) Tj
+T*
+(be SBOMs , lockfile support for GitHub Actions , lockfile format design , a lockfile for import) Tj
+T*
+(maps and how lockfiles killed vendoring . I agree with Mike that everyone should be updating) Tj
+T*
+(their dependencies regularly, but I think lockfiles are one of the best features language) Tj
+T*
+(package managers have. Reasons These are the things I think lockfiles help with: Deploys : Two) Tj
+T*
+(servers deploying the same commit install the same versions, whether they run seconds apart) Tj
+T*
+(with a release published in between or one is added by the autoscaler on Friday to a fleet) Tj
+T*
+(deployed on Monday. I wrote about a team whose servers ended up on different apt package) Tj
+T*
+(versions depending on when each instance launched. Speed : Installs are faster, because the) Tj
+T*
+(resolver has already run and the package manager only has to download the versio...) Tj
+T*
+() Tj
+T*
+(13. Netlitics: Mentions for My Netlify Sites) Tj
+T*
+(Source: Jim Nielsen?s Blog | Published: Mon, 07 Dec 2026 19:00:00 GMT) Tj
+T*
+(Link: https://blog.jim-nielsen.com/2026/netlitics/) Tj
+T*
+(I?ve written about how I use Netlify?s \(undocumented\) analytics APIs to send myself a daily) Tj
+T*
+(email detailing what pages are popular on my blog and where the links are coming from. It?s) Tj
+T*
+(been quite useful because it cues me in on a few things I find particularly interesting, such) Tj
+T*
+(as: When my site has a surge in traffic \(Hacker News, some newsletter, etc.\). When a personal) Tj
+T*
+(blog links to my writing. When an old post suddenly becomes popular. The script that makes this) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4573 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(all work has been humming along nicely, but then I got the sad news that Val Town is winding) Tj
+T*
+(down . So to keep this little nugget running, I needed to migrate it somewhere else. Initially) Tj
+T*
+(I set it up as a function in Netlify. But every once in a while, I want some optionality to the) Tj
+T*
+(data I?m viewing, e.g. ?What about the last 30 days of data for my blog?? Or, ?What about the) Tj
+T*
+(last 24 hours of data, but for my notes blog ?? So I figured, why not just make a tiny little) Tj
+T*
+(web app? \(That question is my kryptonite.\) Pretty quickly I had something working, so I) Tj
+T*
+(figured: ?Why withhold this from the world?? I removed the part that reads an env var for) Tj
+T*
+(accessing Netlify, and instead I asked the LLM to set up a simple ?sign in with N...) Tj
+T*
+() Tj
+T*
+(14. Weekly Update 533: The LifeStance Breach) Tj
+T*
+(Source: Troy Hunt | Published: Tue, 08 Dec 2026 07:33:31 GMT) Tj
+T*
+(Link: https://www.troyhunt.com/weekly-update-533/) Tj
+T*
+(It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the) Tj
+T*
+(details of that LifeStance breach are already a little hazy. Things have gone nuts in data) Tj
+T*
+(breach land just since then, and I won't delve into that) Tj
+T*
+() Tj
+T*
+(15. The Links We Leave Behind) Tj
+T*
+(Source: IT Notes | Published: Tue, 08 Dec 2026 09:51:00 +0100) Tj
+T*
+(Link: https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/) Tj
+T*
+(In 2009, when I still had an ADSL line that came from an exchange far enough away for the) Tj
+T*
+(choice of modem to matter, I wrote down the results of a few tests. The Thomson SpeedTouch) Tj
+T*
+(ST605 managed to stay connected at 704 kbit/s, which was a good result on that line \(one of the) Tj
+T*
+(other modems couldn't even detect the carrier\). In the end I kept the ST716WL, even though it) Tj
+T*
+(was a little slower, because it already did Wi-Fi and VoIP and I could unplug two other boxes.) Tj
+T*
+(This was the sort of thing I used to write about on my old Italian blog . In February 2013,) Tj
+T*
+(someone discussing ADSL modems on Hardware Upgrade pasted a link to the article:) Tj
+T*
+(http://www.dragas.net/?p=233 . Until recently, if you followed that link, you ended up on my) Tj
+T*
+(homepage. This is slightly worse than a 404 if you're trying to check which links still work,) Tj
+T*
+(since the server says everything is fine and, if you don't know what used to be there, the) Tj
+T*
+(homepage gives you very little reason to think otherwise. The curious thing is that I'd already) Tj
+T*
+(dealt with this in 2015, when I moved the blog from WordPress to Pelican . I wanted a directory) Tj
+T*
+(of HTML files that I could serve on practically anything, without having to keep WordPress...) Tj
+T*
+() Tj
+T*
+(16. The Tech Stack for My First Book) Tj
+T*
+(Source: Refactoring English | Published: Mon, 07 Dec 2026 00:00:00 +0000) Tj
+T*
+(Link: https://refactoringenglish.com/blog/tech-stack-first-book/) Tj
+T*
+(I recently completed my first book, Refactoring English . I learned a lot in the process, but) Tj
+T*
+(the biggest surprise was how bad software is for writing a book. When I saw other developers) Tj
+T*
+(talk about the custom tooling they?d built for their books, I thought, ?They got bored of) Tj
+T*
+(writing and overengineered their tools. I?m smart. I?ll just write a simple book with boring,) Tj
+T*
+(off-the-shelf tools.? By the end of my book, I?d created a custom Markdown compiler,) Tj
+T*
+(specialized linters, a visual differ, and a build system that generated custom fonts on the) Tj
+T*
+(fly.) Tj
+T*
+() Tj
+T*
+(17. advent of places - sugarite canyon) Tj
+T*
+(Source: computers are bad | Published: 07 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-07-advent-7.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches.) Tj
+T*
+("Nearly all outdoor recreation activities are possible," the Energy, Minerals, and Natural) Tj
+T*
+(Resources Department says, under a bright red "boil water advisory." Here in New Mexico, state) Tj
+T*
+(parks fall under the "EMNRD." There are 35 of them, with a decided bias towards lakes) Tj
+T*
+(considering our limited supply. Many of these are artificial lakes, created by Corps of) Tj
+T*
+(Engineers dams, and it has long been customary for the Corps of Engineers to develop) Tj
+T*
+(recreational facilities and then hand them over to the state for operation. Bluewater,) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 569 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Brantley, Caballo, Clayton... just the first four of these in the alphabet. It's not a hard) Tj
+T*
+(rule, though, some of the state parks are even a bit stranger. Northeast of Raton, there is a) Tj
+T*
+(deep canyon between a cluster of mesas. It's called Sugarite Canyon, pronounced like) Tj
+T*
+("sugar-eat," although the etymology has become a matter of confusion. The history of the site) Tj
+T*
+(is a bit difficult to untangle as well, in part because of its first oddity: the City of Raton) Tj
+T*
+(owns it. Sometime in...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004840 00000 n 
+0000004966 00000 n 
+0000009560 00000 n 
+0000009686 00000 n 
+0000014203 00000 n 
+0000014329 00000 n 
+0000018955 00000 n 
+0000019083 00000 n 
+0000019704 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+19832
+%%EOF
