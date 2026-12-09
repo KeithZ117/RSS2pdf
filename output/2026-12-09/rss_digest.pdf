@@ -1,0 +1,624 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4311 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-09 20:24:53) Tj
+T*
+() Tj
+T*
+(1. datasette 1.0a48) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-09T05:52:48+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/9/datasette/) Tj
+T*
+(Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A) Tj
+T*
+(new table filter form, which now includes autocomplete search against foreign keys and common) Tj
+T*
+(values. There's a video demo in the PR . A much improved UI for creating restricted API tokens.) Tj
+T*
+(I demonstrated that one in yesterday's advent calendar video. Users with the trust-query) Tj
+T*
+(permission can now created trusted stored queries through the web UI. Previously these could) Tj
+T*
+(only be created in a static configuration file. Trusted queries are queries that anyone can) Tj
+T*
+(execute even if they don't have permission to interact with the underlying tables. Users can) Tj
+T*
+(now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a) Tj
+T*
+(data import, or drop a single file onto a table in order to insert more data. Video in PR . You) Tj
+T*
+(can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors) Tj
+T*
+(, datasette , annotated-release-notes) Tj
+T*
+() Tj
+T*
+(2. dbshare.town publishes SQLite databases via AT Protocol and Bluesky) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-09T04:01:29+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/9/dbshare-town/) Tj
+T*
+(dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of) Tj
+T*
+(Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media) Tj
+T*
+(posts, images, and videos, but the underlying PDS \(Personal Data Server\) mechanism can host) Tj
+T*
+(files of other types as well, and the protocol actively supports experimentation with different) Tj
+T*
+(formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and) Tj
+T*
+(also supports private databases thanks to the new Spaces mechanism , which entered public beta) Tj
+T*
+(on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel) Tj
+T*
+(census , compiled into a SQLite database. You can see the dbshare.town page for that here , but) Tj
+T*
+(note that the actual data is stored in my PDS. If you click the "Open in Datasette Lite" link) Tj
+T*
+(you'll get a URL like this one: https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.ho) Tj
+T*
+(st.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6v) Tj
+T*
+(g6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud) Tj
+T*
+(2d.db Which decodes to: ...?url=https://shimeji.us-east.host.bsky....) Tj
+T*
+() Tj
+T*
+(3. The Datasette JSON API \(Datasette Advent Day 8\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-08T23:58:28+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) Tj
+T*
+(The Datasette JSON API \(Datasette Advent Day 8\) A video introduction to the Datasette 1.0 alpha) Tj
+T*
+(JSON API , for both reading and modifying data. Data modifications require API keys, so I) Tj
+T*
+(demonstrate the new interface for creating an API key that can take action on your behalf using) Tj
+T*
+(all or a subset of your account's permissions. Tags: json , youtube , datasette) Tj
+T*
+() Tj
+T*
+(4. Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day) Tj
+T*
+(Source: Krebs on Security | Published: Wed, 09 Dec 2026 00:42:14 +0000) Tj
+T*
+(Link:) Tj
+T*
+(https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) Tj
+T*
+(Microsoft today released updates to plug more than 1,300 security holes in Windows and related) Tj
+T*
+(software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned) Tj
+T*
+(that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or) Tj
+T*
+(send email from vulnerable Exchange Server mailboxes.) Tj
+T*
+() Tj
+T*
+(5. ? Britches Resizing) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-09T02:31:09Z) Tj
+T*
+(Link: https://daringfireball.net/2026/12/britches_resizing) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4518 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(So it?s a dire company-threatening crisis that Apple is ?layering AI technology and Siri) Tj
+T*
+(assistant capabilities within its existing app-based operating system and interface?, because) Tj
+T*
+(OpenAI, Google, Meta, and Anthropic are ... *checks notes* ... layering AI technology and) Tj
+T*
+(assistant capabilities atop Apple?s existing app-based OS and interface?) Tj
+T*
+() Tj
+T*
+(6. More on the New MacOS 27.3 Warnings: ?Two Steps Forward and an Awkward Shuffle Back??) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-08T22:48:49Z) Tj
+T*
+(Link: https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-s) Tj
+T*
+(huffle-back/) Tj
+T*
+(Jason Snell at Six Colors: It feels like every time Apple does something related to alerts on) Tj
+T*
+(the Mac ? a noble calling! ? it ends up rolling out something that goes too far, someone inside) Tj
+T*
+(Apple yells about it, and it gets toned down into something that?s less atrocious. Foisting) Tj
+T*
+(user-hostile UI on the very users you are trying to protect is not good. To my recollection,) Tj
+T*
+(the HIG never said anything like ?Don?t breed resentment?, but that?s because it didn?t seem) Tj
+T*
+(like it needed to be written down. See also: Chance Miller, at 9to5Mac : This is a total mess.) Tj
+T*
+(I was chatting with Gruber as he was working on this article, and it took both of us multiple) Tj
+T*
+(tries to pin down exactly what the intended behavior is for the System & App Protection) Tj
+T*
+(Override settings. The other changes in macOS 27.3 are reasonable, including the updates to) Tj
+T*
+(Full Disk Access. I don?t know why Apple is being so obstinate about this System & App) Tj
+T*
+(Protection Override change in particular. There were a couple of moments this morning, chatting) Tj
+T*
+(with Miller, where I thought I was losing my mind. That?s really what pushed me to write the) Tj
+T*
+(whole thing up ? to save others from the same. The oddest thing about the whole situat...) Tj
+T*
+() Tj
+T*
+(7. ? MacOS 27.3?s Live Activity Indicator for ?System & App Protection Override?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-08T19:02:12Z) Tj
+T*
+(Link: https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override) Tj
+T*
+(If everything gets a warning, nothing gets a warning.) Tj
+T*
+() Tj
+T*
+(8. Why did Steve Ballmer?s parody Windows 1.0 advertisement say ?except in Nebraska? at) Tj
+T*
+(the end?) Tj
+T*
+(Source: The Old New Thing | Published: Tue, 08 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/) Tj
+T*
+(An obsolete cultural reference. The post Why did Steve Ballmer?s parody Windows 1.0) Tj
+T*
+(advertisement say ?except in Nebraska? at the end? appeared first on The Old New Thing .) Tj
+T*
+() Tj
+T*
+(9. Self-hosting email is easier than ever) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Tue, 08 Dec 2026) Tj
+T*
+(22:00:00 GMT) Tj
+T*
+(Link: https://idiallo.com/blog/self-hosting-email-is-easier-than-ever) Tj
+T*
+(The biggest lie in tech is the S in SMTP. It stands for Simple Mail Transfer Protocol, and) Tj
+T*
+(there is nothing simple about it . For the past 20 years, I've had this recurring thought of) Tj
+T*
+(managing my own email. In fact, I did so when this domain was still new. It was a complicated) Tj
+T*
+(process of installing software I didn't understand. Whenever something worked, I had copied and) Tj
+T*
+(pasted several things from the internet until it did, without ever knowing which one made it) Tj
+T*
+(work. Then Gmail would suddenly start blocking my server. Well, now we live in the golden age) Tj
+T*
+(of automation. With AI you can write a single prompt and build a React app, write a Kubernetes) Tj
+T*
+(manifest, or debug a rare race condition in Rust. The barrier to entry for many technical) Tj
+T*
+(fields has collapsed. So, naturally, I thought, "Hey, what if I self-host my own email again?") Tj
+T*
+(No, no, I'm not touching this domain name. Those emails will continue to be served by) Tj
+T*
+(corporations, unfortunately. But I recently bought ibrahimadiallo.com, which is the actual) Tj
+T*
+(spelling of my name, \( there is a story there \). It would be the perfect domain to try hosting) Tj
+T*
+(a new email and not care too much if it doesn't work out. So I have the domain, a $6-a...) Tj
+T*
+() Tj
+T*
+(10. Inside the Intel 8087 chip: logarithm algorithms) Tj
+T*
+(Source: Ken Shirriff's blog | Published: 2026-12-08T09:33:50.814-08:00) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4751 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Link: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) Tj
+T*
+(In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086) Tj
+T*
+(microprocessor that powered the IBM PC and other systems. The 8087 was highly desirable for) Tj
+T*
+(numerical applications such as CAD and spreadsheets because it sped up floating-point) Tj
+T*
+(operations by a factor of 100. 1 The 8087 provides two logarithm instructions, the slowest and) Tj
+T*
+(most complicated of all its instructions. 2 The difficulty is that the logarithm is a) Tj
+T*
+(transcendental function, so it can't be computed with elementary functions, but must be) Tj
+T*
+(approximated. The challenge for the 8087's designers was to develop a highly accurate algorithm) Tj
+T*
+(that was as fast as possible given the hardware at the time. They developed a complicated) Tj
+T*
+(hybrid algorithm based on an efficient technique called CORDIC, combined with a rational) Tj
+T*
+(polynomial approximation that dramatically improves the accuracy. In this article, I examine) Tj
+T*
+(the microcode that implements the logarithm, which turned out to be much more complicated than) Tj
+T*
+(I expected. I'll also discuss the history of the 8087's logarithm algorithm, which dates back) Tj
+T*
+(to 1617, as well as an implausible claim that Richard Feynman invented this logarithm algorithm) Tj
+T*
+(during th...) Tj
+T*
+() Tj
+T*
+(11. Announcing Helmet v9) Tj
+T*
+(Source: Evan Hahn \(dot com\) | Published: Tue, 08 Dec 2026 00:00:00 -0600) Tj
+T*
+(Link: https://evanhahn.com/helmet-9/) Tj
+T*
+(I?m pleased to announce the next major version of Helmet.js , my module that sets) Tj
+T*
+(security-related HTTP headers. This major version brings a few breaking changes that I don?t) Tj
+T*
+(expect to cause issues for most people. I dropped unsupported Node.js versions and tightened) Tj
+T*
+(some invalid/unusual inputs. You can see the full changelog here . Helmet is designed to be) Tj
+T*
+(low-maintenance, so I tried to make minimal breaking changes. For example, I?ve maintained a) Tj
+T*
+(number of legacy aliases for years. I?d love to remove these, but that could be slightly) Tj
+T*
+(disruptive to people who don?t want to update their code, so I keep them around. A little extra) Tj
+T*
+(work for me saves a lot of extra work for downstream users! I looked at this year?s download) Tj
+T*
+(numbers and was surprised to see that Helmet has exceeded 600 million downloads. This is almost) Tj
+T*
+(3× as much as last year! It?s a small utility that you might not even need , but I?m honored) Tj
+T*
+(that so many people have tried it.) Tj
+T*
+() Tj
+T*
+(12. Gig Review: BareNaked Ladies - Yuletide Ride London ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Tue, 08 Dec 2026 12:34:07 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/) Tj
+T*
+(I had moved to Canada for university back when "Stunt" was in its ascendancy. By the time I got) Tj
+T*
+(back to the UK, everyone knew "One Week" and were sharing dozens of pirated MP3s of the band's) Tj
+T*
+(various appearances. Fast forward a quarter of a century, I randomly saw a poster for BNL) Tj
+T*
+(playing the Apollo and grabbed the last available seat. I skipped most of the warm-up act. As I) Tj
+T*
+(walked in to the?) Tj
+T*
+() Tj
+T*
+(13. This Week in Source Control: 9 December 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-09T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/09/this-week-in-source-control.html) Tj
+T*
+(This week?s version control and forge news, gathered from release feeds for source control) Tj
+T*
+(clients and forges, the Lobsters vcs tag , Hacker News, and my boosts on Mastodon . Package) Tj
+T*
+(management news is in the Saturday This Week in Package Management roundup. Security go-git) Tj
+T*
+(v6.0.0-beta.2 validates pack indexes, commit-graph files and packfiles more strictly. It) Tj
+T*
+(rejects objects shorter than their declared size and checks pack offsets against the memory) Tj
+T*
+(mapping. Control characters in sideband messages are masked. Ref names and symref targets from) Tj
+T*
+(ls-refs are validated, and path validation is fixed across storage and worktree operations. The) Tj
+T*
+(beta also decodes shallow updates for SHA-256 repositories and fixes object-format handling on) Tj
+T*
+(push. It reads the loose- packs that git maintenance writes, and CherryPick is removed from the) Tj
+T*
+(stable worktree API. go-git v5.19.4 updates golang.org/x/net and golang.org/x/crypto to) Tj
+T*
+(versions marked as security releases. In Git v2.98.0-rc1 , git cvsexportcommit -W invokes git) Tj
+T*
+(directly when restoring HEAD , so shell metacharacters in a branch name are passed as literal) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4242 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(text. git apply reports malformed diff --git headers as errors where it used to hit a...) Tj
+T*
+() Tj
+T*
+(14. Pluralistic: 2027's public domain is a MONSTER \(09 Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Wed, 09 Dec 2026 10:24:35) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/09/drac-frank-jek/) Tj
+T*
+(Today's links 2027's public domain is a MONSTER: This is what they took from you. Hey look at) Tj
+T*
+(this: Delights to delectate. Object permanence: Silly molecules; Junk aviation security;) Tj
+T*
+(Standardized tests suck; Pardon for Turing; Carbon-fiber violin; "Same Difference"; Chatbot) Tj
+T*
+(toys spy on kids; Elvis impersonator's massive Enterprise replica; Mr Robot v movie hackers;) Tj
+T*
+(Trade secrets v vaccine waivers; Euphemisms for "corporate crime"; Rosetta Project; ESPer say) Tj
+T*
+(skeptics are ESP-suppressing psychics; "Yellow Kid Weil"; Commute Chelsea; Gibson on privacy;) Tj
+T*
+(GCHQ v Africa; Elite hobbies are the best tax dodges; Musk's Blue Tick scam. Upcoming) Tj
+T*
+(appearances: San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've) Tj
+T*
+(been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said,) Tj
+T*
+(I'll keep writin' 'em. Colophon: All the rest. 2027's public domain is a MONSTER \(permalink\) In) Tj
+T*
+(1998, Congress ripped into America's collective memory and culture, inflicting a deep gash that) Tj
+T*
+(has only just begun to heal, a generation later. The healing began on January 1, 2019, and it's) Tj
+T*
+(been getting better every year, and every year, it gets better faster. What happene...) Tj
+T*
+() Tj
+T*
+(15. Thought-Terminating Copes) Tj
+T*
+(Source: Fernando Borretti | Published: Wed, 09 Dec 2026 00:00:00 +1100) Tj
+T*
+(Link: https://borretti.me/article/thought-terminating-copes) Tj
+T*
+(How people avoid uncomfortable thoughts about the future.) Tj
+T*
+() Tj
+T*
+(16. The Great SiliConspiracy) Tj
+T*
+(Source: Ed Zitron's Where's Your Ed At | Published: Tue, 08 Dec 2026 17:38:24 GMT) Tj
+T*
+(Link: https://www.wheresyoured.at/the-great-siliconspiracy/) Tj
+T*
+(If you liked this piece, you should subscribe to my premium newsletter, and you can subscribe) Tj
+T*
+(on the following links: $70 a year , $18 a quarter , or $7 a month . In return, you get a) Tj
+T*
+(weekly premium newsletter that dives deep into the finances of the AI) Tj
+T*
+() Tj
+T*
+(17. He drew from the heaven the strange, fierce fire) Tj
+T*
+(Source: Entropic Thoughts | Published: Tue, 08 Dec 2026 00:00:00 +0100) Tj
+T*
+(Link: https://entropicthoughts.com/victory) Tj
+T*
+(Before the electric telegraph, humans didn?t have a concept of simultaneity over greater) Tj
+T*
+(distances than one could see a fire. Before the electric telegraph, the fastest way to get a) Tj
+T*
+(message between two towns 500 km apart was with a horse-and-rider relay team. That means a) Tj
+T*
+(pre-arranged sequence of stations with rested horses and riders. The rider would switch onto a) Tj
+T*
+(fresh horse every two hours, and the riders would be swapped every 12 hours. The team could) Tj
+T*
+(carry a note between these towns in three days. If something happened in one of the towns ?) Tj
+T*
+(like the death of a ruler or something similarly substantial ? even two days later they would) Tj
+T*
+(still not know about it in the town over. They would continue to live their lives as if it had) Tj
+T*
+(never happened, because there was literally no way it could influence their lives. They might) Tj
+T*
+(even receive directives by the dead ruler while the message of his death was still traveling) Tj
+T*
+(over there. This tight a relay route was unusual, so a more reasonable rule of thumb is) Tj
+T*
+(something like 50 km per day. An event, like the death of a ruler, happened not instantly, but) Tj
+T*
+(continuously. It happened first where it actually happened. Then it happened again the n...) Tj
+T*
+() Tj
+T*
+(18. Who Paid for Your Assistant's Opinion?) Tj
+T*
+(Source: Simone Salis | Published: Tue, 08 Dec 2026 14:00:00 GMT) Tj
+T*
+(Link: https://simone.org/seeding/) Tj
+T*
+(Advertising and propaganda were always the same technique. The machines just merged the) Tj
+T*
+(checkout.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3644 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(19. Life has seven secrets but I can only remember one at a time) Tj
+T*
+(Source: Experimental History | Published: Tue, 08 Dec 2026 16:30:26 GMT) Tj
+T*
+(Link: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) Tj
+T*
+(OR: putting the me in lobotomy) Tj
+T*
+() Tj
+T*
+(20. Announcing post-quantum signatures) Tj
+T*
+(Source: Keygen Blog | Published: Tue, 08 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://keygen.sh/blog/announcing-post-quantum-signatures/) Tj
+T*
+(Introducing support for ML-DSA-87, a NIST-standardized post-quantum signature algorithm,) Tj
+T*
+(alongside ECDSA P-384, for CNSA compliance.) Tj
+T*
+() Tj
+T*
+(21. Out and About) Tj
+T*
+(Source: Anil Dash | Published: 2026-12-08T00:00:00Z) Tj
+T*
+(Link: https://anildash.com/2026/12/08/out-and-about/) Tj
+T*
+(Recently, I've decided to get back out in the world a little bit, and engage more directly) Tj
+T*
+(about some of the bigger challenges in tech \(as well as the opportunities!\) by talking to a) Tj
+T*
+(broad swath of journalists and writers. One of the things I'm most excited about is that they) Tj
+T*
+(reach audiences that are different than the folks I write to here, and I get to try to tell the) Tj
+T*
+(story in a different way. It's been several years since I'd actively engaged in these kinds of) Tj
+T*
+(media appearances, and I've been pleasantly surprised at how hungry many folks are for someone) Tj
+T*
+(to talk in plain language about what's going on, what's broken, and how we fix it. So, I've) Tj
+T*
+(rounded up a number of recent conversations I've had, and pieces where I spent some time) Tj
+T*
+(talking to the writer. If you like what I write here, you might find these interesting, too! Al) Tj
+T*
+(Jazeera?s UpFront : Can we build a more ethical AI future? I was delighted to get to sit down) Tj
+T*
+(with Marc Lamont Hill, someone whose work I appreciate deeply. His Al Jazeera English show) Tj
+T*
+(UpFront was a rare opportunity to talk at more length, and hopefully with more substance and) Tj
+T*
+(nuance, than the usual pace of quick quotes or social media posts. We got into th...) Tj
+T*
+() Tj
+T*
+(22. advent of places - the bdm rooftop solar array) Tj
+T*
+(Source: computers are bad | Published: 08 Dec 2026 00:00:00 UT) Tj
+T*
+(Link: https://computer.rip/2026-12-08-advent-8.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches.) Tj
+T*
+(Albuquerque's inventory of vast repurposed commercial buildings extends beyond the) Tj
+T*
+(semiconductor fabs of the I-25 corridor. On the south side of the city, near the Sunport,) Tj
+T*
+(there's a large stretch of office buildings and business parks that formed around the Air Force) Tj
+T*
+(Base. The home of numerous defense contractors and aerospace companies, both small and large,) Tj
+T*
+(these buildings have had good years and bad years according to the ebb and flow of defense) Tj
+T*
+(spending. Now that defense contracting has been largely monopolized in Texas and Northern) Tj
+T*
+(Virginia, it's mostly bad years. Some of the largest of these buildings are living out their) Tj
+T*
+(senescence as charter high schools. Off of Randolph Road, which takes University Boulevard on) Tj
+T*
+(its strange eastward jog to join Yale between the off-airport parking lots \(Burqueños are) Tj
+T*
+(loving all this local geography\), a wide parkway called Randolph Court terminates at a) Tj
+T*
+(roundabout entrance to a vast, empty parking lot. A picnic shelter type of structure, I suspect) Tj
+T*
+(once the...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004580 00000 n 
+0000004706 00000 n 
+0000009276 00000 n 
+0000009402 00000 n 
+0000014205 00000 n 
+0000014331 00000 n 
+0000018626 00000 n 
+0000018754 00000 n 
+0000022451 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+22579
+%%EOF
