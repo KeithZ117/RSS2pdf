@@ -1,0 +1,568 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4365 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-12 00:08:11) Tj
+T*
+() Tj
+T*
+(1. Dragon Labs CR-8 8-channel SDR is great for RF experiments) Tj
+T*
+(Source: Jeff Geerling | Published: Fri, 11 Dec 2026 09:00:00 -0600) Tj
+T*
+(Link: https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/) Tj
+T*
+(This is the Dragon Labs CR-8. It's a receive-only 8-channel SDR designed for coherent) Tj
+T*
+(phase-aligned reception, meaning you can use it for RF direction finding \(wayfinding\),) Tj
+T*
+(diversity reception, and other interesting RF experiments. The CR-8 is on Crowd Supply right) Tj
+T*
+(now for $650 \(crowdfunding caveats apply\), and Dragon Labs sent a board to me a few months ago) Tj
+T*
+(for testing. But quick aside: if you're new to the world of SDR \(Software Defined Radio\), start) Tj
+T*
+(with an RTL-SDR. A good starter kit with one radio is $50 on Amazon , and if you grow tired of) Tj
+T*
+(the hobby, you won't have buyer's remorse \(especially since the things are so darn useful!\).) Tj
+T*
+() Tj
+T*
+(2. Unpatched critical vulnerabilities in orjson) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-11T08:30:19+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) Tj
+T*
+(Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in) Tj
+T*
+(the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a) Tj
+T*
+(patched version. If you use it to handle JSON from untrusted sources \(a very common use case) Tj
+T*
+(for that library\) you should act now. Removing it entirely or switching to the new meteorjson) Tj
+T*
+(fork are two good options. You should also check that none of the software or libraries you use) Tj
+T*
+(depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227) Tj
+T*
+(million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.) Tj
+T*
+(Tags: json , python , security) Tj
+T*
+() Tj
+T*
+(3. sqlite-utils migrations, for repeatably applying schema changes to a SQLite database) Tj
+T*
+(\(Advent Day 10\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-10T23:29:13+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) Tj
+T*
+(sqlite-utils migrations, for repeatably applying schema changes to a SQLite database \(Advent) Tj
+T*
+(Day 10\) I added database migrations to sqlite-utils in version 4 in July, then today I extended) Tj
+T*
+(them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how) Tj
+T*
+(you can use the CLI tool to create and modify tables, recording those changes in a) Tj
+T*
+(migrations.py file that can then be applied to other copies of the same database. Here's the) Tj
+T*
+(relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils) Tj
+T*
+() Tj
+T*
+(4. sqlite-utils 4.3) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-10T23:17:18+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/10/sqlite-utils/) Tj
+T*
+(Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar) Tj
+T*
+(video about migrations in sqlite-utils inspired me to add a new feature: you can now create and) Tj
+T*
+(update migration files using the CLI . Here's an example: sqlite-utils create-table) Tj
+T*
+(creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\) Tj
+T*
+(creatures weight float --record -R is short for --record - in both cases it means that instead) Tj
+T*
+(of applying the specified change to the database that change should instead be written to a) Tj
+T*
+(migrations.py file. Having constructed that file, you can apply those migrations to a database) Tj
+T*
+(like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite) Tj
+T*
+() Tj
+T*
+(5. Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model) Tj
+T*
+(Source: Krebs on Security | Published: Fri, 11 Dec 2026 13:07:34 +0000) Tj
+T*
+(Link: https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botne) Tj
+T*
+(t-model/) Tj
+T*
+(Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United) Tj
+T*
+(Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4729 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus --) Tj
+T*
+(currently transitioning to a new brand name "Enigmoss" -- has adopted a botnet-like) Tj
+T*
+(infrastructure that can rapidly swap in a new customer-facing storefront and brand if the) Tj
+T*
+(exchange's domains are seized or sanctioned.) Tj
+T*
+() Tj
+T*
+(6. Are we ever gonna have open source AI?) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Thu, 10 Dec 2026) Tj
+T*
+(22:08:14 GMT) Tj
+T*
+(Link: https://idiallo.com/byte-size/where-is-open-source-ai) Tj
+T*
+(The simple answer is no. A large part of the training content is illegal or illegally obtained.) Tj
+T*
+(We've extended the definition of open source and renamed it to open weight to be more) Tj
+T*
+(technically correct. In reality, it would be pretty hard for most companies to train on that) Tj
+T*
+(content if it was available. The compute resources are astronomical. You'd possibly have to) Tj
+T*
+(spend hundreds of millions of dollars to rent hundreds of thousands of machines and work 24/7) Tj
+T*
+(for several months in order to train an effective model. Even for Llama 3, which isn't) Tj
+T*
+(considered a frontier model, Facebook says it used 7.7 Million GPU hours to be trained. But) Tj
+T*
+(then again, the law is not applied consistently. If I download a single movie to train my AI) Tj
+T*
+(on, there is a $250,000 copyright violation threatening me. There is the email from ISPs that) Tj
+T*
+(says they have detected copyrighted material downloaded on the network. There are laws) Tj
+T*
+(upholding DRMs waiting to challenge us. But it's ok when Facebook torrents every Hollywood) Tj
+T*
+(movie ever made. If I download the Harry Potter collection and train it at home, I can expect a) Tj
+T*
+(swat team to break my door. But the law doesn't know what to do when you download evert book) Tj
+T*
+(ever...) Tj
+T*
+() Tj
+T*
+(7. Software factories should have a low output volume) Tj
+T*
+(Source: seangoedecke.com RSS feed | Published: Fri, 11 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/software-factories-should-have-a-low-output-volume/) Tj
+T*
+(A ?software factory? is an agentic system that automates the entire software engineering loop 1) Tj
+T*
+(: taking in requirements, drafting changes, reviewing and testing code, and shipping it to) Tj
+T*
+(production. Proponents of this idea believe that the job of the software engineer will become) Tj
+T*
+(maintaining that factory, instead of doing any of the actual code-writing and bug-fixing. I) Tj
+T*
+(have lots of thoughts 2 about software factories. But the main thing I?m confused about is why) Tj
+T*
+(everyone seems to think that software factories ought to be shipping a torrent of code. Most) Tj
+T*
+(discussion around software factories dwells on how engineering teams can adjust to handle this) Tj
+T*
+(massive change in code quantity. How can we update our tooling to handle 100x or 1000x the) Tj
+T*
+(volume of PRs? Obviously no human engineer can review 1000x the code, so should we not even try) Tj
+T*
+(to read the code? How can we automate the ?gardening the codebase? part of the engineering job?) Tj
+T*
+(None of this makes sense to me, because I don?t see why we?d want software factories to produce) Tj
+T*
+(a billion lines of code a month . I can understand a temporary increase in volume as companies) Tj
+T*
+(take advantage of AI to do megaprojects like rewriting the Shopify re...) Tj
+T*
+() Tj
+T*
+(8. ?Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an) Tj
+T*
+(Anonymous Bidder?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-10T23:01:42Z) Tj
+T*
+(Link: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-s) Tj
+T*
+(ell-user-data-for-10m-to-an-anonymous-bidder/) Tj
+T*
+(Amanda Silberling, reporting last week for TechCrunch: The bankrupt chatbot company) Tj
+T*
+(Character.AI is putting data from 21 million US accounts up for auction, including users?) Tj
+T*
+(conversations, IP addresses, location metadata, and internal risk scores assigned to some) Tj
+T*
+(accounts. Once an a16z-funded unicorn founded by leading engineers at Google DeepMind, the) Tj
+T*
+(chatbot company allowed its users ? including 2.1 million teens ? to chat with AI characters,) Tj
+T*
+(which could be based on real people or fictional characters. [...] While the company eventually) Tj
+T*
+(restricted access for users under 18, this trove of data could potentially contain highly) Tj
+T*
+(sensitive and personal information from users, including children, who were under the) Tj
+T*
+(impression that the company would not sell their data . Many users treated the chatbots like) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4575 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(therapists, romantic partners, or close confidants. The office of North Carolina Attorney) Tj
+T*
+(General Jeff Jackson describes the data set as including ?children?s sexual exploitation and) Tj
+T*
+(users? mental health crises.? Now imagine what happens if OpenAI or Anthropic go bust. Their) Tj
+T*
+(user data is just as sellable as Character.AI?s. How many people have shared intimate private) Tj
+T*
+(thoughts and de...) Tj
+T*
+() Tj
+T*
+(9. iPhone Duo Is Widely Available) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-10T22:28:06Z) Tj
+T*
+(Link: https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays) Tj
+T*
+(-after-all/) Tj
+T*
+(Sarah Perez, TechCrunch: While these sites aren?t affiliated with Apple, they track the iPhone) Tj
+T*
+(Duo?s availability for pickup at local Apple Stores by automating regular checks of Apple?s) Tj
+T*
+(retail website. This gives them a sense of device shortages and can help customers find a Duo) Tj
+T*
+(when it returns to stock. Several of these sites, including PickupChecker , StoreStoreChecker ,) Tj
+T*
+(and AppleInventoryCheck , to name a few, now show widespread availability at stores across the) Tj
+T*
+(U.S. as of Wednesday. According to the latter, 266 out of 269 Apple Stores currently have the) Tj
+T*
+(Duo in stock, and all 269 had it in stock in the last 24 hours. \(Even with the increase in) Tj
+T*
+(stock, customers may still struggle to find their preferred configuration in terms of device) Tj
+T*
+(color and storage capacity, we should note.\) When the Duo pre-orders opened up back in) Tj
+T*
+(mid-October , shipping dates quickly extended to the end of January . As of today, it seems) Tj
+T*
+(like you can buy many configurations in retail stores, and if you order online, every) Tj
+T*
+(configuration shows a December 22 delivery date in the U.S. Now that supply is coming into) Tj
+T*
+(balance with demand, I?m curious just how popular the Duo is. I think it?s a hit ? the) Tj
+T*
+(questi...) Tj
+T*
+() Tj
+T*
+(10. Flyrail ? New \(Pre-Release\) Font by Dan Cederholm) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-10T22:07:51Z) Tj
+T*
+(Link: https://simplebits.com/n/flyrail-pre-release/) Tj
+T*
+(Dan Cederholm: Today, I?m excited to share the pre-release of Flyrail \(my latest typeface\) with) Tj
+T*
+(Secret Club members. Flyrail is an all-caps, sans-serif display font inspired by some) Tj
+T*
+(hand-lettering found on vintage American Flyer model train cars. I?ve always been fascinated by) Tj
+T*
+(trains since growing up in White River Junction, Vermont. Train tracks behind my house and all) Tj
+T*
+(over town, leaving pennies on the rails, etc. The long length of train cars often informed the) Tj
+T*
+(design of type on them, allowing super-wide lettering that kept logos and signage readable even) Tj
+T*
+(when the trains were whizzing by. I first linked to Dan Cederholm?s Simplebits back in 2004 in) Tj
+T*
+(? Dive Into Markdown ? ? not the post where I announced that I?d created Markdown, but the post) Tj
+T*
+(where I explained why I created Markdown. \(Search for ? knowledgeable ? to find the link.\) I?ve) Tj
+T*
+(always just loved his work. It speaks to me. We?re about the same age \(or perhaps exactly the) Tj
+T*
+(same age?\). We have similar taste. We have nostalgia for the same things. In recent years) Tj
+T*
+(Cederholm has grown from a designer adept at using and choosing type into a typographer adept) Tj
+T*
+(at creating typefaces of his own. If I?m counting correctly, Flyrail w...) Tj
+T*
+() Tj
+T*
+(11. Why was the undefined opcode fault defined as a fault rather than a trap?) Tj
+T*
+(Source: The Old New Thing | Published: Wed, 09 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/) Tj
+T*
+(Where exactly is the "next instruction"? The post Why was the undefined opcode fault defined as) Tj
+T*
+(a fault rather than a trap? appeared first on The Old New Thing .) Tj
+T*
+() Tj
+T*
+(12. Simple Self-Sovereign OpenBadges \(V3\)) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Fri, 11 Dec 2026 12:34:23 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/) Tj
+T*
+(This blog post describes how to generate a cryptographically signed OpenBadges V3 document with) Tj
+T*
+(the minimal number of external dependencies. Currently the badges are valid, but can't be) Tj
+T*
+(imported into digital wallets like Credly. This is fairly stream-of-conscious and was written) Tj
+T*
+(by a fallible human without help from an AI. Table of ContentsWhat's this all) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4310 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(about?SignaturesEncoding the public?) Tj
+T*
+() Tj
+T*
+(13. Package Management Devroom at FOSDEM 2027: Schedule Announced) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-11T12:00:00+00:00) Tj
+T*
+(Link:) Tj
+T*
+(https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html) Tj
+T*
+(The schedule for the Package Management devroom at FOSDEM 2027 has been published, with nine) Tj
+T*
+(talks that Wolf Vollprecht, Vlad Miricioiu, Travis Hathaway and I picked from the call for) Tj
+T*
+(participation . The devroom runs on Sunday 31 January 2027 from 13:15 to 16:55 in room H.1301) Tj
+T*
+(\(Cornil\), which seats 189, the biggest room we?ve ever had. Parser differentials: packaging) Tj
+T*
+(pain William Woodruff / 13:15-13:35 A parser differential is two implementations of a format) Tj
+T*
+(reading the same input differently. William covers how differentials in tar and ZIP let an) Tj
+T*
+(attacker build an archive that passes a malware scanner or registry check and unpacks to) Tj
+T*
+(malicious files in a downstream tool. William uses real examples from Python and Rust and ends) Tj
+T*
+(with defences that registries and package managers can add. A year in the life of a registry) Tj
+T*
+(security engineer Adam Harvey / 13:40-14:00 Adam spoke last year about a single phishing) Tj
+T*
+(incident on crates.io, and this year he covers twelve months of them: how many incidents there) Tj
+T*
+(were, which were novel, and which were routine enough to automate. He?ll also talk about using) Tj
+T*
+(decision models to classify packages and about the registry?s tooling and communication w...) Tj
+T*
+() Tj
+T*
+(14. Formal Methods Theater) Tj
+T*
+(Source: Computer Things | Published: Thu, 10 Dec 2026 15:37:33 +0000) Tj
+T*
+(Link: https://buttondown.com/hillelwayne/archive/formal-methods-theater/) Tj
+T*
+(Formal methods is suddenly really hot, what with the AI labs proving lots of C code and) Tj
+T*
+(changing mathematics as we know it . Now that agents can handle the most hard-boring 1 parts of) Tj
+T*
+(formalization, everybody is trying to jump on the bandwagon and claim that they're now using) Tj
+T*
+(formal methods to make their code correct. I'm rapidly seeing the appearance of what I call) Tj
+T*
+(formal methods theater . Much like security theater is performative security without making) Tj
+T*
+(software any more secure, formal methods theater is performative verification without making) Tj
+T*
+(software any safer. In no particular order, some signs you might be doing formal methods) Tj
+T*
+(theater: You use TLA+ and Lean for your formal verification without actually evaluating if) Tj
+T*
+(they're the right tools for the job. I love TLA+ and built my career off it, but it's not the) Tj
+T*
+(right tool for everything. When I see people writing specs in TLA+ that could have been done) Tj
+T*
+(more easily in P or nuXmv or something else, I immediately worry that they don't know what) Tj
+T*
+(tools are available and are just going with what an AI/the public said. Same goes with) Tj
+T*
+(automatically defaulting to Lean, although there are fewer robust options in that space. FM) Tj
+T*
+(doesn't...) Tj
+T*
+() Tj
+T*
+(15. Building a UI machine) Tj
+T*
+(Source: Blog ? Daniel Wirtz | Published: Thu, 10 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://danielwirtz.com/blog/building-a-ui-machine) Tj
+T*
+(\(No summary\)) Tj
+T*
+() Tj
+T*
+(16. Photos, Ready-to-Link) Tj
+T*
+(Source: Tedium: The Dull Side of the Internet. | Published: Fri, 11 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos) Tj
+T*
+(The emerging public-domain photo platform Arkivism poses the question: Can good curation and) Tj
+T*
+(low friction convince you to skip out on the AI slop?) Tj
+T*
+() Tj
+T*
+(17. Whoops We All Relied on Microsoft and Got Burned Again) Tj
+T*
+(Source: matduggan.com | Published: Fri, 11 Dec 2026 12:01:05 GMT) Tj
+T*
+(Link: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) Tj
+T*
+(Stay in technology long enough and you learn each company's tic. Fire the CEO, reorganize,) Tj
+T*
+(rebrand, merge, it never matters. IBM ruins whatever it buys because it tries to slot it into) Tj
+T*
+(its global sales channel and nobody can survive that process. When every customer can now) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1232 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(demand) Tj
+T*
+() Tj
+T*
+(18. Portal is now generally available) Tj
+T*
+(Source: Keygen Blog | Published: Thu, 10 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://keygen.sh/blog/portal-is-now-generally-available/) Tj
+T*
+(Portal, Keygen's new open source dashboard, is out of beta.) Tj
+T*
+() Tj
+T*
+(19. Maar waarom toch niet onze cloud?) Tj
+T*
+(Source: Bert Hubert's writings | Published: Fri, 11 Dec 2026 11:45:00 +0100) Tj
+T*
+(Link: https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/) Tj
+T*
+(Afgelopen 8 december hield ik een verhaal bij de Dutch Cloud Community, de branchevereniging) Tj
+T*
+(voor de Nederlandse Cloud- en Internetsector. De Nederlandse \(en Europese\) cloudbedrijven) Tj
+T*
+(houden moedig vol, en groeien zelfs wat. Desondanks zijn zelfs de grootste Europese aanbieders) Tj
+T*
+(zo?n 100 keer zo klein als Amazon Web Services. Audio van de presentatie, scroll mee voor de) Tj
+T*
+(slides Het is is best bijzonder dat ?we? dus overeind blijven \(voorlopig\). In dit praatje van) Tj
+T*
+(bijna een uur heb ik het over hoe hele grote bedrijven en overheden diensten inkopen, en waarom) Tj
+T*
+(ze dat bijna nooit bij ons doen, en iedere keer weer uitkomen bij Amerikanen.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004634 00000 n 
+0000004760 00000 n 
+0000009541 00000 n 
+0000009667 00000 n 
+0000014294 00000 n 
+0000014420 00000 n 
+0000018783 00000 n 
+0000018911 00000 n 
+0000020196 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+20324
+%%EOF
