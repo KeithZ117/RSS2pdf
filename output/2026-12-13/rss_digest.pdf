@@ -1,0 +1,378 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4441 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-13 22:12:50) Tj
+T*
+() Tj
+T*
+(1. Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions) Tj
+T*
+(\(Advent Day 12\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-12T23:54:53+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) Tj
+T*
+(Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions \(Advent Day) Tj
+T*
+(12\) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds) Tj
+T*
+(the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette) Tj
+T*
+(instance. Unlike datasette-auth-github , this plugin does not require you to first configure an) Tj
+T*
+(OAuth provider with a third party service. Install the plugin and it will start working) Tj
+T*
+(straight away. Here's full documentation on Datasette's approach to authentication and) Tj
+T*
+(permissions. Tags: youtube , datasette , bluesky) Tj
+T*
+() Tj
+T*
+(2. datasette-auth-atproto 0.1) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-12T23:35:39+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) Tj
+T*
+(Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject) Tj
+T*
+(of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account) Tj
+T*
+(or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the) Tj
+T*
+(point of using a URL-like identifier \(my Bluesky/AT Protocol handle is simonwillison.net \) as) Tj
+T*
+(the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT) Tj
+T*
+(Protocol though is that there's no setup required . If you want to do OAuth with a provider) Tj
+T*
+(like GitHub or Google you have to go configure your integration in their labyrinthine) Tj
+T*
+(dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.) Tj
+T*
+(Tags: bluesky , datasette , openai) Tj
+T*
+() Tj
+T*
+(3. datasette-llama-server-mac 1.1.1a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-09T22:58:54+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/) Tj
+T*
+(Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest) Tj
+T*
+(complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx) Tj
+T*
+(one-liner in my demo video and have it start a working Datasette + Datasette Agent +) Tj
+T*
+(llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with) Tj
+T*
+(datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that) Tj
+T*
+(command on a Mac should bring up a Datasette server that runs the bundled llama-server binary) Tj
+T*
+(and provides a UI for installing and running local models. Tags: llama-cpp , datasette , uv) Tj
+T*
+() Tj
+T*
+(4. Copilot Money) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-12T23:39:16Z) Tj
+T*
+(Link: https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_cam) Tj
+T*
+(paign=daringfireball_120726&promo=DARING) Tj
+T*
+(My thanks to Copilot Money for sponsoring this week at DF. Copilot Money brings your spending,) Tj
+T*
+(budgets, investments, and net worth together on iPhone, iPad, Mac, and the web. Now it has a) Tj
+T*
+(Money Assistant, live first on iPhone. It?s a proactive AI agent that tidies up your) Tj
+T*
+(transactions, notices when your spending shifts, and lines up suggestions for you to approve.) Tj
+T*
+(Have a bigger question, like whether you?re on track to retire? Just ask. Your financial data) Tj
+T*
+(stays yours, and isn?t sold or used to train outside AI models. Using Claude or ChatGPT? The) Tj
+T*
+(Copilot Connector brings your data there as well. Copilot first sponsored DF back in 2021 , and) Tj
+T*
+(I?ve remained a happy \(paying!\) customer ever since. It?s a great personal finance app that is) Tj
+T*
+(focused on you , the user, and they continue to do a great job presenting your financial data) Tj
+T*
+(in well-designed ways with great native apps. They?re adding AI features in the same careful,) Tj
+T*
+(thoughtful, private way they?ve done everything else. Copilot Money is offering a special deal) Tj
+T*
+(for DF readers: get two months free with code DARING . ?) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4629 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+() Tj
+T*
+(5. SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-12T19:18:41Z) Tj
+T*
+(Link: https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) Tj
+T*
+(Paul Kafasis, at the Rogue Amoeba blog: Apple isn?t wrong to suggest users should be cautious) Tj
+T*
+(when granting powerful permissions. But as the company has increasingly locked MacOS down, it) Tj
+T*
+(has failed to provide alternate methods for legitimate applications to offer functionality) Tj
+T*
+(users want. [...] Our users will benefit from updates we?ve made in SoundSource 6.3,) Tj
+T*
+(particularly when it comes to Super Volume Keys. But there?s a downside: we had to drop) Tj
+T*
+(everything to accommodate Apple?s sudden revisions. Churn like this has a real, if invisible,) Tj
+T*
+(cost. Time that could have gone toward new features was instead spent reimplementing existing) Tj
+T*
+(ones and helping users through a clumsy process just to get things working. Some degree of) Tj
+T*
+(churn is inherent in software development, but this recent spate was terribly inefficient. A) Tj
+T*
+(permissions overhaul of this scale seems far better suited to a major release like MacOS 28,) Tj
+T*
+(rather than to a point release squeezed in at the end of the year. That would have provided) Tj
+T*
+(developers with more than just a few short weeks to adapt our apps. It also would have given) Tj
+T*
+(Apple more time to polish things. Rogue Amoeba came up with several clever changes and) Tj
+T*
+(adaptation...) Tj
+T*
+() Tj
+T*
+(6. Original 2007 iPhone OS 1.0, Emulated on the Web) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-12T18:16:19Z) Tj
+T*
+(Link: https://2007.mobile/) Tj
+T*
+(It?s a twinge in your heart far more powerful than memory alone. This device isn?t a spaceship,) Tj
+T*
+(it?s a time machine. It goes backwards, and forwards. It takes us to a place where we ache to) Tj
+T*
+(go again. ?) Tj
+T*
+() Tj
+T*
+(7. Software bugs are socially constructed) Tj
+T*
+(Source: seangoedecke.com RSS feed | Published: Sun, 13 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/software-bugs-are-socially-constructed/) Tj
+T*
+(Software bugs are socially constructed. They?re not ?real? in the sense that speed and memory) Tj
+T*
+(usage are. The speed of a software program is a brute fact about that program, totally) Tj
+T*
+(independent 1 from any human judgement. But whether a software program has bugs is not a fact) Tj
+T*
+(about the program , but a fact about the relationship between the program and the humans who) Tj
+T*
+(use and maintain it. Some features are bugs If you?ve worked in software long enough, you will) Tj
+T*
+(have encountered ?bug features?: features you thought out carefully, spent time building and) Tj
+T*
+(polishing, only for users to complain that the thing you built is in fact a bug. For instance,) Tj
+T*
+(I once spent days making an onboarding flow ?smart? by cutting out stages that the user) Tj
+T*
+(couldn?t interact with 2 . The resulting experience was more elegant, but users hated it. I got) Tj
+T*
+(bug reports like ?weird intermittent visual bug where I can?t see setting Y but my colleague) Tj
+T*
+(can?. Showing the user what they couldn?t set up turned out to be as important as showing them) Tj
+T*
+(what they could, so we reverted the change: we ?fixed? the ?bug?. Sometimes the absence of a) Tj
+T*
+(feature can be a bug. When a user tries to do something and it doesn?t work, they a...) Tj
+T*
+() Tj
+T*
+(8. Debugging Routers) Tj
+T*
+(Source: Armin Ronacher's Thoughts and Writings | Published: 2026-12-12T00:00:00+00:00) Tj
+T*
+(Link: https://lucumr.pocoo.org/2026/12/12/debugging-routers/) Tj
+T*
+(I have been using Pi quite excessively for things that are not coding. In particular,) Tj
+T*
+(troubleshooting. Because it runs in a terminal, you can have it running on remote servers) Tj
+T*
+(trivially and even in recovery consoles. Models for a while have also been really quite good at) Tj
+T*
+(debugging networking equipment. Except that when that is your actual internet, then having it) Tj
+T*
+(mess with the router often means that it loses connection to the token source, as it needs an) Tj
+T*
+(internet connection to work. Last night I asked my agent to have a look at the modem that the) Tj
+T*
+(ISP gave me. The customer support was already offline, and they did not send me the credentials) Tj
+T*
+(for the connection yet, but I knew they were somewhere in the rental modem. Pi within a minute) Tj
+T*
+(found the credentials hidden in plain text on the HTML status page of the router. Hilariously) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3387 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(enough though, my Netgear Orbi, on the other hand, gave me a 500 Internal Server Error when I) Tj
+T*
+(tried to save those credentials myself in the UI. I then had the agent figure out what is going) Tj
+T*
+(on. Apparently, there were some invisible hidden inputs with bad data that caused the issue.) Tj
+T*
+(But to make all of this work, the trick is to use an iPhone or other device w...) Tj
+T*
+() Tj
+T*
+(9. ERH and abc) Tj
+T*
+(Source: John D. Cook | Published: Sat, 12 Dec 2026 22:50:46 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/12/erh-and-abc/) Tj
+T*
+(OpenAI has published papers that claim to prove the Extended Riemann Hypothesis \(ERH\) and the) Tj
+T*
+(abc conjecture. I wrote a couple weeks ago about partial results toward EHR. If the paper from) Tj
+T*
+(OpenAI is correct, we?ve climbed to the third rung and are now trying to reach for the fourth) Tj
+T*
+(rung in the diagram above. [?] The post ERH and abc first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(10. Pluralistic: The Darth Vader MBA enshittified Windows Solitaire \(12 Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Sat, 12 Dec 2026 19:01:54) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/12/vaderism/) Tj
+T*
+(Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don't) Tj
+T*
+(exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls) Tj
+T*
+(cat hair a warranty-voiding "biological hazard"; SCOTUS on patents for practicing medicine;) Tj
+T*
+(Google Groups rescues Usenet's early years; Blindsight; Tory MP x Nazi stag party; Ten types of) Tj
+T*
+(people; Instacart takes a third off your bank balance. Upcoming appearances: San Francisco,) Tj
+T*
+(Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You) Tj
+T*
+(keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em.) Tj
+T*
+(Colophon: All the rest. The Darth Vader MBA enshittified Windows Solitaire \(permalink\) It's) Tj
+T*
+(been a quarter-century since a team from Microsoft came to EFF to tell us about their plan to) Tj
+T*
+(introduce "trusted computing" to the PC, a plan that would, among other things, allow Microsoft) Tj
+T*
+(to decide which software you could run on your computer:) Tj
+T*
+(https://pluralistic.net/2024/01/18/descartes-delenda-est/#self-destruct-sequence-initiated This) Tj
+T*
+(has since become a ubiquitous feature of computing. Apple's most popular devices ? the iOS) Tj
+T*
+(ecosystem of phon...) Tj
+T*
+() Tj
+T*
+(11. Rust needs to decentralize) Tj
+T*
+(Source: the website of jyn | Published: 2026-12-12T00:00:00+00:00) Tj
+T*
+(Link: https://jyn.dev/rust-needs-to-decentralize/) Tj
+T*
+(we can't stop the world from changing, but we can influence how it changes) Tj
+T*
+() Tj
+T*
+(12. Open Source is about design work) Tj
+T*
+(Source: the website of jyn | Published: 2026-12-11T00:00:00+00:00) Tj
+T*
+(Link: https://jyn.dev/open-source-is-about-interface-design/) Tj
+T*
+(the one thing Bezos can't do is design a good interface) Tj
+T*
+() Tj
+T*
+(13. Funding incentives for OSS are changing) Tj
+T*
+(Source: the website of jyn | Published: 2026-12-10T00:00:00+00:00) Tj
+T*
+(Link: https://jyn.dev/funding-incentives-for-oss-are-changing/) Tj
+T*
+(LLMs are making software cheap, but not hardware) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000004696 00000 n 
+0000004822 00000 n 
+0000009503 00000 n 
+0000009629 00000 n 
+0000013068 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+13194
+%%EOF
