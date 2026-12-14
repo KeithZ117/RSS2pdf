@@ -1,0 +1,638 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4676 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-14 23:20:33) Tj
+T*
+() Tj
+T*
+(1. shot-scraper video, to help agents make videos of their work \(Datasette Advent Day 13\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-13T23:45:15+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/13/shot-scraper-video/) Tj
+T*
+(shot-scraper video, to help agents make videos of their work \(Datasette Advent Day 13\) Earlier) Tj
+T*
+(this year I added the shot-scraper video command to my shot-scraper CLI tool for taking) Tj
+T*
+(screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML) Tj
+T*
+(format to describe a sequence of actions to be taken against a website while recording a video.) Tj
+T*
+(The format is designed to be easy for agents to write, after first reading the shot-scraper) Tj
+T*
+(video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents) Tj
+T*
+() Tj
+T*
+(2. GPT-6.3 Astra is a beast at video creation and 3D modeling) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-13T22:16:51+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) Tj
+T*
+(It's only been generally available for about 48 hours, but it's quickly becoming apparent that) Tj
+T*
+(one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and) Tj
+T*
+(3D animation and modeling. I'll share some of my own experiments and dig into how it achieved) Tj
+T*
+(these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt "Make) Tj
+T*
+(the most AI-slop video you possibly can". I couldn't resist trying that exact prompt myself. I) Tj
+T*
+(ran it using the ChatGPT iOS app, in a fresh "Work" session using GPT-6.3 Astra Ultra. Here's) Tj
+T*
+(the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic.) Tj
+T*
+(From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to) Tj
+T*
+(flood Dubai. I?ve got the opening shots, and I?m bringing in a pelican on a bicycle for the) Tj
+T*
+(rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra) Tj
+T*
+(create this animated video? Unsurprisingly, the answer is code, combined with their static) Tj
+T*
+(image generation model. Astra started out by using the image_gen tool to create several) Tj
+T*
+(reference images. Annoyingly, that tool doesn't expose the exact version of...) Tj
+T*
+() Tj
+T*
+(3. datasette-llama-server 0.1a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-09T22:49:53+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/9/datasette-llama-server/) Tj
+T*
+(Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a) Tj
+T*
+(gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API \(both chat) Tj
+T*
+(completion and responses variations\) and a neat JavaScript UI as well. The server also provides) Tj
+T*
+(HTTP API endpoints for loading new models and checking on the server status... which enabled) Tj
+T*
+(this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for) Tj
+T*
+(managing a llama-server subprocess, including selecting which models are loading and even) Tj
+T*
+(installing new ones from Hugging Face: There's a full demo of the plugin in the latest) Tj
+T*
+(Datasette Advent calendar video . Tags: datasette-agent , llama-cpp , llm , datasette ,) Tj
+T*
+(hugging-face) Tj
+T*
+() Tj
+T*
+(4. You Can ?Swipe Up? to Dismiss ChatGPT Classic?s Daily Dickover) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-10T16:14:33Z) Tj
+T*
+(Link: https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement) Tj
+T*
+(Last week I wrote about ChatGPT Classic, the good native Mac app that OpenAI is taking out back) Tj
+T*
+(behind a shed to shoot at the end of January. I don?t have anything to report yet on a good) Tj
+T*
+(replacement, but I?ve got a list of alternatives to try. \( Send more if you have them.\) But for) Tj
+T*
+(the remaining seven weeks that the app is scheduled to function, several readers sent in a good) Tj
+T*
+(tip for dismissing this annoying dickover it presents every goddamn day. If you do the obvious) Tj
+T*
+(thing and click it, a useless web page opens in your browser. So, each day, when you want to) Tj
+T*
+(start your first chat with ChatGPT, you need to click the damn thing ? which opens a tab and) Tj
+T*
+(pops your browser forward ? then you need to close the stupid tab, then Command-Tab back to) Tj
+T*
+(ChatGPT Classic. The trick is that you can ?swipe up? on the dickover to just make it go away) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4108 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(without opening the web page. There?s no close button, and for whatever reason, it never) Tj
+T*
+(occurred to me to swipe up on it. Perhaps because swiping up \(and only up ? not left, right, or) Tj
+T*
+(down\) is not a standard UI idiom on the Mac, so why the fuck would anyone guess to try that? I) Tj
+T*
+(literally can?t think of anything else on the Mac where you swipe someth...) Tj
+T*
+() Tj
+T*
+(5. Backblaze Customer Found a ?Tracking Pixel? That Sent User File Names to LinkedIn) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-10T15:54:47Z) Tj
+T*
+(Link: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-trackin) Tj
+T*
+(g-pixel-that-sent-user-file-names-to-linkedin/) Tj
+T*
+(Scharon Harding, with an eye-opener at Ars Technica: Backblaze says it has removed a tracking) Tj
+T*
+(tool from its B2 cloud storage service that was sending the metadata of users? files to) Tj
+T*
+(LinkedIn. Last month, a Bluesky user reported finding ?multiple trackers loaded on the) Tj
+T*
+(interface for browsing uploaded files, including one for LinkedIn? on the enterprise storage) Tj
+T*
+(service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the) Tj
+T*
+(behavior when accessing B2?s file browsing page. He explained: It sends data to) Tj
+T*
+(https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g when you click on the name of a file. But) Tj
+T*
+(what is it sending? At first it looks like random or garbage data. But if you run the data) Tj
+T*
+(through a base64 decode and then a gzip decompression, it reveals a JSON blob with a decent bit) Tj
+T*
+(of metadata. At the bottom, in the attributes section, is ata-file-details-name with the) Tj
+T*
+(clicked filename \(it includes path data if the file isn?t at the top level\). It also includes) Tj
+T*
+(data-file-details-id with details about when the file was uploaded. The post made its way to) Tj
+T*
+(Reddit this month, and this week, Backblaze CEO Gleb Budman said that the third-party tool ?has) Tj
+T*
+(been removed...) Tj
+T*
+() Tj
+T*
+(6. Tesla and SpaceX End Merger Talks, for Now) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-07T19:00:27Z) Tj
+T*
+(Link: https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_) Tj
+T*
+(article_code=1.WFE.xZ8W.z58h1e38kT60) Tj
+T*
+(The New York Times \(gift link\): In a regulatory filing , Tesla said that special committees) Tj
+T*
+(formed by both companies? boards ?have been unable to reach agreement on the terms, including) Tj
+T*
+(among other things, with respect to valuation.? In its own filing , SpaceX described the) Tj
+T*
+(breakdown similarly, citing an inability to agree ?on price and other terms.? [...] The) Tj
+T*
+(relative values of each companies have changed drastically since Mr. Musk first disclosed the) Tj
+T*
+(talks on Oct. 20. Tesla?s market value ballooned to $1.62 trillion as of last Friday, from) Tj
+T*
+($1.48 trillion, because investors expected to be paid a premium for their shares in a deal. But) Tj
+T*
+(SpaceX?s value fell to $1.79 trillion, from $2 trillion, as traders worried that the company?s) Tj
+T*
+(shareholders would end up spending too much to acquire Tesla. ?) Tj
+T*
+() Tj
+T*
+(7. The Secret Life of Circuits is now in stock everywhere) Tj
+T*
+(Source: lcamtuf?s thing | Published: Tue, 20 Oct 2026 07:07:38 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/the-secret-life-of-circuits-is-now) Tj
+T*
+(For the past couple of weeks, you could get my latest book ? The Secret Life of Circuits ?) Tj
+T*
+(directly from the publisher.) Tj
+T*
+() Tj
+T*
+(8. Dead German guys) Tj
+T*
+(Source: lcamtuf?s thing | Published: Mon, 19 Oct 2026 03:40:01 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/dead-german-guys) Tj
+T*
+(The joys and perils of talking about philosophy.) Tj
+T*
+() Tj
+T*
+(9. Yours truly) Tj
+T*
+(Source: lcamtuf?s thing | Published: Thu, 15 Oct 2026 23:04:54 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/yours-truly) Tj
+T*
+(What?s truth? Does it matter? Should you be asking a blog?...) Tj
+T*
+() Tj
+T*
+(10. AI cyberattacks will be good for software engineers) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4870 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Source: seangoedecke.com RSS feed | Published: Sun, 13 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) Tj
+T*
+(The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant) Tj
+T*
+(that existing fortifications had to be completely redesigned and rebuilt. Thin stone walls were) Tj
+T*
+(replaced with thick earth ramparts that could absorb the impact of cannon. Bastions were made) Tj
+T*
+(squat and strong, so the recoil of defensive artillery would not tear them apart. The amount of) Tj
+T*
+(money spent on this work was staggering : between the 1520s and 1550s, fortification expenses) Tj
+T*
+(increased seven hundred percent , and the salary of skilled engineers often doubled . Expensive) Tj
+T*
+(or not, it had to be done. The old fortresses simply could not stand against cannon. The 2020s) Tj
+T*
+(is, among other things, the era of massive widespread cyberattacks . Right now ? today! ? the) Tj
+T*
+(shelves at my local supermarket are bare due to a series of successful hacks against) Tj
+T*
+(Woolworths: This week the Australian federal postal service was hacked as well. And of course) Tj
+T*
+(there is now a steady drumbeat of vulnerability announcements: in this month alone, PHP2Shell ,) Tj
+T*
+(Ruby2Shell , NemesIIS , and more. HashiCorp?s hosted Terraform service has been down for four) Tj
+T*
+(days , with no indication of when it?s coming back up. What?s going o...) Tj
+T*
+() Tj
+T*
+(11. Feed readers have colossal screaming design issues) Tj
+T*
+(Source: DYNOMIGHT | Published: 2026-12-14T00:00:00+00:00) Tj
+T*
+(Link: https://dynomight.net/feed-readers/) Tj
+T*
+(We, as a civilization, have issues. Tiny snippets of text can?t deal, because stuff is) Tj
+T*
+(complicated. Formal papers can deal, but they?re slow and kind of boring. So blogs are good.) Tj
+T*
+(Also, the things we?re attracted to often aren?t the things we want to be attracted to. \(Who) Tj
+T*
+(among us isn?t tempted by pie and sketchy aspartame studies?\) If a company curates your media) Tj
+T*
+(diet for you, they have incentives to exploit those attractions. So it?s good to curate your) Tj
+T*
+(own media diet. But how to curate a media diet? People usually subscribe to blogs by email. But) Tj
+T*
+(there?s a high barrier for doing that. After all, isn?t it odd that in order to subscribe to) Tj
+T*
+(me, you have to give me write access to your inbox and trust me not to share it with anyone) Tj
+T*
+(else? And if you subscribe to lots of blogs, then your inbox will forever be in a state of) Tj
+T*
+(chaos. \(Sounds great, right? You should subscribe to me by email. Tell your friends!\) It makes) Tj
+T*
+(more sense for me to publish a little signal that says, I?ve written a thing . Then, when you) Tj
+T*
+(feel like it, you have a program check for those signals from lots of blogs and organize them) Tj
+T*
+(in a sensible way. The good news is that we?ve had that technology for decades and e...) Tj
+T*
+() Tj
+T*
+(12. A Language For Nobody) Tj
+T*
+(Source: Armin Ronacher's Thoughts and Writings | Published: 2026-12-13T00:00:00+00:00) Tj
+T*
+(Link: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/) Tj
+T*
+(Earlier in the year I wrote about what a language for agents . The basic premise was that there) Tj
+T*
+(would be languages for agents and probably that they take quite a bit of Go and effect systems.) Tj
+T*
+(Mere ten months later and there has been a Cambrian explosion of people dabbling with languages) Tj
+T*
+(for agents. But in some sense we have moved on so quickly that rather than sitting down and) Tj
+T*
+(designing languages for agents, I think we have already reached the point where agents build) Tj
+T*
+(languages for agents. Early Winners While last year there was a clear benefit to using Go as) Tj
+T*
+(language, there has been a major move towards Rust in recent months. For if you listen to) Tj
+T*
+(Kately Lesse from Anthropic on the Pragmatic Engineer you will learn that Anthropic moved their) Tj
+T*
+(Python stack to Rust for the API server, including the messages API mostly automated. But the) Tj
+T*
+(most interesting tidbit was that they did it without knowing Rust and over Go, which they) Tj
+T*
+(picked previously for services because it was a good middle ground. Fast and friendly to) Tj
+T*
+(humans. Rust has a benefit over Go and that is that you get more verification along the way.) Tj
+T*
+(Rust lets an agent write mostly safe code and the combination of type system and...) Tj
+T*
+() Tj
+T*
+(13. Wake up! America?s infrastructure is melting. And AI appears to be partly responsible.) Tj
+T*
+(Source: Marcus on AI | Published: Tue, 17 Nov 2026 14:21:39 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/wake-up-americas-infrastructure-is) Tj
+T*
+(Hundreds of companies have been hit. Shit is getting very real.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3831 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(14. Is there a case for impeaching Trump over Jensengate?) Tj
+T*
+(Source: Marcus on AI | Published: Mon, 16 Nov 2026 19:34:40 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/is-there-a-case-for-impeaching-trump) Tj
+T*
+(We need to know more, but there?s definitely enough smoke now to warrant an investigation) Tj
+T*
+() Tj
+T*
+(15. Game over, man?) Tj
+T*
+(Source: Marcus on AI | Published: Mon, 16 Nov 2026 16:29:36 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/game-over-man) Tj
+T*
+(Looks like the bubble has finally popped) Tj
+T*
+() Tj
+T*
+(16. Bullying works) Tj
+T*
+(Source: Xe Iaso's blog | Published: Sun, 13 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://xeiaso.net/blog/2026/bullying-works/) Tj
+T*
+(Turns out you can in fact limit Google Chrome to 16Gi of ram with systemd slices) Tj
+T*
+() Tj
+T*
+(17. Asymptotic of Asymptotic Coefficients) Tj
+T*
+(Source: John D. Cook | Published: Mon, 14 Dec 2026 14:30:54 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/) Tj
+T*
+(This morning I was fixing a typo in an equation from a post from this summer. I was curious) Tj
+T*
+(about the denominators of the coefficients: 12, 360, 1260, 1680, ?. You can write down a) Tj
+T*
+(formula for these numbers in terms of Bernoulli numbers and powers of 2, but I wondered whether) Tj
+T*
+(there was a [?] The post Asymptotic of Asymptotic Coefficients first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(18. Bound a function, bound its series coefficients) Tj
+T*
+(Source: John D. Cook | Published: Mon, 14 Dec 2026 01:32:00 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/13/krzyz/) Tj
+T*
+(Let D = {z : |z| The post Bound a function, bound its series coefficients first appeared on) Tj
+T*
+(John D. Cook .) Tj
+T*
+() Tj
+T*
+(19. Absorbing Friction For Others) Tj
+T*
+(Source: Jim Nielsen?s Blog | Published: Sun, 13 Dec 2026 19:00:00 GMT) Tj
+T*
+(Link: https://blog.jim-nielsen.com/2026/absorbing-friction/) Tj
+T*
+(The idea I was trying to get at in my post ?Sanding UI? was that building interfaces is akin to) Tj
+T*
+(sanding wood: Run your hands all over the wood. Get slivers. Sand those spots. Repeat. In a) Tj
+T*
+(sense, that?s the role of a designer: absorb unnecessary points of friction so users don?t have) Tj
+T*
+(to. In that post, I used the example of a radio control, its label, and the dead zone of) Tj
+T*
+(interactivity between them when not built quite right. It was a real interface I built and) Tj
+T*
+(shipped, yet I doubt anyone used those controls and thought, ?Wow, there wasn?t a dead zone) Tj
+T*
+(between the radio button and its label! Great design!? They just used it, it worked, and they) Tj
+T*
+(moved on with their life. That?s the rub with a lot of design work: a successful outcome is) Tj
+T*
+(that nobody notices your work \(often because it?s ?obvious? \). What people will notice,) Tj
+T*
+(however, is the absence of a designer?s hand; when friction becomes noticeable, palpable,) Tj
+T*
+(experienceable. This is why good design is difficult to quantify and reward. It?s much easier) Tj
+T*
+(to measure and reward the production of software \(lines of code shipped, PRs merged, features) Tj
+T*
+(added\) than the friction eliminated in its consumption \(confusion avoided, decisions simpli...) Tj
+T*
+() Tj
+T*
+(20. Open Source projects are both gifts and transactions) Tj
+T*
+(Source: the website of jyn | Published: 2026-12-09T00:00:00+00:00) Tj
+T*
+(Link: https://jyn.dev/open-source-projects-are-both-gifts-and-transactions/) Tj
+T*
+(You can hate companies but you can't ignore them) Tj
+T*
+() Tj
+T*
+(21. A Brief History of Modern AI Systems) Tj
+T*
+(Source: Abort Retry Fail | Published: Mon, 14 Dec 2026 03:24:44 GMT) Tj
+T*
+(Link: https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems) Tj
+T*
+(Frank Rosenblatt and the Perceptron) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3662 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+() Tj
+T*
+(22. May Gwern.net Newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Sat, 06 Jun 2020 18:44:15 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/may-gwernnet-newsletter) Tj
+T*
+(Link compilation newsletter with anime GAN updates, links on AI scaling, discussion of GPT-3,) Tj
+T*
+(and 1 book review.) Tj
+T*
+() Tj
+T*
+(23. April 2020 gwern.net newsletter) Tj
+T*
+(Source: Gwern.net Newsletter | Published: Fri, 01 May 2020 00:00:00 GMT) Tj
+T*
+(Link: https://gwern.substack.com/p/april-2020-gwern-net-newsletter) Tj
+T*
+(This is the April 2020 edition of the gwern.net newsletter; previous, March 2020 \(archives\).) Tj
+T*
+() Tj
+T*
+(24. What We Learned at the Lean Educator Conference) Tj
+T*
+(Source: Steve Blank | Published: Mon, 14 Dec 2026 14:00:10 +0000) Tj
+T*
+(Link: https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/) Tj
+T*
+(Last month 93 Educators from the U.S., UK, and Mexico gathered to spend a day and a half) Tj
+T*
+(sharing how AI is impacting entrepreneurship and entrepreneurial education and what to do about) Tj
+T*
+(it. In September I wrote four posts about how AI almost killed our Lean LaunchPad class: The) Tj
+T*
+(Year AI Came For Us AI [?]) Tj
+T*
+() Tj
+T*
+(25. What If We Took Message-Passing Seriously?) Tj
+T*
+(Source: Works on My Machine | Published: Sat, 24 Jan 2026 17:20:46 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/what-if-we-took-message-passing-seriously) Tj
+T*
+(There?s a mass of data that holds a shape you can?t quite name.) Tj
+T*
+() Tj
+T*
+(26. How I \(Accidentally\) Started a Newsletter) Tj
+T*
+(Source: Works on My Machine | Published: Wed, 31 Dec 2025 19:04:52 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/how-i-accidentally-started-a-newsletter) Tj
+T*
+(Looking Back on 2025) Tj
+T*
+() Tj
+T*
+(27. Solving Amazon's Infinite Shelf Space Problem) Tj
+T*
+(Source: Works on My Machine | Published: Sat, 15 Nov 2025 15:35:10 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/solving-amazons-infinite-shelf-space) Tj
+T*
+(Michelangelo supposedly said the statue already existed in the marble, he simply removed) Tj
+T*
+(everything that wasn't David.) Tj
+T*
+() Tj
+T*
+(28. I Already Had OpenSSH) Tj
+T*
+(Source: IT Notes | Published: Mon, 14 Dec 2026 09:30:00 +0100) Tj
+T*
+(Link: https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/) Tj
+T*
+(Suppose there's a web interface on one of my servers, and I'm quite happy for it to listen on) Tj
+T*
+(127.0.0.1 . I need it from time to time, but that doesn't mean I want to put it behind another) Tj
+T*
+(public hostname or open a port for it. I used to do that. Nowadays I wouldn't expose an) Tj
+T*
+(occasional management interface just to save myself a command. I can log in, of course, but) Tj
+T*
+(from the shell on the server I still can't use my browser on my workstation. In this case I) Tj
+T*
+(don't even need a shell on the server. I just need SSH to carry the browser's connection. It's) Tj
+T*
+(a slightly odd way to start an article about the tool most of us use to log in to things, but) Tj
+T*
+(it explains why I wanted to write it. I spend a fair amount of my working day in SSH sessions,) Tj
+T*
+(on machines that have very little else in common. And then, when I need to move data, give) Tj
+T*
+(someone temporary access or reach a service that deliberately isn't public, I sometimes find) Tj
+T*
+(myself looking for another tool before checking whether the one I already have will do it.) Tj
+T*
+(About those paranoid people There are periods when it feels as if half the job consists of) Tj
+T*
+(finding out whether the latest advisory applies to something I run. Usually the answer i...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004945 00000 n 
+0000005071 00000 n 
+0000009231 00000 n 
+0000009357 00000 n 
+0000014279 00000 n 
+0000014405 00000 n 
+0000018289 00000 n 
+0000018417 00000 n 
+0000022132 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+22260
+%%EOF
