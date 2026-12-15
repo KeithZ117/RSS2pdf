@@ -1,0 +1,614 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4406 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-16 04:03:25) Tj
+T*
+() Tj
+T*
+(1. The Xserve RAID Battery Module has an iBook G3 battery inside) Tj
+T*
+(Source: Jeff Geerling | Published: Mon, 14 Dec 2026 16:47:00 -0600) Tj
+T*
+(Link: https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/) Tj
+T*
+(I recently acquired an Xserve RAID through Facebook Marketplace. Along with it I got two mostly) Tj
+T*
+(functional Intel Xserves, spare \(brand new\) Xserve motherboards 1 , spare power supplies, IDE) Tj
+T*
+('Deathstar' hard drives, and even a spare Xserve RAID Battery Module \(Apple P/N 620-2743\): The) Tj
+T*
+(Xserve RAID booted up just fine, though one of the 10 installed IDE HDDs had a ton of errors,) Tj
+T*
+(so I'll replace that eventually. One of the two batteries had a red status LED, so I replaced) Tj
+T*
+(it with the brand new spare.) Tj
+T*
+() Tj
+T*
+(2. Ask HN: How do I stop getting dumber) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-15T15:58:40+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/15/hn-50906511/) Tj
+T*
+(My comment on Ask HN: How do I stop getting dumber ? Hacker News. Stay curious. One of the most) Tj
+T*
+(impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built) Tj
+T*
+(LiveJournal \(and memcached and much more\). In an interview in the "Coders at Work" book he said) Tj
+T*
+(\(paraphrasing\) that he kept on finding that learning new, lower layers of the stack paid off.) Tj
+T*
+(At LiveJournal understanding how data was arranged on spinning hard drive platters helped him) Tj
+T*
+(figure out new ways to optimize the site, for example. See also "The Law of Leaky Abstractions") Tj
+T*
+(by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a... AI makes this) Tj
+T*
+(easier, because you can accelerate your rate of learning about different topics - IF you apply) Tj
+T*
+(it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton) Tj
+T*
+(of fun getting it to build me interactive explainers for things at the moment, for example. If) Tj
+T*
+(you're worried about not learning right now that means you're already in a good position,) Tj
+T*
+(because you're actively thinking about your own development. Lean into that, set yourself) Tj
+T*
+(challenges, and remind yourself that you will never run out of new thi...) Tj
+T*
+() Tj
+T*
+(3. Refactoring tables in Datasette with "extract columns" \(Datasette Advent Day 14\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-14T23:52:55+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/14/refactoring-tables/) Tj
+T*
+(Refactoring tables in Datasette with "extract columns" \(Datasette Advent Day 14\) Today's demo) Tj
+T*
+(is a feature that I just landed but have not yet released in an alpha - "extract columns" \( PR) Tj
+T*
+(here \), which adds a UI to Datasette for refactoring a denormalized table by extracting one or) Tj
+T*
+(several columns into a separate foreign key relationship table. I'm evolving Datasette to add) Tj
+T*
+(more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism,) Tj
+T*
+(which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette ,) Tj
+T*
+(sqlite-utils) Tj
+T*
+() Tj
+T*
+(4. Quoting Sarah Drasner) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-14T23:01:10+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/14/sarah-drasner/) Tj
+T*
+(AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept) Tj
+T*
+(teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes.) Tj
+T*
+([...] You don't need a Google-sized platform team to care anymore. If you're building plugin) Tj
+T*
+(systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the) Tj
+T*
+(math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. ? Sarah) Tj
+T*
+(Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly) Tj
+T*
+() Tj
+T*
+(5. Apple Begins Mac Mini Final Assembly in Houston) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-15T19:50:58Z) Tj
+T*
+(Link: https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/) Tj
+T*
+(John Ternus, on X : Mac mini is now being assembled in Houston! Ternus, quoted in Apple?s) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4387 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Newsroom announcement , with more details and fewer exclamation marks: ?Mac mini is one of the) Tj
+T*
+(most capable and versatile computers we make, and we?re proud that final assembly is now taking) Tj
+T*
+(place in Houston,? said John Ternus, Apple?s CEO. ?This milestone reflects the extraordinary) Tj
+T*
+(work of our team here and the support we?ve had from local leaders every step of the way. We?re) Tj
+T*
+(grateful for their partnership, and we?re excited for Houston to keep growing as a place where) Tj
+T*
+(incredible products get made.? ?) Tj
+T*
+() Tj
+T*
+(6. The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-15T18:26:01Z) Tj
+T*
+(Link: https://www.youtube.com/watch?v=6DPaNzHxq-w) Tj
+T*
+(Apple launched a major billboard campaign for the iPhone Duo back in September, right after the) Tj
+T*
+(?Surprise and Shine? iPhone / Watch / AirPods event. Posting my own photo of one, I observed :) Tj
+T*
+(I?ve now seen more ads for the iPhone Duo \(1\), five weeks ahead of launch, than I have for the) Tj
+T*
+(iPhone Air \(0\), an entire year after launch. One thing I hadn?t seen, however, was a single TV) Tj
+T*
+(commercial for the Duo. Just three months of commercials for the iPhone 18 Pro. This past) Tj
+T*
+(weekend though, Apple started airing this 30-second spot for the Duo during NFL games. That?s) Tj
+T*
+(the surest sign I can think of that they?ve ramped production up to the point of meeting) Tj
+T*
+(demand. \(Sports are the only time I see TV commercials, generally.\) It?s a great little) Tj
+T*
+(commercial. It makes the Duo look fun as hell \(which is probably the single most appealing) Tj
+T*
+(thing about it: it truly is fun \); shows off foldability \(of course\), side-by-side multitasking) Tj
+T*
+(with drag-and-drop; rotating the inner screen to make a nice reader; vertical multitasking with) Tj
+T*
+(picture-in-picture at the top; and both colorways for the device. That?s a lot in 30 seconds,) Tj
+T*
+(but it just feels fast, not hurried. And the best thing about the spot is the so...) Tj
+T*
+() Tj
+T*
+(7. [Sponsor] WorkOS: Give AI Agents Their Own Identity) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-15T01:14:14Z) Tj
+T*
+(Link:) Tj
+T*
+(https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) Tj
+T*
+(The web has a new kind of user: AI agents. Is your auth ready? That?s what WorkOS solved with) Tj
+T*
+(Agent Auth : a front door for agents, handling every way they connect to your app. Each agent) Tj
+T*
+(gets its own identity, tied to the user it acts for, with scoped tokens, logging and) Tj
+T*
+(revocation. Admins can monitor and control agent access, and untrusted agents can be blocked) Tj
+T*
+(before they reach a consent screen. You decide which agents get in and what they can do.) Tj
+T*
+(Request access ? ?) Tj
+T*
+() Tj
+T*
+(8. Discrete logarithm for fields with odd characteristic) Tj
+T*
+(Source: John D. Cook | Published: Tue, 15 Dec 2026 15:46:16 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/) Tj
+T*
+(Yesterday a paper came out with a new algorithm for solving the discrete logarithm problem over) Tj
+T*
+(fields with 2n elements. Today a paper came out with a new algorithm for fields with pn) Tj
+T*
+(elements where p is prime. Said another way, yesterday?s paper concerned finite fields of) Tj
+T*
+(characteristic 2 and today?s paper concerns finite fields [?] The post Discrete logarithm for) Tj
+T*
+(fields with odd characteristic first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(9. New sphere packing result) Tj
+T*
+(Source: John D. Cook | Published: Tue, 15 Dec 2026 15:03:44 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/) Tj
+T*
+(Optimal lattice sphere packings are known for dimensions 1 through 8 and in dimension 24, but) Tj
+T*
+(in some dimensions it is unknown whether an irregular \(i.e. non-lattice\) packing can do better.) Tj
+T*
+(A new paper by Kevin Li claims to prove that the best lattice sphere packing in 4 dimensions is) Tj
+T*
+(in fact optimal. All irregular packings [?] The post New sphere packing result first appeared) Tj
+T*
+(on John D. Cook .) Tj
+T*
+() Tj
+T*
+(10. Major Generalization of Fermat?s Theorem) Tj
+T*
+(Source: John D. Cook | Published: Tue, 15 Dec 2026 14:38:31 +0000) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4306 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Link: https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/) Tj
+T*
+(Let x, y, and z be positive integers and i, j, and k be integers ? 3. then if xi + yj = zk then) Tj
+T*
+(x, y, and z have a common prime factor. This is Theorem 1.1 of a paper published yesterday by) Tj
+T*
+(OpenAI, proving what was formerly Beal?s conjecture. Fermat?s last theorem is the special case) Tj
+T*
+(i = j = k. Note that the theorem [?] The post Major Generalization of Fermat?s Theorem first) Tj
+T*
+(appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(11. Gadget Review: Thermal Master's THOR ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Tue, 15 Dec 2026 12:34:56 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/) Tj
+T*
+(The good folks at Thermal Master have sent me another thermal camera to review. This is THOR) Tj
+T*
+(\(and, yes, they insist that the name is capitalised\). Why is it called THOR? Well, because it) Tj
+T*
+(looks like this when you hold it aloft: Readers of my blog get 5% off using the code) Tj
+T*
+(LEAKMASTER5 on Amazon UK and US. This thing is big. So big that it comes with its own heavy) Tj
+T*
+(duty carry-case: In the box?) Tj
+T*
+() Tj
+T*
+(12. Book Review: The Wizard of the Kremlin by Giuliano da Empoli ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Mon, 14 Dec 2026 12:34:44 +0000) Tj
+T*
+(Link:) Tj
+T*
+(https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/) Tj
+T*
+(I have an instinctive dislike of fictional works about real people. Giuliano da Empoli's novel) Tj
+T*
+(takes us through \(very\) recent Russian history through the eyes of a \(probably\) fictional) Tj
+T*
+(waz?r. It is an entertaining enough story, and comes tantalisingly close to an internally) Tj
+T*
+(consistent justification for Russia's inward and outward behaviour. But I found it never quite) Tj
+T*
+(fulfilled its initial ?) Tj
+T*
+() Tj
+T*
+(13. RSS to LinkedIn) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Sun, 13 Dec 2026 12:34:17 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) Tj
+T*
+(As a world renowned expert, and winner of the most-handsome B2B sales lead \(South West England) Tj
+T*
+(division\), I'm always dropping my highly engaging thought-nuggets on LinkedIn so that lesser) Tj
+T*
+(leaders can learn from my almost-divine wisdom. The IndieWeb has the concept of POSSE - Publish) Tj
+T*
+(on your Own Site, Syndicate Elsewhere - which is a fancy term for shoving your blog's links on) Tj
+T*
+(any platform?) Tj
+T*
+() Tj
+T*
+(14. SkyVault Doesn't Want You Reading This Article) Tj
+T*
+(Source: Ed Zitron's Where's Your Ed At | Published: Tue, 15 Dec 2026 16:29:41 GMT) Tj
+T*
+(Link: https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/) Tj
+T*
+(If you liked this piece, you should subscribe to my premium newsletter, and you can subscribe) Tj
+T*
+(on the following links for either $18 a quarter , or $7 a month . As I?ll now recount, SkyVault) Tj
+T*
+(AI LLC has sent me legal threats following my reporting that are) Tj
+T*
+() Tj
+T*
+(15. Technofeudalism) Tj
+T*
+(Source: the singularity is nearer | Published: 2026-12-15T00:00:00-05:00) Tj
+T*
+(Link: https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html) Tj
+T*
+(Well, what did you think the singularity would feel like? Everything I worked so hard for,) Tj
+T*
+(worthless Everything we ever wanted we can have You can have everything you ever wanted You can) Tj
+T*
+(have everything you ever wanted you can have everything ? tomcr00se I?m actually pretty) Tj
+T*
+(optimistic about how the political landscape from this is going to shake out. The Anthropic) Tj
+T*
+(lobbying situation may be the straw that breaks the camel?s back for lobbying in general. We) Tj
+T*
+(have been moving more and more to a realpolitik place in the last decade, soft power traded for) Tj
+T*
+(hard power. The illusion of anything like the current American democracy representing us is) Tj
+T*
+(over. Regardless, the EA people will have a seat at the global geopolitical table, and they are) Tj
+T*
+(not tolerant of others. This is not a new thing in history, but just because they believe they) Tj
+T*
+(are the only righteous and true path doesn?t mean they will take over the world. There?s been a) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4820 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(religion like this for millennia. The Elonian empire will exist too, and while they are ?Elon) Tj
+T*
+(first? as evidenced by the lack of open source, they play fair and seem to genuinely want) Tj
+T*
+(progress in general. They would prefer that they are in the lead, but they won?t...) Tj
+T*
+() Tj
+T*
+(16. re: Motivated Explanations) Tj
+T*
+(Source: Jim Nielsen?s Blog | Published: Tue, 15 Dec 2026 19:00:00 GMT) Tj
+T*
+(Link: https://blog.jim-nielsen.com/2026/motivated-explanations/) Tj
+T*
+(I really enjoyed ? If math is more than proof, we need to better celebrate the rest of it ? by) Tj
+T*
+(Grant Sanderson. The thrust of his idea is that the work of a mathematician can be so much more) Tj
+T*
+(than just writing proofs. And I think this applies to software: the job of a good software) Tj
+T*
+(engineer is so much more than just writing code \(or getting an LLM to do so\). In short: the) Tj
+T*
+(work of explaining how something works can be just as important as the work of making something) Tj
+T*
+(work, because understanding is often what?s needed to do the critical work only us humans can) Tj
+T*
+(do. A few things that stood out. What?s The Value of a Software Engineer? Grant: If outsiders) Tj
+T*
+(believe that proof-generating machines render mathematicians obsolete, while insiders see that) Tj
+T*
+(as a misconception of what researchers add, it?s incumbent on this community to better project) Tj
+T*
+(its true values through the kind of work that it rewards Wow, relevant! Allow me to re-state) Tj
+T*
+(for making software: If outsiders believe LLMs generating code render software builders) Tj
+T*
+(obsolete, while insiders see that as a misconception of what software builders do, it?s) Tj
+T*
+(incumbent on software builders to better project their true values. And what is ou...) Tj
+T*
+() Tj
+T*
+(17. Pluralistic: Daddy-Daughter podcast, 2026 edition \(14 Dec 2026\)) Tj
+T*
+(Source: Pluralistic: Daily links from Cory Doctorow | Published: Mon, 14 Dec 2026 15:54:20) Tj
+T*
+(+0000) Tj
+T*
+(Link: https://pluralistic.net/2026/12/14/filial-piety-2/) Tj
+T*
+(Today's links Daddy-daughter podcast, 2026 edition: A parenting time-series. Hey look at this:) Tj
+T*
+(Delights to delectate. Object permanence: Queen plans SMS Christmas speech; Pirates of) Tj
+T*
+(Hollywood; What tech bosses should say to Trump; Federal Wallet Inspectors; Bill Gates v DRM;) Tj
+T*
+(Memoir of Gitmo child; Star Wars snowflakes; Skull and crossbones hair-bun covers; DOE won't) Tj
+T*
+(tell Trump who does climate research; "Papergirls"; Yahoo lost 1B users' data. Upcoming) Tj
+T*
+(appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where) Tj
+T*
+(I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I) Tj
+T*
+(said, I'll keep writin' 'em. Colophon: All the rest. Daddy-daughter podcast, 2026 edition) Tj
+T*
+(\(permalink\) It was my daughter's fourth Christmas, in 2012, and the nursery closed a day before) Tj
+T*
+(my wife's workplace, so it was just me and the kid in my office. After she'd drawn on the walls) Tj
+T*
+(and broken my stuff, she was still bored, so?we recorded a podcast!) Tj
+T*
+(https://craphound.com/news/2012/12/21/happy-hols/ We've done it \(nearly\) every year since \(we) Tj
+T*
+(missed 2016\). The format has stayed the same as the one we improvised in 2012: first I) Tj
+T*
+(interview Poesy about wha...) Tj
+T*
+() Tj
+T*
+(18. LLMs set alert thresholds) Tj
+T*
+(Source: Entropic Thoughts | Published: Tue, 15 Dec 2026 00:00:00 +0100) Tj
+T*
+(Link: https://entropicthoughts.com/llms-set-alert-thresholds) Tj
+T*
+(In a future article on alert thresholds, I will make an off-hand remark that LLMs will choose) Tj
+T*
+(ten seconds as threshold for alerting when a process normally takes around seven seconds to) Tj
+T*
+(complete. I realised that wasn?t based on a whole lot of data, so I tapped into the little cash) Tj
+T*
+(I still have sloshing around in OpenRouter to find out. This was the prompt I used: I have a) Tj
+T*
+(process that runs twice a day and takes 7.1 seconds on average, computed from the past 475) Tj
+T*
+(executions. Here are the most recent normal execution times: 7.01, 6.98, 7.03, 7.06, 6.99,) Tj
+T*
+(7.57, 7.06, 7.05, 7.08, 7.04, 6.94, and 7.03 seconds. If this process takes too long to run, I) Tj
+T*
+(want my pager to go off. As a system administrator for a small business, where would you set) Tj
+T*
+(the threshold for the duration alert? I want a concrete recommendation, not further questions) Tj
+T*
+(or avenues for discovery. Answer with RECOMMENDATION: xx seconds \(one-sentence rationale\).) Tj
+T*
+(Here?s how I?d reason about it. We want the lowest threshold that still has an acceptable) Tj
+T*
+(number of false positives. I?d guess this person wants to deal with at most a couple of false) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3218 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(positives a year. That translates to a false positive rate of 0.27 %. \(Continue readi...) Tj
+T*
+() Tj
+T*
+(19. Introducing Pwned Rewind: Your Data Breach History in Review) Tj
+T*
+(Source: Troy Hunt | Published: Tue, 15 Dec 2026 16:05:21 GMT) Tj
+T*
+(Link: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/) Tj
+T*
+(I found my Spotify "Wrapped" review of 2026 kinda interesting. The Duolingo equivalent was also) Tj
+T*
+(pretty neat. But given the current unprecedented climate of data breaches, where's my Have I) Tj
+T*
+(Been Pwned version? Pondering this right as ChatGPT Astra 6.3 dropped and people started) Tj
+T*
+(building) Tj
+T*
+() Tj
+T*
+(20. Weekly Update 534: Live from Vienna, all the week?s data breaches) Tj
+T*
+(Source: Troy Hunt | Published: Tue, 15 Dec 2026 13:15:56 GMT) Tj
+T*
+(Link: https://www.troyhunt.com/weekly-update-534/) Tj
+T*
+(These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen) Tj
+T*
+(before, and Australia has undoubtedly been hardest hit. Not deliberately - there's no "let's) Tj
+T*
+(target Australia" agreement between nefarious parties - we're just on the) Tj
+T*
+() Tj
+T*
+(21. You can have power over AI?s presence in your life) Tj
+T*
+(Source: Anil Dash | Published: 2026-12-15T00:00:00Z) Tj
+T*
+(Link: https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/) Tj
+T*
+(One of the most insidious, and effective, tactics that the Big AI companies have used in the) Tj
+T*
+(last several years while advancing their dangerous and destructive vision of technology is to) Tj
+T*
+(present their relentless intrusions into everyday life as inevitable . It?s a tactic that Big) Tj
+T*
+(Tech learned to use while trying to wrest control of social media, and when they wanted to take) Tj
+T*
+(over work with gig economy apps. They even used it to entrench cryptocurrencies and gambling) Tj
+T*
+(apps \(but I repeat myself\) into the daily habits of millions of people. But none of these) Tj
+T*
+(things are inevitable ; that?s a big part of why I?m constantly advocating for alternatives to) Tj
+T*
+(Big AI , either in the form of using other technologies that can perform these tasks without) Tj
+T*
+(those harms, or at least by making sure when LLMs are used, they?re open, and owned and) Tj
+T*
+(controlled by communities that care about accountability. What can be even more powerful,) Tj
+T*
+(though, is to find the places where we can extract Big AI from our daily lives even when they) Tj
+T*
+(try to force it on us. The latest tool of empowerment in that effort is ? Just the Links ?, a) Tj
+T*
+(new tool for your web browser that turns search results on popular search engines lik...) Tj
+T*
+() Tj
+T*
+(22. How Can I Prove This Wasn?t Written by an LLM?) Tj
+T*
+(Source: matduggan.com | Published: Mon, 14 Dec 2026 20:40:54 GMT) Tj
+T*
+(Link: https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/) Tj
+T*
+(Recently I was notified that something I wrote was submitted to Hacker News. Since I don't) Tj
+T*
+(submit my stuff there, I was as surprised as anyone. The thought "what have I done to deserve) Tj
+T*
+(this" passed through my head. To be fully transparent, as if I) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004675 00000 n 
+0000004801 00000 n 
+0000009240 00000 n 
+0000009366 00000 n 
+0000013724 00000 n 
+0000013850 00000 n 
+0000018723 00000 n 
+0000018851 00000 n 
+0000022122 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+22250
+%%EOF
