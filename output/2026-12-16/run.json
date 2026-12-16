@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T04:03:25",
-  "entry_count": 22,
-  "error_count": 10,
+  "generated_at": "2026-12-16T20:07:22",
+  "entry_count": 15,
+  "error_count": 11,
   "errors": [
     "[network] https://lcamtuf.substack.com/feed -> HTTP Error 403: Forbidden",
     "[network] https://garymarcus.substack.com/feed -> HTTP Error 403: Forbidden",
@@ -12,6 +12,7 @@
     "[network] https://gwern.substack.com/feed -> HTTP Error 403: Forbidden",
     "[network] https://worksonmymachine.substack.com/feed -> HTTP Error 403: Forbidden",
     "[network] https://www.tedunangst.com/flak/rss -> <urlopen error [Errno -2] Name or service not known>",
-    "[xml] https://computer.rip/rss.xml -> not well-formed (invalid token): line 492, column 32"
+    "[xml] https://computer.rip/rss.xml -> not well-formed (invalid token): line 617, column 32",
+    "[network] https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml -> <urlopen error [Errno 104] Connection reset by peer>"
   ]
 }
