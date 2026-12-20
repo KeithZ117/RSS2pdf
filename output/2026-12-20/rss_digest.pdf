@@ -1,0 +1,546 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4228 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-20 13:56:52) Tj
+T*
+() Tj
+T*
+(1. How datasette.io \(and the Datasette advent calendar\) are built on top of Datasette) Tj
+T*
+(\(Advent Day 19\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-19T23:56:01+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/19/datasette-io/) Tj
+T*
+(How datasette.io \(and the Datasette advent calendar\) are built on top of Datasette \(Advent Day) Tj
+T*
+(19\) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent) Tj
+T*
+(calendar works, and how the video transcript pages are constructed using MacWhisper and Claude) Tj
+T*
+(Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on) Tj
+T*
+(GitHub. Tags: youtube , datasette , baked-data) Tj
+T*
+() Tj
+T*
+(2. Quoting Maciej Ceg?owski) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-19T21:53:24+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) Tj
+T*
+(There was a sharp divide between participants who used AI coding assistants in their work, and) Tj
+T*
+(those who had only interacted with them in text. Anyone who wrote code or massaged data with AI) Tj
+T*
+(help was completely persuaded that AI was a transformative technology, while participants in) Tj
+T*
+(the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for) Tj
+T*
+(turning mass copyright violations into bad student writing. It was hard to argue across this) Tj
+T*
+(code/text divide without sounding condescending or like a cult member. ? Maciej Ceg?owski ,) Tj
+T*
+(Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai ,) Tj
+T*
+(llms) Tj
+T*
+() Tj
+T*
+(3. ijson-pyodide 3.6.0.post1) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-18T17:30:39+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/18/ijson-pyodide/) Tj
+T*
+(Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python) Tj
+T*
+(streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've) Tj
+T*
+(published this one as a stop-gap until they have their own. You can use it in pyproject.toml) Tj
+T*
+(like this: dependencies = [ "ijson; sys_platform != 'emscripten'", "ijson-pyodide; sys_platform) Tj
+T*
+(== 'emscripten'", ] Now that Datasette plugins work in Datasette Lite I keep finding) Tj
+T*
+(dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python ,) Tj
+T*
+(projects , json , datasette-lite) Tj
+T*
+() Tj
+T*
+(4. Tyler Stalman?s Photographer?s Review of the iPhone Duo) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-18T20:15:18Z) Tj
+T*
+(Link: https://www.youtube.com/watch?v=dxF1r2BMqjU) Tj
+T*
+(Speaking of the iPhone Duo, I can tell from my email that many DF readers feel uneasy about) Tj
+T*
+(going with the Duo because of its camera system. They feel like they should stick with the 18) Tj
+T*
+(Pro \(or their existing older iPhone Pro\) if only for the camera. Not because they know the) Tj
+T*
+(Duo?s camera system is practically inferior, but because they just worry that it is. You) Tj
+T*
+(shouldn?t worry. I linked to Tyler Stalman?s 18 Pro review back in September, but never linked) Tj
+T*
+(to his Duo review. Here it is. His video covers the entirety of the Duo experience but the) Tj
+T*
+(photography segment is why I?m linking today. The Duo lacks a telephoto like the 4× lens on the) Tj
+T*
+(recent Pro models. If that?s a dealbreaker for you, you already know it. But if you?re just) Tj
+T*
+(concerned about the 1×/2× main camera, you probably shouldn?t be. Says Stalman, whom I love) Tj
+T*
+(because he?s a picky bastard: Looking at the image quality of the Pro, it does use a bigger,) Tj
+T*
+(better sensor. There?s no getting around that. It?s a bit nicer than the Duo, but most people) Tj
+T*
+(are not going to spot the difference. They look very similar in most lighting conditions. When) Tj
+T*
+(they?re directly side by side, do you notice a difference? And even in low light, the...) Tj
+T*
+() Tj
+T*
+(5. The iPhone Duo Is Marques Brownlee?s Phone of the Year) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-18T17:34:27Z) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4047 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Link: https://www.youtube.com/watch?v=FKPw0JcmFrE) Tj
+T*
+(Aside from the fact that Brownlee is just a generational talent, he really does try all the) Tj
+T*
+(phones. His is basically the only cross-platform perspective I value. When I wonder what I?m) Tj
+T*
+(missing on the Android side of the fence, I watch his videos. It?s like the pizza box slogan:) Tj
+T*
+(You?ve tried all the rest, now try the best . Of all the zillions of people on YouTube making) Tj
+T*
+(videos reviewing phones \(and everything else\), Brownlee is the best. So I save time by not) Tj
+T*
+(watching the rest, generally. I?ve spent more time daily-driving the iPhone Duo since my review) Tj
+T*
+(? starting with the 27.3 betas, when Apple added unlocking with the front camera. I have much) Tj
+T*
+(more to say, but my general thoughts about the Duo remain unchanged. It?s fascinating and fun) Tj
+T*
+(and definitely not for me. Every time I switch back from the Duo to my iPhone 18 Pro it?s like) Tj
+T*
+(getting out of a freezing cold pool I spent too much time in and slipping right into a nice hot) Tj
+T*
+(tub with a tasty beverage in hand. But if I were to name a ?phone of the year? ? or just an) Tj
+T*
+(?iPhone of the year? ? of course it would be the Duo. Definitely not because I like it best,) Tj
+T*
+(because I don?t ? I personally prefer it least among all iPhones. Not becau...) Tj
+T*
+() Tj
+T*
+(6. One of These News Organizations Is Not Like the Others) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-18T15:33:49Z) Tj
+T*
+(Link: https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-i) Tj
+T*
+(n-siri-ai-responses/) Tj
+T*
+(Apple Newsroom, back on November 30: Apple today announced commercial partnerships with a broad) Tj
+T*
+(range of news publishers to help deliver news content within Siri AI responses. This) Tj
+T*
+(collaboration expands the ability of Siri AI to provide users with accurate, up-to-date) Tj
+T*
+(information from the web while continuing Apple?s long-standing support of the journalism) Tj
+T*
+(industry. Through these partnerships, past and real-time reporting from select news) Tj
+T*
+(publications across the globe will be integrated into broad world knowledge responses within) Tj
+T*
+(Siri AI. This program begins with participation from publishers such as Associated Press; The) Tj
+T*
+(Atlantic; Australian Broadcasting Corporation; Axios; BBC; The Chosun Daily; CNN; Condé Nast;) Tj
+T*
+(The Globe and Mail; The Guardian; Hearst; Los Angeles Times; Newsmax; People Inc.; Postmedia;) Tj
+T*
+(RNZ; Sports Illustrated; Telegraph; Toronto Star; The Washington Post; USA TODAY Co., which) Tj
+T*
+(includes USA TODAY, as well as local publications such as The Arizona Republic, The Detroit) Tj
+T*
+(News, The Indianapolis Star, and The Tennessean; and many more, with additional publishers to) Tj
+T*
+(come. These partnerships allow Siri AI to reference a broad set of up-to-date news sources,) Tj
+T*
+(helping to...) Tj
+T*
+() Tj
+T*
+(7. Basic beep theory) Tj
+T*
+(Source: lcamtuf?s thing | Published: Sat, 19 Dec 2026 07:08:13 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/basic-beep-theory) Tj
+T*
+(Or, how to impress your robot overlords) Tj
+T*
+() Tj
+T*
+(8. What little hope remains) Tj
+T*
+(Source: lcamtuf?s thing | Published: Thu, 17 Sep 2026 05:32:51 GMT) Tj
+T*
+(Link: https://blog.coredump.cx/p/what-little-hope-remains) Tj
+T*
+(I am alone now.) Tj
+T*
+() Tj
+T*
+(9. Breaking: Eli Lilly CEO becomes latest to push back on Dario Amodei?s ludicrous,) Tj
+T*
+(Elizabeth Holmes-like medical claims) Tj
+T*
+(Source: Marcus on AI | Published: Thu, 12 Nov 2026 12:25:55 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest) Tj
+T*
+(Where is Nathan Fielder when you need him?) Tj
+T*
+() Tj
+T*
+(10. Jensen is reportedly about to get fired) Tj
+T*
+(Source: Marcus on AI | Published: Wed, 11 Nov 2026 23:53:06 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/jensen-is-reportedly-about-to-get) Tj
+T*
+(Things may get really really crazy really fast) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4627 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(11. Brilliant Computer Chip Diné Weaving) Tj
+T*
+(Source: Ken Shirriff's blog | Published: 2026-12-19T09:56:10.252-08:00) Tj
+T*
+(Link: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) Tj
+T*
+(Marilou Schultz is a Navajo \(Diné\) weaver who makes stunning weavings of silicon chips, as well) Tj
+T*
+(as more traditional designs. A fourth-generation weaver, Schultz started weaving when she was a) Tj
+T*
+(child growing up on a Navajo reservation in Arizona. Considered a trailblazer of Navajo) Tj
+T*
+(weaving, she was commissioned by Intel in 1994 to make a weaving of the Pentium processor chip.) Tj
+T*
+(Since then, she has made a variety of weavings inspired by technology. Schultz uses a) Tj
+T*
+(traditional Navajo upright loom, often using natural dyes from roots, berries, and leaves,) Tj
+T*
+(along with wool from Navajo-Churro sheep. To weave the intricate patterns of a chip, Schultz) Tj
+T*
+(uses multiple techniques, such as the wedge weave for crisp diagonals and raised outline) Tj
+T*
+(weaving to highlight borders. As well as weaving, she was a math teacher in New Mexico for) Tj
+T*
+(about 48 years. Schultz also teaches classes on Navajo-style weaving to share the art and) Tj
+T*
+(culture with others; next year she is teaching two classes in New York and Indiana. 1 Brilliant) Tj
+T*
+(Computer Chip Diné Weaving , 41 3/4 × 38 in. Courtesy of the artist and Jessica Silverman, San) Tj
+T*
+(Francisco. Photo: Phillip Maisel. Her latest weaving, entitled "Brilliant Computer Chip Diné...) Tj
+T*
+() Tj
+T*
+(12. Finding hay in a haystack) Tj
+T*
+(Source: John D. Cook | Published: Sun, 20 Dec 2026 02:09:08 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/) Tj
+T*
+(I just ran across the phrase ?finding hay in a haystack? to describe problems in which it is) Tj
+T*
+(hard to construct examples of the most common case. The first example that came to mind was) Tj
+T*
+(so-called normal numbers. A number is normal if its digits are equally distributed in all) Tj
+T*
+(bases. It can be proved [?] The post Finding hay in a haystack first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(13. Fermat?s Latest Theorem) Tj
+T*
+(Source: John D. Cook | Published: Sat, 19 Dec 2026 16:52:15 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/) Tj
+T*
+(Pierre de Fermat stated sometime around 1637 that the equation xn + yn = zn has no positive) Tj
+T*
+(integer solutions for n ? 3. This conjecture became known as Fermat?s Last Theorem \(FLT\).) Tj
+T*
+(Andrew Wiles proved FLT around 1995. However, FLT was not Fermat?s last problem to be stated or) Tj
+T*
+(proved. In 1641 Fermat posed the following [?] The post Fermat?s Latest Theorem first appeared) Tj
+T*
+(on John D. Cook .) Tj
+T*
+() Tj
+T*
+(14. Connecting statistics and complex analysis) Tj
+T*
+(Source: John D. Cook | Published: Sat, 19 Dec 2026 15:48:25 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/19/r-variance/) Tj
+T*
+(Teng Zhang just posted a paper [1] on Hexagon that connects basic statistics and new results in) Tj
+T*
+(complex analysis. The paper begins by defining the r-variance of a polynomial p of degree n ? 2) Tj
+T*
+(by for 0 The post Connecting statistics and complex analysis first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(15. This Week in Package Management: 19 December 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-19T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/19/this-week-in-package-management.html) Tj
+T*
+(This week?s package management news, gathered from the package manager OPML feed collection ,) Tj
+T*
+(my posts and boosts on Mastodon , and anything people sent me. Version control and forge news) Tj
+T*
+(is in the Wednesday This Week in Source Control roundup. Security npm is targeting 28 February) Tj
+T*
+(2027 to end direct publishing with bypass-2FA granular access tokens , when every such token) Tj
+T*
+(with direct-publishing access will expire. CI workflows that publish directly can move to) Tj
+T*
+(trusted publishing. A new bypass-2FA token can still be used for staged publishing, where a) Tj
+T*
+(maintainer approves each release with 2FA. GitHub?s package firewall now checks Python packages) Tj
+T*
+(pulled from PyPI against an enterprise?s policy, as it already did for npm. For a Python) Tj
+T*
+(package manager pointed at it, the firewall endpoint blocks packages with malware advisories,) Tj
+T*
+(vulnerabilities above a chosen severity, a publish date inside a minimum package age, or an) Tj
+T*
+(attestation downgrade. The support is in public preview on GitHub Enterprise Cloud. OpenTofu) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4179 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(1.13.12 and 1.12.14 fix GHSA-6v8p-grxf-g7q5 , rated Medium. A module fetched during tofu init) Tj
+T*
+(could call file or a related function in the source address of a child module, and...) Tj
+T*
+() Tj
+T*
+(16. Reading List 12/19/26) Tj
+T*
+(Source: Construction Physics | Published: Sat, 19 Dec 2026 13:02:24 GMT) Tj
+T*
+(Link: https://www.construction-physics.com/p/reading-list-121926) Tj
+T*
+(US housing recession, China?s car manufacturing capacity glut, future oil and gas demand,) Tj
+T*
+(Fervo?s $4.8 billion in geothermal financing, and more) Tj
+T*
+() Tj
+T*
+(17. Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly \(plus: the Tomy Tutor) Tj
+T*
+(schematic!\)) Tj
+T*
+(Source: Old Vintage Computing Research | Published: 2026-12-19T19:36:54.475-08:00) Tj
+T*
+(Link: https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html) Tj
+T*
+(\(No AI was used in this article or this project's development.\) We didn't have much money to) Tj
+T*
+(buy our first family computer, so my parents picked on price, meaning this one ? the Tomy Tutor) Tj
+T*
+(? would become my first computer ever . This is, in fact, that exact machine, and it still) Tj
+T*
+(works. It was proudly 16-bit \(whatever that meant\), designed especially for children and) Tj
+T*
+(available for cheap from Federated, and we got it for Christmas. Unfortunately, it all went) Tj
+T*
+(downhill from there. To us American users Tomy promised many peripherals and options, just like) Tj
+T*
+(every other 1983 crap home computer did, but in the end there were just cartridges, joysticks) Tj
+T*
+(and joy controllers \(better than the Intellivision's, though not by much\), and a tape recorder.) Tj
+T*
+(We didn't get a printer, though Tomy BASIC was perfectly capable of supporting one and users) Tj
+T*
+(figured out printer interfaces to do so. Japanese users were even promised a modem, but they) Tj
+T*
+(never got one either and we never even got one on offer, and the voice synthesizer was utter) Tj
+T*
+(vapourware on either side of the Pacific. The next year our family got a Commodore 64 instead,) Tj
+T*
+(and the rest is history. But I still have it, and it's still in good shape, an...) Tj
+T*
+() Tj
+T*
+(18. The Only Skill That Matters Now) Tj
+T*
+(Source: Works on My Machine | Published: Sun, 14 Sep 2025 13:23:26 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-only-skill-that-matters-now) Tj
+T*
+(There's this restaurant in Tokyo that doesn't have a kitchen.) Tj
+T*
+() Tj
+T*
+(19. The Tmux Menagerie) Tj
+T*
+(Source: Works on My Machine | Published: Sun, 07 Sep 2025 13:15:31 GMT) Tj
+T*
+(Link: https://worksonmymachine.ai/p/the-tmux-menagerie) Tj
+T*
+(On Sessions, Dreams, and the Art of Parallel Agentic Programming) Tj
+T*
+() Tj
+T*
+(20. Baldur?s Gate II) Tj
+T*
+(Source: The Digital Antiquarian | Published: Fri, 18 Dec 2026 17:06:53 +0000) Tj
+T*
+(Link: https://www.filfre.net/2026/12/baldurs-gate-ii/) Tj
+T*
+(This article tells part of the story of the Infinity Engine games. Baldur?s Gate II was a) Tj
+T*
+(classic case of scoping just running out of control. It got content packed in and packed in and) Tj
+T*
+(packed in, because we were always adding stuff. If you had this area, it was, like, ?Well, fill) Tj
+T*
+(it up [?]) Tj
+T*
+() Tj
+T*
+(21. advent of places - alameda non-potable pumping station) Tj
+T*
+(Source: computers are bad | Published: Sat, 19 Dec 2026 00:00:00 +0000) Tj
+T*
+(Link: https://computer.rip/2026-12-19-advent-19.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches. In) Tj
+T*
+(school, we all learn about the water cycle: water starts out in the ocean, evaporates into the) Tj
+T*
+(atmosphere, gets blown over the land where it falls as rain, then flows downstream into the) Tj
+T*
+(ocean, all in one neat eternal circle. That's the simple version, at least, but even in nature) Tj
+T*
+(there are a lot of diversions and cycles and oddities. Things get even more complex when you) Tj
+T*
+(consider the extensive engineering that humans have applied to water since ancient times. Back) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 629 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(in my college days, if you would believe it, I actually took some history classes. One of them,) Tj
+T*
+(I failed, after an extremely memorable incident where I skipped class for like three weeks and) Tj
+T*
+(then decided to show up for the first time on the day of the midterm exam. I was not always a) Tj
+T*
+(good student. But one of them I passed, and I remember the professor explaining a theory that) Tj
+T*
+(civilization arises primarily in response to the scarcity of water. This doesn't work as a hard) Tj
+T*
+(rule, but it is a pretty good rule of thumb: many of the things t...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004497 00000 n 
+0000004623 00000 n 
+0000008722 00000 n 
+0000008848 00000 n 
+0000013527 00000 n 
+0000013653 00000 n 
+0000017885 00000 n 
+0000018013 00000 n 
+0000018694 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+18822
+%%EOF
