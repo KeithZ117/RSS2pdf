@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-22T15:21:47",
+  "entry_count": 20,
+  "error_count": 8,
+  "errors": [
+    "[network] https://skyfall.dev/rss.xml -> HTTP Error 404: Not Found",
+    "[network] https://rachelbythebay.com/w/atom.xml -> <urlopen error [Errno 101] Network is unreachable>",
+    "[xml] https://xeiaso.net/blog.rss -> not well-formed (invalid token): line 221, column 246",
+    "[network] https://shkspr.mobi/blog/feed/ -> HTTP Error 415: Unsupported Media Type",
+    "[network] https://joanwestenberg.com/rss -> HTTP Error 404: Not Found",
+    "[xml] https://dfarq.homeip.net/feed/ -> not well-formed (invalid token): line 1, column 0",
+    "[network] https://www.tedunangst.com/flak/rss -> <urlopen error [Errno -2] Name or service not known>",
+    "[network] https://berthub.eu/articles/index.xml -> <urlopen error timed out>"
+  ]
+}
