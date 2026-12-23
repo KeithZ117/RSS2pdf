@@ -1,0 +1,464 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4061 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-23 14:55:58) Tj
+T*
+() Tj
+T*
+(1. The Internet Archive: ?Preserving 30 Years of Salon Journalism?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-14T17:57:53Z) Tj
+T*
+(Link: https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/) Tj
+T*
+(Chris Freeland on the Internet Archive?s blog: The Internet Archive?s Wayback Machine has been) Tj
+T*
+(preserving Salon for nearly three decades ? the online publication has been published over time) Tj
+T*
+(at salon1999.com , salonmag.com and, since 1999, salon.com . Today, more than 250,000 Salon) Tj
+T*
+(articles can be discovered through the Wayback Machine, representing a record of digital) Tj
+T*
+(journalism and the conversations that shaped our culture since the earliest days of the web. To) Tj
+T*
+(make exploring this web archive easier, we?ve also launched an experimental Salon Explorer, a) Tj
+T*
+(new interface for discovering Salon?s archived journalism. Browse more than 250,000 articles) Tj
+T*
+(and explore the work of over 20,000 writers using filters that make it easier to find stories) Tj
+T*
+(and discover writing you may have missed. You will recall that Salon unceremoniously shut down) Tj
+T*
+(in early November. Their website still stands, but I doubt it will for long. It?s hard to) Tj
+T*
+(express just how singular the Internet Archive is in regard to preserving both pages and entire) Tj
+T*
+(websites that have gone belly-up. ?) Tj
+T*
+() Tj
+T*
+(2. Using OpenTelemetry Traces in Datasette to fix slow SQL \(Datasette Advent Day 22\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-22T23:58:27+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) Tj
+T*
+(Using OpenTelemetry Traces in Datasette to fix slow SQL \(Datasette Advent Day 22\) Alex Garcia) Tj
+T*
+(added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video) Tj
+T*
+(he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes) Tj
+T*
+(it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer) Tj
+T*
+(for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints) Tj
+T*
+(datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags:) Tj
+T*
+(youtube , datasette , alex-garcia , opentelemetry) Tj
+T*
+() Tj
+T*
+(3. datasette-export-database 0.3a3) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-22T23:57:20+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/22/datasette-export-database/) Tj
+T*
+(Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a) Tj
+T*
+(malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was) Tj
+T*
+(integrating this plugin into another project.) Tj
+T*
+() Tj
+T*
+(4. llm-anthropic 0.32) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-22T23:53:09+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/22/llm-anthropic/) Tj
+T*
+(Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm ,) Tj
+T*
+(anthropic , claude) Tj
+T*
+() Tj
+T*
+(5. How can my top-level window intercept all keyboard messages destinated for child) Tj
+T*
+(windows?) Tj
+T*
+(Source: The Old New Thing | Published: Wed, 16 Dec 2026 15:00:00 +0000) Tj
+T*
+(Link: https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/) Tj
+T*
+(You're already set up for it. The post How can my top-level window intercept all keyboard) Tj
+T*
+(messages destinated for child windows? appeared first on The Old New Thing .) Tj
+T*
+() Tj
+T*
+(6. Post-quantum digital signatures) Tj
+T*
+(Source: John D. Cook | Published: Tue, 22 Dec 2026 12:42:33 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/) Tj
+T*
+(Nearly all digital signatures in use today depend on the difficulty of one of two math) Tj
+T*
+(problems: factoring large integers or finding discrete logarithms in large groups. Both) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4590 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(problems would be practical to solve if and when a cryptographically relevant quantum computer) Tj
+T*
+(\(CRQC\) appears. While few believe a CRQC is likely in the immediate future, [?] The post) Tj
+T*
+(Post-quantum digital signatures first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(7. What's that file on your computer?) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Tue, 22 Dec 2026) Tj
+T*
+(08:00:00 GMT) Tj
+T*
+(Link: https://idiallo.com/blog/whats-that-file-on-your-computer) Tj
+T*
+(That's the last question Skydive will ask you before the swat team knocks on your door. While I) Tj
+T*
+(can appreciate new technology, I also have to err on the side of caution. It's one thing to) Tj
+T*
+(have your computer control itself and act on your behalf, like listening to your queries and) Tj
+T*
+(performing tasks on your machine. But it's a whole other thing when the computer is tethered to) Tj
+T*
+(a third party that has omniscient access to your machine. I was already shocked with how casual) Tj
+T*
+(people were about OpenClaw running things on their machine. But with a service like Skydive) Tj
+T*
+(that OpenAI just announced , we might as well just ship our personal laptops to OpenAI and tape) Tj
+T*
+(a post-it note with our passwords written on it. Think about this scenario. You are invited to) Tj
+T*
+(the neighborhood's potlock, and you want to bring your Auntie's famous brownies. After a phone) Tj
+T*
+(call with her, you wrote down all the ingredients in your notebook with every step of the) Tj
+T*
+(baking process. And of course, you promised her that you won't share the recipe with anyone,) Tj
+T*
+(not even that girl you just met. Recipes stay in the family. You just installed Skydive on your) Tj
+T*
+(machine, so you want to make use of it. You lift the notebook to the...) Tj
+T*
+() Tj
+T*
+(8. Gadget Review: Cheap ZigBee Lux Sensor ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Tue, 22 Dec 2026 12:34:30 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) Tj
+T*
+(This is the HOBEIAN ZG-106Z, although it is sold under a variety of names on AliExpress. I) Tj
+T*
+(picked it up for г3 - although no doubt you can find it in a bundle for less. It does one thing) Tj
+T*
+(and does it well. It reports back the amount of illumination it can see. Much like the presence) Tj
+T*
+(sensor I reviewed, twist off the bottom to insert the included CR2450 coin cell. It comes with) Tj
+T*
+(a small paper-clip ?) Tj
+T*
+() Tj
+T*
+(9. Gadget Review: Cheap ZigBee Presence Detector ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Mon, 21 Dec 2026 12:34:42 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/) Tj
+T*
+(Technically this is the AOYAN AY-204Z - a passive infrared sensor - but you'll find this on) Tj
+T*
+(AliExpress under a hundred different names. I got it on sale for г1.85, although it normally) Tj
+T*
+(retails at a whopping г4. It is tiny. It connected instantly to HomeAssistant using ZHA.) Tj
+T*
+(According to Zigbee2MQTT, there are a bunch of configurations you can set - including) Tj
+T*
+(sensitivity and basic t?) Tj
+T*
+() Tj
+T*
+(10. My challenge to everyone making TLA+ model checkers) Tj
+T*
+(Source: Computer Things | Published: Tue, 22 Dec 2026 17:07:43 +0000) Tj
+T*
+(Link:) Tj
+T*
+(https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/) Tj
+T*
+(Sir, another vibe-coded TLA+ model checker has appeared ? Andrew Helwer , every three days now) Tj
+T*
+(At the beginning of 2026, there were two TLA+ model checkers: TLC \(the official one bundled) Tj
+T*
+(with the tools\) and Apalache. As of one week before the end of 2026, there are 22 TLA+ model) Tj
+T*
+(checkers . Many of them are claiming to check specs 100x faster than TLC, with one claiming) Tj
+T*
+(4,500x . 1 I'm not surprised by these numbers. TLC is a Java program from 1997, and while an) Tj
+T*
+(enormous amount of work has been put into optimizing it, agents are very good at hill-climbing) Tj
+T*
+(on performance. Hill-climbing is only possible if you know the new checker is correct . To vet) Tj
+T*
+(correctness, the agents are differential testing their results against TLC on the same spec.) Tj
+T*
+(And this makes all of the new checkers mostly uninteresting to me, because they can only do) Tj
+T*
+(what TLC does faster . 2 They can't handle TLA+ features that can't be checked by TLC, which is) Tj
+T*
+(a lot more than you'd think! If you're writing a new TLA+ model checker, my challenge to you is) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4365 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(to expand the frontier of what we can check and try implementing one of these unsupported) Tj
+T*
+(features below. \\EE This is the feature I'm most interested in, and possibly...) Tj
+T*
+() Tj
+T*
+(11. Sergey Levine ? Will we unlock general-purpose robotics in 2027?) Tj
+T*
+(Source: Dwarkesh Podcast | Published: Tue, 22 Dec 2026 17:17:06 GMT) Tj
+T*
+(Link: https://www.dwarkesh.com/p/sergey-levine-2) Tj
+T*
+(Watch now \(71 mins\) | The most important and neglected trend in AI.) Tj
+T*
+() Tj
+T*
+(12. VC time travelling in Emacs) Tj
+T*
+(Source: Entropic Thoughts | Published: Tue, 22 Dec 2026 00:00:00 +0100) Tj
+T*
+(Link: https://entropicthoughts.com/time-travelling-with-vc-mode) Tj
+T*
+(With the holidays coming up, I cannot take as much time to write, and I think my readers can?t) Tj
+T*
+(take as much time to read, either. To benefit us all, I will focus on publishing shorter) Tj
+T*
+(articles for a few weeks. First off: code archaeology with Emacs built-ins. There was once a) Tj
+T*
+(third-party package for Emacs called git-timemachine . It was convenient for stepping backwards) Tj
+T*
+(in the history of a file. It?s not been maintained for a while, but that doesn?t matter,) Tj
+T*
+(because since Emacs 31, time travelling is well supported by the built-in Version Control \(VC\)) Tj
+T*
+(commands. Here?s a motivating scenario: imagine that about a year ago, our team used) Tj
+T*
+(complicated reasoning to decide on the value of a magic constant in the application. Today, we) Tj
+T*
+(want to run a few measurements to see if the reasoning still holds up, but we don?t remember) Tj
+T*
+(what the reasoning was, so we want want to read the comment we wrote on the constant explaining) Tj
+T*
+(the reasoning. Unfortunately, the constant has since been removed, and the comment with it. We) Tj
+T*
+(don?t remember what the constant was called, nor any specific words used in the comment, so we) Tj
+T*
+(can?t use the git pickaxe. All we know is the file where the constant was when it w...) Tj
+T*
+() Tj
+T*
+(13. Dec '26 Notes) Tj
+T*
+(Source: Susam Pal | Published: 2026-12-28T00:00:00Z) Tj
+T*
+(Link: https://susam.net/26l.html) Tj
+T*
+(Hello! After six months of no blogging, I am back with my monthly notes . My last notes were) Tj
+T*
+(posted in April this year. Then I got very busy with my academic studies and had no time for) Tj
+T*
+(blogging. After completing the academic work, I decided to improve on my Common Lisp program) Tj
+T*
+(that renders this website. That, unfortunately, took much longer than I expected. I eventually) Tj
+T*
+(completed that activity earlier this month, so now I am back with this monthly update. Here are) Tj
+T*
+(the updates. TODO I often write technical and academic notes using LaTeX. I typically typset) Tj
+T*
+(them using the LaTeX report class with the a5paper option. I find the A5 size quite convenient) Tj
+T*
+(while reading the rendered documents on laptops as mobile phones. Being able to read the) Tj
+T*
+(documents conveniently on mobile phones is quite important to me because I often review these) Tj
+T*
+(documents while I am travelling. The report class leaves a lot of vertical space around the) Tj
+T*
+(chapter titles. While this looks really good in A4 documents, it feels like a waste of precious) Tj
+T*
+(vertical space in A5 documents. To make good use of this vertical space, I have recently begun) Tj
+T*
+(using following snippet to make the chapter headings more compact. \\makeatl...) Tj
+T*
+() Tj
+T*
+(14. RSS Club) Tj
+T*
+(Source: Susam Pal | Published: 2026-12-20T00:00:00Z) Tj
+T*
+(Link: https://susam.net/rss-club.html) Tj
+T*
+(RSS Club RSS Club is an informal idea of sharing occasional posts through RSS for people who) Tj
+T*
+(follow a site's feed. These posts give feed readers something extra and need not appear in the) Tj
+T*
+(site's usual listings. The idea was introduced by Dave Rupert . Read on website | #meta) Tj
+T*
+() Tj
+T*
+(15. On living well) Tj
+T*
+(Source: Daniel De Laney | Published: Tue, 22 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://danieldelaney.net/cogito/) Tj
+T*
+(An attempt to build layers of inevitability on solid rock, starting from the simplest and most) Tj
+T*
+(inarguable observation available to a conscious being. Cogito, ergo sum. The universe is a) Tj
+T*
+(confusing place, full of questions I?m not smart enough to answer. What can I know for sure? I) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 2563 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(know that an experience is taking place. Doubting experience would itself be an experience. An) Tj
+T*
+(external reality would be in principle unknowable. Where, or within what, is experience) Tj
+T*
+(happening? I don?t know. Even if I set out to prove the case one way or another, what useful) Tj
+T*
+(test could I devise? Any data I gathered would be experienced within my own consciousness,) Tj
+T*
+(proving nothing. Fortunately, I haven?t encountered a reason to concern myself with the answer.) Tj
+T*
+(Whether experience is taking place in a material universe, a simulation, or something else) Tj
+T*
+(doesn?t appear to have any practical implication. I eat breakfast and love my children the same) Tj
+T*
+(way regardless. The purpose of thought and action, therefore, is to produce positive changes in) Tj
+T*
+(consciousness. Given my agnosticism about everything outside of experience, the only sensible) Tj
+T*
+(goal I can have as a conscious being is to improve it. Cultivate satisfaction....) Tj
+T*
+() Tj
+T*
+(16. advent of places - the albuquerque air defense sector) Tj
+T*
+(Source: computers are bad | Published: Tue, 22 Dec 2026 00:00:00 +0000) Tj
+T*
+(Link: https://computer.rip/2026-12-22-advent-22.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches.) Tj
+T*
+(Readers will, by this point, be well aware that I am fascinated by air defense. Cold War air) Tj
+T*
+(defense programs produced a lot of the technical innovations that are important to modern) Tj
+T*
+(computing, as is clearly exemplified by SAGE. It's also interesting, though, to consider the) Tj
+T*
+(ways that SAGE failed. Like all Cold War programs, the 1960s air defense program existed in a) Tj
+T*
+(constant tension between military pressure to do more \("we cannot allow a missile gap"\) and) Tj
+T*
+(political sensitivities around funding and the militarization of the nation. Most major) Tj
+T*
+(programs were canceled before achieving full capability, even the ones that we consider quite) Tj
+T*
+(successful. My own Albuquerque provides a microcosm of the story of SAGE's late failure. SAGE) Tj
+T*
+(went into service in the late 1950s, an integrated network of computers that integrated radar) Tj
+T*
+(data from air defense radar stations across the country, presented it to controllers, and) Tj
+T*
+(calculated intercept courses for both fighter units and missiles. As I've previously mentio...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000140 00000 n 
+0000000210 00000 n 
+0000004323 00000 n 
+0000004449 00000 n 
+0000009091 00000 n 
+0000009217 00000 n 
+0000013634 00000 n 
+0000013760 00000 n 
+0000016376 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+16504
+%%EOF
