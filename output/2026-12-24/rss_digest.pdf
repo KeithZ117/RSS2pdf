@@ -1,0 +1,292 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4145 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-24 15:07:21) Tj
+T*
+() Tj
+T*
+(1. Mega Pebble software update!) Tj
+T*
+(Source: Eric Migicovsky's Blog RSS Feed | Published: Wed, 23 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://repebble.com/blog/mega-pebble-software-update) Tj
+T*
+(TLDR Plugins! Find My Phone, bigger fonts, dark mode and more More battery life Community has) Tj
+T*
+(been busy? What?s next I thought Pebble?) Tj
+T*
+() Tj
+T*
+(2. Datasette Edit \(Datasette Advent Day 23\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-23T23:55:15+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/23/datasette-edit/) Tj
+T*
+(Datasette Edit \(Datasette Advent Day 23\) Datasette Edit \(at edit.datasette.io \) provides a new) Tj
+T*
+(way to use Datasette that's designed to help create, modify, and clean SQLite database files.) Tj
+T*
+(Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and) Tj
+T*
+(Pyodide - but with the new goal of supporting private file manipulation using editing tools) Tj
+T*
+(that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration) Tj
+T*
+(and cleaning operations, using a Datasette Agent backend that runs against your existing) Tj
+T*
+(OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide ,) Tj
+T*
+(datasette-lite , openrouter , datasette-agent) Tj
+T*
+() Tj
+T*
+(3. Quoting Boris Cherny) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-23T10:29:47+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/23/boris-cherny/) Tj
+T*
+(When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the) Tj
+T*
+(code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it?s nearly 100%) Tj
+T*
+(, and I haven?t written a line by hand in over a year. [...] When I started the Claude Code) Tj
+T*
+(team, we built six-month roadmaps to plot the course for where the product is going. Our first) Tj
+T*
+(roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have) Tj
+T*
+(since given up on long-term roadmapping, and instead focus on improving our process for) Tj
+T*
+(iterating and figuring out what to build next. ? Boris Cherny , We are entering the software) Tj
+T*
+(singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms) Tj
+T*
+(, ai-assisted-programming) Tj
+T*
+() Tj
+T*
+(4. asgi-gzip 0.4) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-22T23:49:26+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/22/asgi-gzip/) Tj
+T*
+(Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette) Tj
+T*
+(using a scraping technique to alert me to changes in that library. This release catches up to) Tj
+T*
+(Starlette's most recent implementation , including running compression tasks for large) Tj
+T*
+(responses in a thread \(except for in Pyodide, since that platform doesn't support additional) Tj
+T*
+(threads\). Tags: starlette , gzip , asgi , pyodide) Tj
+T*
+() Tj
+T*
+(5. Clint Eastwood Dies at 96) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-23T22:19:49Z) Tj
+T*
+(Link: https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies) Tj
+T*
+(-at-96-ec51d62c?st=j6c3FT) Tj
+T*
+(Chris Kornelis, writing for The Wall Street Journal \(gift link\): From the silhouette he cut as) Tj
+T*
+(the poncho-wearing Man With No Name in ?A Fistful of Dollars? to the words that came out of the) Tj
+T*
+(mouth of his Magnum-wielding ?Dirty Harry,? his movies transcended cinema and became part of) Tj
+T*
+(the cultural lexicon. Hardly a day goes by that some situation isn?t unpacked under the rubric) Tj
+T*
+(?The Good, the Bad and the Ugly.? Ronald Reagan channeled Dirty Harry when warning that he?d) Tj
+T*
+(wield his veto pen against tax increases in a 1985 speech: ?Go ahead, make my day.? Far from) Tj
+T*
+(slowing down as he reached retirement age, Eastwood endured. He earned all 11 of his Oscar) Tj
+T*
+(nominations after he turned 60, averaging nearly a movie a year in his 70s and 80s and working) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4308 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(into his 90s. ?If anybody asked me about making films, I would say that it?s probably a little) Tj
+T*
+(expertise and a lot of luck,? he said at the Academy Awards in 1995, receiving the Irving G.) Tj
+T*
+(Thalberg Memorial Award. ?Now, how do I fit into that equation? Well, if Dirty Harry, if I was) Tj
+T*
+(in his sights and he said, ?Do you feel lucky?? I?d say, ?You?re damn right I do.?? His) Tj
+T*
+(longevity and high-quality work later in life fit right alongside Michael Cai...) Tj
+T*
+() Tj
+T*
+(6. This Week in Source Control: 23 December 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-23T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/23/this-week-in-source-control.html) Tj
+T*
+(This week?s version control and forge news, gathered from release feeds for source control) Tj
+T*
+(clients and forges, the Lobsters vcs tag , Hacker News, and my boosts on Mastodon . Package) Tj
+T*
+(management news is in the Saturday This Week in Package Management roundup. Security GitHub) Tj
+T*
+(Desktop 4.0.1 requests short-lived tokens for new sign-ins on GitHub Enterprise Server 3.23 and) Tj
+T*
+(later. Links that open in the browser now go through a separate code path from native) Tj
+T*
+(application actions. The main process validates each destination as an absolute HTTP or HTTPS) Tj
+T*
+(URL and rejects URLs that contain credentials, whitespace or control characters. The release) Tj
+T*
+(also fixes Git operations that hung on foreground auto-maintenance repacks. go-git v5.19.5) Tj
+T*
+(updates golang.org/x/net to v0.64.0, a bump marked as a security update, and fixes two bugs in) Tj
+T*
+(resolving packfile deltas. Git 2.98.0 adds gitsecurityboundary\(7\) , a reference for what counts) Tj
+T*
+(as a security vulnerability in Git. Cloning an untrusted repository and inspecting it with) Tj
+T*
+(commands such as git log is considered safe. Repository configuration and hooks are outside) Tj
+T*
+(that guarantee, so a repository received as an archive or filesystem copy should be cloned...) Tj
+T*
+() Tj
+T*
+(7. Detecting sewage pipe overflows with cheap Zigbee sensors \(Z3-SJ / SNZB-05P\) ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Wed, 23 Dec 2026 12:34:18 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensor) Tj
+T*
+(s-z3-sj-snzb-05p/) Tj
+T*
+(?? Warning! This blog post contains disgusting photos of sewage. ?? So our toilet backed up the) Tj
+T*
+(other day. This happens occasionally because the communal sewage pipe gets blocked. Is it) Tj
+T*
+(because our neighbours flush wet wipes? Is it massive quantities of fat being dumped down) Tj
+T*
+(sinks? Is it Thames Water refusing to upgrade their infrastructure? Either way, it is grim and) Tj
+T*
+(disgusting. We opened the ?) Tj
+T*
+() Tj
+T*
+(8. Is Technological Stagnation Behind Construction?s Poor Productivity?) Tj
+T*
+(Source: Construction Physics | Published: Wed, 23 Dec 2026 14:03:49 GMT) Tj
+T*
+(Link: https://www.construction-physics.com/p/is-technological-stagnation-behind) Tj
+T*
+(A claim you often see when construction?s poor productivity record comes up is that) Tj
+T*
+(construction technology is stagnant: that the tools and methods we use to put up buildings) Tj
+T*
+(doesn?t seem to have changed much in decades.) Tj
+T*
+() Tj
+T*
+(9. The 2026 Hater's Guide To The AI Bubble) Tj
+T*
+(Source: Ed Zitron's Where's Your Ed At | Published: Wed, 23 Dec 2026 16:16:51 GMT) Tj
+T*
+(Link: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) Tj
+T*
+(Soundtrack: Mack Glocky and Anthony Vincent ? Party In The U.S.A. This has been an incredible) Tj
+T*
+(year for the premium newsletter, and I?m extending my $10 off annual \($60 a year\) for life sale) Tj
+T*
+(through the end of 2027 \( click here for the deal!) Tj
+T*
+() Tj
+T*
+(10. The 2026 Hater's Guide To The AI Bubble [Ad-Free]) Tj
+T*
+(Source: Ed Zitron's Where's Your Ed At | Published: Wed, 23 Dec 2026 16:01:05 GMT) Tj
+T*
+(Link: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/) Tj
+T*
+(\(No summary\)) Tj
+T*
+() Tj
+T*
+(11. An overview of inference economics) Tj
+T*
+(Source: Martin Alderson | Published: Wed, 23 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 193 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(rss&utm_campaign=feed) Tj
+T*
+(What it actually costs to serve an LLM token, and why: hardware, active parameters, batching) Tj
+T*
+(and utilisation.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000004400 00000 n 
+0000004526 00000 n 
+0000008886 00000 n 
+0000009012 00000 n 
+0000009256 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+9382
+%%EOF
