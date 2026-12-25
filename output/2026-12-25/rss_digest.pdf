@@ -1,0 +1,264 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4247 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-25 15:28:39) Tj
+T*
+() Tj
+T*
+(1. An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs) Tj
+T*
+(Source: Jeff Geerling | Published: Thu, 24 Dec 2026 09:00:00 -0600) Tj
+T*
+(Link: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) Tj
+T*
+(This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU...) Tj
+T*
+(but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU) Tj
+T*
+(cores \(with a socketed CPU!\), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1) Tj
+T*
+(, and 128 lanes of PCIe. In the video I published on my YouTube channel today, I show it and a) Tj
+T*
+(Raspberry Pi 5 booting macOS with custom Metal drivers for a variety of discrete AMD GPUs 2 ?as) Tj
+T*
+(well as Metal for the Pi's own VideoCore VII GPU!) Tj
+T*
+() Tj
+T*
+(2. Sharing SQLite databases with others on dbshare.town \(Datasette Advent Day 24\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-24T22:58:15+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/24/dbshare-town/) Tj
+T*
+(Sharing SQLite databases with others on dbshare.town \(Datasette Advent Day 24\) dbshare.town is) Tj
+T*
+(Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that) Tj
+T*
+(backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with) Tj
+T*
+(Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared) Tj
+T*
+(files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette ,) Tj
+T*
+(datasette-lite , alex-garcia , bluesky) Tj
+T*
+() Tj
+T*
+(3. Fetching and streaming user-provided URLs with safehttpx) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-21T04:55:00+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/) Tj
+T*
+(Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP) Tj
+T*
+(requests from inside a web application is a surprisingly gnarly problem. You need to consider) Tj
+T*
+(attacks like Server-side request forgery , where an attacker uses your server to proxy access) Tj
+T*
+(to something they could not otherwise access, such as the AWS EC2) Tj
+T*
+(http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously) Tj
+T*
+(large responses, or tarpit URLs that tie up your client by trickling back content at a) Tj
+T*
+(deliberately slow speed. You need to watch out for DNS rebinding attacks , where you resolve) Tj
+T*
+(DNS from an attacker's server which then switches the response to something malicious in) Tj
+T*
+(between your initial check and your final response. I went looking for a Python library for) Tj
+T*
+(this and found safehttpx , recently reworked on top of httpx2 by Gradio. Here's a research) Tj
+T*
+(report where I had Codex + GPT-6.3 Astra evaluate the library for me. Tags: sandboxing , python) Tj
+T*
+(, httpx) Tj
+T*
+() Tj
+T*
+(4. llm-openai-via-codex 0.1a1) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-18T07:10:13+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/) Tj
+T*
+(Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM) Tj
+T*
+(releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that) Tj
+T*
+(are then billed to your existing subscription. Tags: openai , llm) Tj
+T*
+() Tj
+T*
+(5. Feeling the motion - a 4-in-1 Zigbee sensor \(_TZE284_gnpflcoq TS0601\) ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Thu, 24 Dec 2026 12:34:39 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflc) Tj
+T*
+(oq-ts0601/) Tj
+T*
+(This is one of the more expensive Zigbee sensors - coming in at a whopping £6.35 - although I) Tj
+T*
+(found it in a bundle for around £3.50. For that you get: mmWave presence detector Illuminance) Tj
+T*
+(Temperature Humidity All in this tiny package: It takes two AAA batteries and comes with a) Tj
+T*
+(double-sided sticky pad for the back. Annoyingly, it didn't work by default in HomeAssistant's) Tj
+T*
+(ZHA. It needs a c?) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4617 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+() Tj
+T*
+(6. Another Southern Hemisphere classic computer Christmas) Tj
+T*
+(Source: Old Vintage Computing Research | Published: 2026-12-24T13:17:05.978-08:00) Tj
+T*
+(Link: https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html) Tj
+T*
+(You know, I could get used to this down under business of Christmas in summer, even though much) Tj
+T*
+(of Australia is currently experiencing its coolest Christmas in years \(around 20 C/68 F, so) Tj
+T*
+(basically Christmas in Southern California but more daylight hours\). Here we are again with my) Tj
+T*
+(wife's family in regional New South Wales, where once again there is visible, tangible) Tj
+T*
+(Christmas proof I married well: And these new additions will get on famously with the new toys) Tj
+T*
+(and old friends to be worked on from this side of the Pacific: the Dick Smith VZ-300 a/k/a) Tj
+T*
+(VTech Laser 310, which I have now relocated back to its native land; another go at fixing our) Tj
+T*
+(ailing PAL Commodore 128DCR; and a new arrival ? a Dick Smith Wizzard, known elsewhere as the) Tj
+T*
+(VTech CreatiVision, with an actual CreatiVision to go with it. Let's dig in. I got the Dick) Tj
+T*
+(Smith VZ300 set up with my wife's old\(er\) HDTV, which still has analogue aerial and composite) Tj
+T*
+(inputs, and ensures the entire house can see its munificence. This was DSE's 1985 followup to) Tj
+T*
+(the highly successful Dick Smith VZ-200 \(an 8K version of the original VTech VZ200 which VTech) Tj
+T*
+(sold outside Australia and New Zealand as the VTech Laser 210\) with a substantia...) Tj
+T*
+() Tj
+T*
+(7. advent of places - lefty o'doul bridge) Tj
+T*
+(Source: computers are bad | Published: Thu, 24 Dec 2026 00:00:00 +0000) Tj
+T*
+(Link: https://computer.rip/2026-12-24-advent-24.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches. I) Tj
+T*
+(grew up in Portland, a city of bridges. Later, I lived for a time in San Francisco, a city of) Tj
+T*
+(bridge: the Golden Gate. That bridge's fame is such that it overshadows the storied Bay Bridge) Tj
+T*
+(and remarkably long San Mateo-Hayward Bridge, although to be fair a lot of that one is) Tj
+T*
+(practically a causeway. The urban bridges of San Francisco, taking Third Street and neighbors) Tj
+T*
+(across two historic channels on the city's East Side, really struggle for attention. In the) Tj
+T*
+(part of San Francisco still known as Mission Dolores, a small lake once consolidated the many) Tj
+T*
+(rain-fed streams descending from the city's hills. From that lake, Mission Creek flowed east) Tj
+T*
+(and a little south to join the bay. The creek's proper name was Arroyo de Nuestra SeÒora de los) Tj
+T*
+(Dolores \(Our Lady of Sorrows Creek\), and it seems that it was actually the creek that lent the) Tj
+T*
+(name Dolores \(sorrows\) to the mission and, later, the neighborhood. Of course, that was a very) Tj
+T*
+(different time: it is hard to imagine naming anything after Mission Creek to...) Tj
+T*
+() Tj
+T*
+(8. advent of places - sunset springs) Tj
+T*
+(Source: computers are bad | Published: Wed, 23 Dec 2026 00:00:00 +0000) Tj
+T*
+(Link: https://computer.rip/2026-12-23-advent-23.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches.) Tj
+T*
+(Growing up in Oregon, US-26 felt a bit like magic. The highway provides a fairly direct route) Tj
+T*
+(between Portland and the coast near Cannon Beach, a convenient trip that required several) Tj
+T*
+(geographical feats. While Portland is fairly near the coast in air mile terms, the terrain is) Tj
+T*
+(not easy. The Oregon Coast Range is in the way, but that's still after the Tualatin Mountains 1) Tj
+T*
+(, where 26 uses the Vista Ridge Tunnels. The 1969 tunnels are like a magical portal: the west) Tj
+T*
+(side is a narrow wooded gulch that feels like the wilderness. The tunnels are short, and you) Tj
+T*
+(emerge from the east end directly into a downtown freeway interchange surrounded by high-rises.) Tj
+T*
+(It seems like an impossible transition for such a short distance, but that's what a steep ridge) Tj
+T*
+(gives you. Maybe I should have included more tunnels in this list of places, but you get to) Tj
+T*
+(hear about a couple anyway. West of Portland, US-26 is called the Sunset Highway. It travels) Tj
+T*
+(through woodlands, near the aptly named town of Timber. 26 doesn't quite me...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000004496 00000 n 
+0000004622 00000 n 
+0000009291 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+9417
+%%EOF
