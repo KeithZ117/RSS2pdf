@@ -1,0 +1,182 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4078 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-26 15:00:56) Tj
+T*
+() Tj
+T*
+(1. Quoting Sholto Douglas, Anthropic) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-26T05:10:47+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/26/sholto-douglas/) Tj
+T*
+(5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules,) Tj
+T*
+(laws and guardrails. This obsession is the single greatest thing holding back our internal) Tj
+T*
+(productivity \(see pic 2 \) - we are making progress, but haven't fixed the issue yet. To get the) Tj
+T*
+(most out of it, you need to regularly clean out the rules it makes for itself, and get it to) Tj
+T*
+(check that it isn't over-complying with some random constraint you mentioned in passing. ?) Tj
+T*
+(Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had "silently) Tj
+T*
+(removed full protein sequences from our mutation SFT data" Tags: ai-ethics , anthropic , claude) Tj
+T*
+(, generative-ai , ai , llms) Tj
+T*
+() Tj
+T*
+(2. Pelican brass band Christmas carols) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-25T15:45:33+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/25/pelican-brass-band/) Tj
+T*
+(For Christmas Day, I had Claude \(Opus 5.6\) create this animated scene of a pelican brass band) Tj
+T*
+(performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the) Tj
+T*
+(diva pelican hidden in the gift box at the back of the scene! Tags: claude) Tj
+T*
+() Tj
+T*
+(3. How I build and release Datasette plugins \(Datasette Advent Day 25\)) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-25T11:31:54+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) Tj
+T*
+(How I build and release Datasette plugins \(Datasette Advent Day 25\) My full process for) Tj
+T*
+(building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template) Tj
+T*
+(, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is) Tj
+T*
+(datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on) Tj
+T*
+(PyPI and you can try it in Datasette Lite . Tags: youtube , datasette) Tj
+T*
+() Tj
+T*
+(4. Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin) Tj
+T*
+(Wall Kimmerer ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Fri, 25 Dec 2026 12:34:38 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-i) Tj
+T*
+(n-the-natural-world-by-robin-wall-kimmerer/) Tj
+T*
+(My friend Sal Kimmich recently handed me this delightful little volume. It is a beautifully) Tj
+T*
+(illustrated book which takes an unhurried stroll through the idea of a gifting economy. The) Tj
+T*
+(serviceberry of the title is a fruiting tree common in the author's country. The tree grows an) Tj
+T*
+(abundance of berries - bursting with sugars - and "gifts" them to the birds. The birds) Tj
+T*
+(reciprocate by propagating the ?) Tj
+T*
+() Tj
+T*
+(5. This Week on The Analog Antiquarian) Tj
+T*
+(Source: The Digital Antiquarian | Published: Fri, 25 Dec 2026 08:16:59 +0000) Tj
+T*
+(Link: https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/) Tj
+T*
+(The Sonnets, Part 1 \(127-154\) I wish you happy holidays and a joyous new year! The next article) Tj
+T*
+(will appear here in a fortnight, once I?ve recovered from far too much candy, cookies, beer,) Tj
+T*
+(and schnapps. ;\)) Tj
+T*
+() Tj
+T*
+(6. My vibe-coded Go WiFi supplicant gets me online!) Tj
+T*
+(Source: Michael Stapelbergs Website | Published: 2026-12-25T09:36:00+01:00) Tj
+T*
+(Link: https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/) Tj
+T*
+(gokrazy is my Linux-based Go appliance platform for the Raspberry Pi and other computers \(PCs,) Tj
+T*
+(Cloud VMs, other single-board computers, ?\). On top of this platform, I have built and am) Tj
+T*
+(running projects like router7 , which runs my 25 Gbit/s FTTH connection , or scan2drive to) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1049 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(digitize my incoming paper mail, or regelwerk which orchestrates my smart home automation) Tj
+T*
+(devices with a few Go loops on top of MQTT. For a long time, WiFi support was a gap on gokrazy:) Tj
+T*
+(because all software \(except for the Linux kernel itself\) is written in Go, parts of the Linux) Tj
+T*
+(stack that required C software were not usable. In this blog post, I want to tell you about how) Tj
+T*
+(the community originally made WiFi work \(??\) and how coding agents can be used to implement a) Tj
+T*
+(more durable solution \(more WiFi standards, more device support\) from now on. gokrazy WiFi) Tj
+T*
+(history When I started the project back in March 2017, I figured encrypted WiFi support was) Tj
+T*
+(impossible without using C software: the Linux WiFi stack requires a ?wireless supplicant? in) Tj
+T*
+(userspace, meaning a program which implements the gnarly bits related to cryptographic key) Tj
+T*
+(exchange. At that time, the only existing open source supplicants I could find were...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000004327 00000 n 
+0000004453 00000 n 
+0000005554 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5680
+%%EOF

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-26T15:00:56",
+  "entry_count": 6,
+  "error_count": 11,
+  "errors": [
+    "[network] https://lcamtuf.substack.com/feed -> HTTP Error 403: Forbidden",
+    "[network] https://garymarcus.substack.com/feed -> HTTP Error 403: Forbidden",
+    "[network] https://skyfall.dev/rss.xml -> HTTP Error 404: Not Found",
+    "[network] https://rachelbythebay.com/w/atom.xml -> <urlopen error [Errno 101] Network is unreachable>",
+    "[xml] https://xeiaso.net/blog.rss -> not well-formed (invalid token): line 221, column 246",
+    "[xml] https://dfarq.homeip.net/feed/ -> not well-formed (invalid token): line 1, column 0",
+    "[network] https://gwern.substack.com/feed -> HTTP Error 403: Forbidden",
+    "[network] https://worksonmymachine.substack.com/feed -> HTTP Error 403: Forbidden",
+    "[network] https://www.tedunangst.com/flak/rss -> <urlopen error [Errno -2] Name or service not known>",
+    "[network] https://joanwestenberg.com/rss -> HTTP Error 404: Not Found",
+    "[network] https://computer.rip/rss.xml -> <urlopen error [Errno -5] No address associated with hostname>"
+  ]
+}
