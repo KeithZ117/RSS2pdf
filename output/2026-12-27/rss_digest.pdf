@@ -1,0 +1,358 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4110 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-27 14:53:57) Tj
+T*
+() Tj
+T*
+(1. datasette-sparklines 0.1) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-25T08:57:27+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/25/datasette-sparklines/) Tj
+T*
+(Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags:) Tj
+T*
+(datasette) Tj
+T*
+() Tj
+T*
+(2. datasette-enrichments-re2 0.2a0) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-17T01:02:01+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/) Tj
+T*
+(Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression) Tj
+T*
+(transformations against data stored in SQLite, using Google's re2 library. This version adds) Tj
+T*
+(hints for Datasette Agent \(see recent video \), a preview of the expected edits, and uses my new) Tj
+T*
+(re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of) Tj
+T*
+(the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide ,) Tj
+T*
+(datasette , datasette-lite) Tj
+T*
+() Tj
+T*
+(3. re2-pyodide v1.1.20261208) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-17T00:42:42+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/17/re2-pyodide/) Tj
+T*
+(Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular) Tj
+T*
+(expression implementation, designed to handle regular expressions from untrusted sources) Tj
+T*
+(\(user-provided expressions, for example\) without risk of catastrophic performance edge-cases.) Tj
+T*
+(It's published as wheels on PyPI for almost every platform, but was missing the) Tj
+T*
+(Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide) Tj
+T*
+(to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the) Tj
+T*
+(moment though, you can get a package to install my version for Pyodide by adding this to) Tj
+T*
+(pyproject.toml : dependencies = [ "google-re2; sys_platform != 'emscripten'", "re2-pyodide;) Tj
+T*
+(sys_platform == 'emscripten'", ] That syntax is Python packaging environment markers . Tags:) Tj
+T*
+(regular-expressions , open-source , datasette , webassembly , pyodide , python) Tj
+T*
+() Tj
+T*
+(4. ? Textism, Retooled and Rejoiced) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-26T23:08:16Z) Tj
+T*
+(Link: https://daringfireball.net/2026/12/textism_retooled_and_rejoiced) Tj
+T*
+(How to get what one wants and the world deserves, without really doing a damn thing to make it) Tj
+T*
+(happen, in 18 easy steps.) Tj
+T*
+() Tj
+T*
+(5. AI Videos are a lot like Six Seven) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Sat, 26 Dec 2026) Tj
+T*
+(08:45:00 GMT) Tj
+T*
+(Link: https://idiallo.com/blog/ai-videos-are-six-seven) Tj
+T*
+(When people my age first heard kids say ?six seven? and then burst out laughing, we assumed it) Tj
+T*
+(was a reference to something. We googled it to find no answers. We scoured social media only to) Tj
+T*
+(see more videos not explaining it. Then something about a football player that didn?t make) Tj
+T*
+(sense. We were baffled. We thought it was stupid, or maybe there was an inside joke where you) Tj
+T*
+(had to have the mind of a toddler to understand. In other words, kids knew something we didn?t.) Tj
+T*
+(But there are similar trends in the Gen Z lore, and the more you hear them, the more you can) Tj
+T*
+(find patterns. Maybe even make sense of it. There?s nothing behind ?six seven.? It is the joke) Tj
+T*
+(itself. It isn?t funny because you know the background story; it?s funny because ?six seven.?) Tj
+T*
+(That was hard for me to wrap my head around, but that?s what it is. That?s the joke. Now set) Tj
+T*
+(that aside and look at AI-generated video. There are so many recent examples that are) Tj
+T*
+(impressive. You only know the video is AI generated because the person who posts it tells you) Tj
+T*
+(that you are ? cooked ?. The Dragon Ball ones, for example, where Goku and Cell are fighting) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4336 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(are pretty well animated. Sure, there are a few artifacts here and there, but o...) Tj
+T*
+() Tj
+T*
+(6. Managers, here's why you should still hire human engineers) Tj
+T*
+(Source: seangoedecke.com RSS feed | Published: Sun, 27 Dec 2026 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) Tj
+T*
+(As a manager in a tech company, you must be wondering if it?s time yet. Can you roll out the) Tj
+T*
+(software factories and get rid of all your expensive software engineers? As an engineer myself,) Tj
+T*
+(I admit that I?m biased 1 , but the answer is no. It is not yet time to replace human engineers) Tj
+T*
+(with LLMs. LLMs just aren?t good enough . This is a bit surprising ? in a world where LLMs can) Tj
+T*
+(prove the Riemann Hypothesis, why can?t they replace a senior software engineer? ? but it?s) Tj
+T*
+(true. You aren?t in a position to see this first-hand, but I promise you that your engineers) Tj
+T*
+(are still adding a lot of value: catching obvious architectural mistakes, realigning the models) Tj
+T*
+(with your company?s direction, and in general steering the models hard toward success. LLMs) Tj
+T*
+(reward expertise . In software engineering, LLMs reward expertise at software engineering.) Tj
+T*
+(Claude Opus 4.6 in the hands of a very competent engineer is a totally different beast to that) Tj
+T*
+(same model in the hands of a non-technical person. As a concrete example, even very capable) Tj
+T*
+(LLMs cannot be trusted to come up with new ideas. You can try this yourself in a domain you?re) Tj
+T*
+(expert in: for instance, ask a strong model what new features you should...) Tj
+T*
+() Tj
+T*
+(7. Widest possible Möbius strip) Tj
+T*
+(Source: John D. Cook | Published: Sat, 26 Dec 2026 16:59:36 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/) Tj
+T*
+(Suppose you want to make a Möbius strip out of a rectangular piece of paper. How wide can the) Tj
+T*
+(paper be? I naturally think of the length, the longest dimension, being fixed and want to know) Tj
+T*
+(how wide it can be. The literature [1] uses the opposite convention, fixing the width at 1 and) Tj
+T*
+(asking [?] The post Widest possible Möbius strip first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(8. Good Integers) Tj
+T*
+(Source: John D. Cook | Published: Sat, 26 Dec 2026 13:39:35 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/26/good-integers/) Tj
+T*
+(An integer n is called ?good? if every finite sequence of consecutive positive integers) Tj
+T*
+(containing n contains an integer k which is relatively prime to all the rest of the integers in) Tj
+T*
+(the sequence. The concept goes back to something Paul Erd?s called ?property P? in 1965. Then) Tj
+T*
+(in 1980 a paper by Erd?s and Ron Graham used [?] The post Good Integers first appeared on John) Tj
+T*
+(D. Cook .) Tj
+T*
+() Tj
+T*
+(9. Solving configuration issues) Tj
+T*
+(Source: John D. Cook | Published: Sat, 26 Dec 2026 13:14:26 +0000) Tj
+T*
+(Link: https://www.johndcook.com/blog/2026/12/26/configuration-issue/) Tj
+T*
+(The word blog came from web log, the idea being that a blog is a kind of personal journal made) Tj
+T*
+(public on the web. This will be a blog post in that older sense, a set of notes for my future) Tj
+T*
+(reference that may or may not be of interest to anyone else. *** Once work finally [?] The post) Tj
+T*
+(Solving configuration issues first appeared on John D. Cook .) Tj
+T*
+() Tj
+T*
+(10. Gadget Review: Portable and Flexible 10W\(?\) Solar Panel ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Sat, 26 Dec 2026 12:34:14 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/) Tj
+T*
+(I love my home's solar panels. But they only work when the electricity grid is up. So how do I) Tj
+T*
+(charge my gadgets come a disaster? Time to spend four quid at AliExpress! This is described as) Tj
+T*
+(a 10W charger. That's? optimistic. It also says it is USB-C - that was just a lie. There's a) Tj
+T*
+(USB-A port on the back, but it comes with an A-to-C cable. The panel is small, lightweight, and) Tj
+T*
+(slightly f?) Tj
+T*
+() Tj
+T*
+(11. Top Construction Physics Posts of 2026, and Suggest a Post Idea) Tj
+T*
+(Source: Construction Physics | Published: Sat, 26 Dec 2026 13:37:13 GMT) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3254 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(Link: https://www.construction-physics.com/p/top-construction-physics-posts-of) Tj
+T*
+(Construction Physics is taking a brief holiday break from the normal reading list this week.) Tj
+T*
+() Tj
+T*
+(12. This Week in Package Management: 26 December 2026) Tj
+T*
+(Source: Andrew Nesbitt | Published: 2026-12-26T10:00:00+00:00) Tj
+T*
+(Link: https://nesbitt.io/2026/12/26/this-week-in-package-management.html) Tj
+T*
+(This week?s package management news, gathered from the package manager OPML feed collection ,) Tj
+T*
+(my posts and boosts on Mastodon , and anything people sent me. Version control and forge news) Tj
+T*
+(is in the Wednesday This Week in Source Control roundup. Security Google?s security team found) Tj
+T*
+(a backdoor in Debian?s anacron package during an audit of Debian packages. Versions 2.3-46 to) Tj
+T*
+(2.3-53 run a 4KB file from /tmp as root when its SHA-256 matches a hash hidden in an error) Tj
+T*
+(message string. The code was added in a December 2025 commit that introduced hash checking for) Tj
+T*
+(anacron files, as the fix for a bug the commit?s author had reported. The backdoor, tracked as) Tj
+T*
+(CVE-2026-159651 , was in Debian testing and unstable and in Ubuntu 26.10. Debian stable and) Tj
+T*
+(oldstable have versions older than 2.3-46, the first with the code. The Debian Security Team) Tj
+T*
+(uploaded 2.3-53.1 on 24 December, which reverts the commit. A Node.js release signing key was) Tj
+T*
+(revoked on 9 December after malware ran on the machine where its encrypted private key was) Tj
+T*
+(stored. mise 2026.12.17 pins the SHASUMS256.txt hashes of the 21 Node.js releases that key) Tj
+T*
+(signed, and accepts its signatures on those releases only. pnpm 12.31.0 updates...) Tj
+T*
+() Tj
+T*
+(13. advent of places - colmor cutoff) Tj
+T*
+(Source: computers are bad | Published: Fri, 25 Dec 2026 00:00:00 +0000) Tj
+T*
+(Link: https://computer.rip/2026-12-25-advent-25.html) Tj
+T*
+(Advent of Places is a special series for the holidays, a short article each day on a place that) Tj
+T*
+(feels significant to me personally. For email subscribers, these will be sent in batches. It's) Tj
+T*
+(an interesting artifact of our local history that the Rocky Mountains were so thoroughly) Tj
+T*
+(developed by railroad interests, considering that railroads do not take very well to mountains.) Tj
+T*
+(The challenging terrain of the mountain states lead to extensive narrow gauge railroads, the) Tj
+T*
+(Santa Fe not actually serving Santa Fe, and more than a few false starts on tracks that never) Tj
+T*
+(really worked out. One of those is the Colmor Cutoff, so named for the town that it never) Tj
+T*
+(reached. There were two major historic trails into New Mexico from the north, one through the) Tj
+T*
+(Raton Pass into Colorado, and one entering New Mexico from the Oklahoma Panhandle, and then) Tj
+T*
+(cutting southwest through the state from its corner. The Santa Fe Railroad built its mainline) Tj
+T*
+(through the first route, a feat of engineering that is still in use today, but the company was) Tj
+T*
+(interested in the other route from the start. It featured in promotional material for the) Tj
+T*
+(original Atchison and Topeka railroad plan, and even as the Raton Pass line was b...) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000004365 00000 n 
+0000004491 00000 n 
+0000008879 00000 n 
+0000009005 00000 n 
+0000012311 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+12437
+%%EOF
