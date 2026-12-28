@@ -1,0 +1,330 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4395 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2026-12-28 15:49:45) Tj
+T*
+() Tj
+T*
+(1. Publishing Git repos with a static site generator) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-27T12:25:25+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/27/git-repos-static/) Tj
+T*
+(Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who) Tj
+T*
+(migrated their public projects from GitHub to their own static hosting by taking advantage of) Tj
+T*
+(Git's " dumb protocol ", which supports serving a read-only copy of a repository using static) Tj
+T*
+(file served over HTTP. Via Lobste.rs Tags: git , open-source) Tj
+T*
+() Tj
+T*
+(2. Endings and Beginnings) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-27T11:54:04+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) Tj
+T*
+(Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic) Tj
+T*
+(engineering and what needs to come next. There's a lot to think about in this one. I share) Tj
+T*
+(Armin's concern that the people who have opted out of this new world are the people who's) Tj
+T*
+(voices and experience are most needed to help guide us all in the right direction: Many of the) Tj
+T*
+(people I worked with, learned from and spent time with have made the opposite choice. To many) Tj
+T*
+(of my former colleagues I have lost the plot, and some of what I?m writing will look silly to) Tj
+T*
+(them. I?m writing it anyway, because this technology is about to have a painful impact on the) Tj
+T*
+(communities I call my home. It does not matter if it?s Python, Rust or JavaScript, all of them) Tj
+T*
+(will be affected. [...] The fight of the Open Source and Free Software communities for freely) Tj
+T*
+(available software under liberal licenses was an important one. And we won it. Now our view has) Tj
+T*
+(to shift to a dramatically different environment where large language models are trained on) Tj
+T*
+(information in the open, but the doors are being closed behind the companies that came first.) Tj
+T*
+(Many of our communities see this change as a threat to their existence, and the...) Tj
+T*
+() Tj
+T*
+(3. You Can't Force People to Fix Things: An Interview with Colin Percival) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-27T10:05:56+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/27/hn-51072289/) Tj
+T*
+(My comment on You Can't Force People to Fix Things: An Interview with Colin Percival ? Hacker) Tj
+T*
+(News. Since I started leaning hard into coding agents, I have noticed that my tolerance for) Tj
+T*
+(technical debt has gone WAY down. It used to be that taking on technical debt was a development) Tj
+T*
+(time trade off: the whole point of accumulating it was for a short term advantage in exchange) Tj
+T*
+(for paying it down later on. Now, telling an agent to "restructure that method into a new) Tj
+T*
+(class, then update the tests and docs and all points that use it" is a prompt, it can run as a) Tj
+T*
+(side quest and I can review the resulting work a few minutes later. Tags: technical-debt ,) Tj
+T*
+(hacker-news , coding-agents) Tj
+T*
+() Tj
+T*
+(4. Queue) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-27T20:13:43Z) Tj
+T*
+(Link: https://queue.community/?ref=df-post) Tj
+T*
+(My thanks to Queue for sponsoring last week at DF. Queue is a free, private contacts app that) Tj
+T*
+(syncs your iMessage and WhatsApp conversations, Mail threads, Phone calls, FaceTime chats, and) Tj
+T*
+(Calendar events to provide a rich relationship timeline with everyone you know. It?s a personal) Tj
+T*
+(CRM. The syncing between these various apps is enabled by Queue?s Mac app, which is available) Tj
+T*
+(from the Mac App Store. Queue uses Apple Foundation Models on-device and in Private Cloud) Tj
+T*
+(Compute to generate summaries of your conversations and make sure you never ghost anyone again.) Tj
+T*
+(Queue requests very targeted permission access to your data, and you can pick and choose which) Tj
+T*
+(apps to connect. Nothing gets uploaded to any server from Queue ? everything is processed) Tj
+T*
+(on-device or in Private Cloud Compute. With Queue Pro, you?ll get nudges to reach out to) Tj
+T*
+(friends, family, and colleagues on birthdays and anniversaries, career updates via LinkedIn, or) Tj
+T*
+(when it?s just been a while. Stay synced up with Queue. ?) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4372 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(5. Endings and Beginnings) Tj
+T*
+(Source: Armin Ronacher's Thoughts and Writings | Published: 2026-12-27T00:00:00+00:00) Tj
+T*
+(Link: https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) Tj
+T*
+(Looking back at this year, I was very wrong. In January I was convinced that models had peaked) Tj
+T*
+(and that we had already seen most of the change they would bring to software engineering. It) Tj
+T*
+(felt this way because the way we wrote software throughout most of 2026 was more or less the) Tj
+T*
+(same and the code we produced looked similar too. But the shift in capabilities of the models) Tj
+T*
+(has fundamentally changed my view of the world. If I look at what models do today versus what) Tj
+T*
+(they did a year ago, it?s clear that profound changes are happening to our industry. New) Tj
+T*
+(Bottlenecks At the beginning of the year I wrote about how humans are now the bottleneck. I?m) Tj
+T*
+(ending the year realizing that?s no longer true, because we are increasingly leaving the loop .) Tj
+T*
+(What holds us back now are our inefficient systems. I cannot tell you how many times I entered) Tj
+T*
+(a room in the last two months and heard MacBooks with their fans spinning. And compared to some) Tj
+T*
+(of my peers we?re living in the past here, because more and more software engineers are moving) Tj
+T*
+(off their local machines towards doing development in ephemeral boxes in the cloud where you) Tj
+T*
+(can?t hear the fan. But the problem is the same there: it takes us minut...) Tj
+T*
+() Tj
+T*
+(6. Nobody Complains About Freedom of Speech) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Mon, 28 Dec 2026) Tj
+T*
+(02:55:58 GMT) Tj
+T*
+(Link: https://idiallo.com/byte-size/free-speech-violation) Tj
+T*
+(You might feel the opposite of what the title suggests, but hear me out. Freedom of speech) Tj
+T*
+(means the government cannot compel you to curb your speech. Government here means any entity) Tj
+T*
+(that has a monopoly on violence over you, meaning that if it decides to punish you, there is) Tj
+T*
+(nothing you can do. It can use its full power and authority to force you through the court) Tj
+T*
+(system and judge you according to the laws it has written. It?s about to be 2027, four years) Tj
+T*
+(after Twitter was renamed X. I have yet to hear someone refer to it as X in person. And in the) Tj
+T*
+(media, they follow ?X? with ?formerly known as Twitter.? Needless to say, the name hasn?t) Tj
+T*
+(caught on. Elon Musk has attempted to curb our language, but he doesn?t have the tools to) Tj
+T*
+(compel us. So when the government calls it SI, and you see companies immediately falling in) Tj
+T*
+(line and referring to AI as SI, that?s the government exercising its power over people. If you) Tj
+T*
+(show up on the White House lawn and start spewing ?AI,? you might find that you are under) Tj
+T*
+(investigation for a slight violation of some obscure compliance exception. If your application) Tj
+T*
+(says ?Gulf of Mexico? and you operate in the US, the government can sanction you until you...) Tj
+T*
+() Tj
+T*
+(7. Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting) Tj
+T*
+(Source: Marcus on AI | Published: Sun, 27 Dec 2026 13:40:20 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) Tj
+T*
+(It?s hard to make sense of their $2.1 trillion valuation) Tj
+T*
+() Tj
+T*
+(8. Watch the watch!) Tj
+T*
+(Source: Marcus on AI | Published: Thu, 24 Dec 2026 18:55:02 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/watch-the-watch) Tj
+T*
+(New adventures in physics) Tj
+T*
+() Tj
+T*
+(9. Anthropic?s efforts at AI safety have been a failure, and a charade) Tj
+T*
+(Source: Marcus on AI | Published: Tue, 22 Dec 2026 20:40:37 GMT) Tj
+T*
+(Link: https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have) Tj
+T*
+(Whether Anthropic?s avowed intentions at AI safety were ever genuine, I do not know.) Tj
+T*
+() Tj
+T*
+(10. Making Things vs. Saying Things) Tj
+T*
+(Source: Jim Nielsen?s Blog | Published: Sun, 27 Dec 2026 19:00:00 GMT) Tj
+T*
+(Link: https://blog.jim-nielsen.com/2026/making-vs-saying/) Tj
+T*
+(Here?s Sean Voisen on his ?Now? page \(as of Dec. 27, 2026\): This past year, however, I spent) Tj
+T*
+(the bulk of what would have been my dedicated writing hours on experiments in building personal) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1921 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(software using AI [?] I built a lot [?] but I can?t say any of it felt as rewarding as a) Tj
+T*
+(well-written essay, journal or blog post. This vibes with my experience right now. For years I) Tj
+T*
+(enjoyed pecking out code on side projects more than writing a blog post, probably in part) Tj
+T*
+(because writing prose feels harder than writing code. Code feels like the easier \(and lazier \)) Tj
+T*
+(intellectual jaunt. Code also has a kind of tangible objectivity to its binary success/failure) Tj
+T*
+(nature, which makes for a great \(dare I say addictive\) feedback loop. Contrast that with) Tj
+T*
+(writing which is so much more subjective. You?re constantly asking yourself, ?Is this good??) Tj
+T*
+(There?s no clear answer. But with code, you?re merely asking, ?Did it run? Did it do what I) Tj
+T*
+(want?? That?s a much easier question to answer. It reminds me of what I wrote in Writing vs.) Tj
+T*
+(Coding : Writing prose does not possess the same ?binary pass-fail parameters? as coding My) Tj
+T*
+(conclusion at the time: Personally I think I find coding more satisfying day-to-day, wr...) Tj
+T*
+() Tj
+T*
+(11. Happy Holidays!) Tj
+T*
+(Source: Susam Pal | Published: 2026-12-27T00:00:00Z) Tj
+T*
+(Link: https://susam.net/fc.html) Tj
+T*
+(Happy holidays! I hope you're all enjoying this quiet stretch between Christmas and New Year.) Tj
+T*
+(The days are slowly getting longer again, and I'm certainly looking forward to more daylight.) Tj
+T*
+(This is a feed-only post, meaning it appears only in my website's feed.xml . It is not) Tj
+T*
+(published on any web page. This is not a new concept, though. While not a widespread practice,) Tj
+T*
+(some websites do occasionally publish feed-only posts. This idea was further popularised by) Tj
+T*
+(Dave Rupert's RSS Club . On my website, I call it Feed Club. See also Feed Club for more) Tj
+T*
+(details. Read on website | #notes) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000004650 00000 n 
+0000004776 00000 n 
+0000009200 00000 n 
+0000009326 00000 n 
+0000011299 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+11425
+%%EOF
