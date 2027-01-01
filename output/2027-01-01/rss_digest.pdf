@@ -1,0 +1,548 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 4185 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(RSS Digest) Tj
+T*
+(Generated at: 2027-01-01 15:55:44) Tj
+T*
+() Tj
+T*
+(1. Wake-on-LAN on a Raspberry Pi 5 \(macOS only\)) Tj
+T*
+(Source: Jeff Geerling | Published: Thu, 31 Dec 2026 09:30:00 -0600) Tj
+T*
+(Link: https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) Tj
+T*
+(Pectin and Project Malum \(which let you run macOS on a Pi 5\) both added Sleep and Wake-on-LAN) Tj
+T*
+(support. Wake-on-LAN \(WoL\) allows computers to be woken from sleep \(or in some cases, booted) Tj
+T*
+(from poweroff\) when a 'magic packet' is sent to the computer's Ethernet port. The Raspberry Pi) Tj
+T*
+(5's RP1 chip can be powered even when the main SoC is powered down, and is where the Ethernet) Tj
+T*
+('GEM' is located, which responds to these packets.) Tj
+T*
+() Tj
+T*
+(2. Windfall: AMD and Nvidia GPU Driver for Apple Silicon) Tj
+T*
+(Source: Jeff Geerling | Published: Thu, 31 Dec 2026 02:40:00 -0600) Tj
+T*
+(Link: https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/) Tj
+T*
+(As part of my macOS on the 128-core Thelio Astra adventure, I worked on a macOS GPU driver for) Tj
+T*
+(AMD graphics cards on arm64 systems \(Pi 5 and Ampere Altra CPUs\), starting with old Polaris-era) Tj
+T*
+(cards. I wanted better graphics support for non-Apple Silicon arm64 macOS 27, and I got it. It) Tj
+T*
+(was better than running Mesa's llvmpipe on macOS across 64 or 128 CPU cores, as well as the Pi) Tj
+T*
+(5's VideoCore VII GPU.) Tj
+T*
+() Tj
+T*
+(3. Quoting Ben Collins) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2027-01-01T01:39:12+00:00) Tj
+T*
+(Link: https://simonwillison.net/2027/Jan/1/ben-collins/) Tj
+T*
+(The best New Years Resolution I ever had was the year when I vowed if an article, song, joke,) Tj
+T*
+(painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort) Tj
+T*
+(to reach out to that person and let them know it made my life better. Many responded. It always) Tj
+T*
+(made their day. A lot of people assume people making stuff are constantly getting drowned in) Tj
+T*
+(compliments. It's actually a pretty negative world out there recently! You could really) Tj
+T*
+(convince somebody to keep going. Compliments are free, give them away liberally. ? Ben Collins) Tj
+T*
+(Tags: ben-collins) Tj
+T*
+() Tj
+T*
+(4. unkernel) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-31T23:47:39+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/31/unkernel/) Tj
+T*
+(unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a) Tj
+T*
+(new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of) Tj
+T*
+(Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly,) Tj
+T*
+(but that project emulates an entire computer where unkernel offers a smaller and faster) Tj
+T*
+(mechanism where syscalls are handled directly by the kernel running as native WASM. The project) Tj
+T*
+(launched in November but is already attracting a flurry of activity. It works great in a) Tj
+T*
+(browser, but I'm also excited about its potential application as a robust sandbox for) Tj
+T*
+(server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs,) Tj
+T*
+(using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with) Tj
+T*
+(unkernel-rs python -c ' import unkernel_rs print\(unkernel_rs.Vm\(\).shell\("uname) Tj
+T*
+(-a"\).stdout_text\)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30) Tj
+T*
+(11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by) Tj
+T*
+(Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside) Tj
+T*
+(Cloudflare's Durab...) Tj
+T*
+() Tj
+T*
+(5. Grok 5 and River-1-Base) Tj
+T*
+(Source: Simon Willison's Weblog | Published: 2026-12-31T23:33:36+00:00) Tj
+T*
+(Link: https://simonwillison.net/2026/Dec/31/grok-5-river-1/) Tj
+T*
+(It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super) Tj
+T*
+(Intelligence \(they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4616 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(- the name switched in their Terms of Service on October 12th \) just announced Grok 5 . Their) Tj
+T*
+(internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok) Tj
+T*
+(5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon ,) Tj
+T*
+(just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than) Tj
+T*
+(SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we) Tj
+T*
+(usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer) Tj
+T*
+(model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack,) Tj
+T*
+(trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage) Tj
+T*
+(during training: We also substantially improved hardware utilization during training. Each) Tj
+T*
+(GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close) Tj
+T*
+(to its rated maximum as possible. During Grok 5?s training, the median ra...) Tj
+T*
+() Tj
+T*
+(6. ? The Ten Badge Commandments) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-31T20:25:47Z) Tj
+T*
+(Link: https://daringfireball.net/2026/12/the_ten_badge_commandments) Tj
+T*
+(I have no idea what the badge indicated. I have no idea what it counted. There was no such) Tj
+T*
+(badge on any of my other devices. I found no way to make it go away. I tried to find a way to) Tj
+T*
+(make it go away every day. It made me angry every single fucking morning.) Tj
+T*
+() Tj
+T*
+(7. Kieran Healy: ?Cars and Income in New York City?) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-31T14:02:54Z) Tj
+T*
+(Link: https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) Tj
+T*
+(Come for the elucidating data visualization, stay for lines like this: You can immediately see) Tj
+T*
+(that New York City as a whole is quite different from much of the rest of the country. Almost a) Tj
+T*
+(third of very well-off people don?t have a car. Staten Island is much more comparable to the) Tj
+T*
+(rest of the U.S. in this respect, which is of course why it should be part of New Jersey. ?) Tj
+T*
+() Tj
+T*
+(8. David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens) Tj
+T*
+(Out of Millions) Tj
+T*
+(Source: Daring Fireball | Published: 2026-12-30T16:55:03Z) Tj
+T*
+(Link: https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-carabal) Tj
+T*
+(lo?ref=cupofcoffeenews.com) Tj
+T*
+(Gus Garcia-Roberts, reporting for ProPublica: David Ortiz, the retired baseball great, has made) Tj
+T*
+(millions in a business partnership with a notorious moneylender in his native Dominican) Tj
+T*
+(Republic accused of schemes that financially devastated young players. But the former Red Sox) Tj
+T*
+(slugger insisted in a recent interview that he had no idea his ?compadre? Santo Caraballo was) Tj
+T*
+(using Ortiz?s celebrity to ensnare impoverished teenage prospects and their families in) Tj
+T*
+(predatory deals. [...] In September, ProPublica reported on how Caraballo ingratiated himself) Tj
+T*
+(with the families of top teenage prospects and offered them loans with interest rates of 150%) Tj
+T*
+(annually or sometimes more, siphoning away large shares of the bonuses they earned when they) Tj
+T*
+(were signed by Major League Baseball teams. Key to Caraballo?s success was the stature of) Tj
+T*
+(Ortiz, a national hero. In a brief conversation before the initial story published, Caraballo) Tj
+T*
+(told me his business was not ?that lucrative,? and that the risk in loaning money to families) Tj
+T*
+(is that ?you never know if it will succeed or not because if the player doesn?t get signed, you) Tj
+T*
+(don?t get paid.? The story focused on one young player, Belfi Rivera, a top outfield...) Tj
+T*
+() Tj
+T*
+(9. My 2026 Web Traffic) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Fri, 01 Jan 2027) Tj
+T*
+(00:00:01 GMT) Tj
+T*
+(Link: https://idiallo.com/blog/my-2026-web-traffic) Tj
+T*
+(In 2026 I've written 101 blog posts and 38 daily posts. In my defense, I've renamed the daily) Tj
+T*
+(posts to "byte-size" and stated "daily as in some days I write." On the 101 blog posts that I) Tj
+T*
+(track, I've received 1,087,365 page views which is a third of what I received in 2025.) Tj
+T*
+(\(2,816,357\) Yet, I received more web traffic in 2026 than in 2025. Let me explain. In 2025, the) Tj
+T*
+(total web traffic was 9,158,823. In 2026, the total was 18,703,423. That's a little more than) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4889 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(double. WHile individual blog posts get less traffic, there have been 3 places where traffic) Tj
+T*
+(has drastically increased. RSS, which has seen an explosion, and AI bot summaries. Oh and) Tj
+T*
+(Mastodon! Views, 7 Days Moving Average, Accumulated, RSS In the image above, you can see that) Tj
+T*
+(something happened in February. I call that the Karpathy effect. Andrej Karpathy added my blog) Tj
+T*
+(in his must read tech blog and all of the sudden I was part of every RSS reader recommended) Tj
+T*
+(blog. While this is all fantastic, I've slowed down my blog post throughput compared to last) Tj
+T*
+(year. In 2025, I had written 177 Block posts and 24 byte size ones. I had so much more time on) Tj
+T*
+(my hands. This year, I'm running a side business in addition to my daily job, so I...) Tj
+T*
+() Tj
+T*
+(10. You Were Never Getting That Job) Tj
+T*
+(Source: Software and Tech stories from an Insider - iDiallo.com | Published: Thu, 31 Dec 2026) Tj
+T*
+(23:08:01 GMT) Tj
+T*
+(Link: https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job) Tj
+T*
+(Let?s talk about the law. Or rather, the policy. There?s a rule I?ve heard talked about a lot,) Tj
+T*
+(and it?s part of what puts us in the job situation we?re in now. I don?t really know what the) Tj
+T*
+(law is, but here?s what I know about it. The job posted on LinkedIn is never actually open.) Tj
+T*
+(We?re not even looking for a candidate. We post it because of a law or a policy. Let?s just) Tj
+T*
+(call it a policy. This policy states that if an employee is being promoted internally to a new) Tj
+T*
+(position, the position must first be presented externally to the wider public. Only if no) Tj
+T*
+(viable candidate is found externally should the employee get the job, or at least the employee) Tj
+T*
+(must compete with the wider public for the same position. That?s the policy. But the reality is) Tj
+T*
+(that the job already belongs to the employee. We?re just going to make a play of it, a) Tj
+T*
+(ceremony. We create a job post, post it on LinkedIn and other places where job posts are) Tj
+T*
+(shared, and then we get some resumes and see some candidates. Maybe some are interesting, maybe) Tj
+T*
+(some even get interviews, but we have no intention of giving them the job. They?re never going) Tj
+T*
+(to get it. For them, they?ll think, ?Maybe I didn?t write my resume right. Maybe th...) Tj
+T*
+() Tj
+T*
+(11. Moral mazes in big tech companies) Tj
+T*
+(Source: seangoedecke.com RSS feed | Published: Fri, 01 Jan 2027 00:00:00 GMT) Tj
+T*
+(Link: https://seangoedecke.com/moral-mazes/) Tj
+T*
+(Robert Jackall?s book Moral Mazes is an attempt to describe how large companies actually work:) Tj
+T*
+(the incentives and dynamics that cause managers to act, and the psychological effect that has) Tj
+T*
+(on the people who work for those companies. That should sound familiar to readers of this blog.) Tj
+T*
+(There?s a reason for that! Moral Mazes is, by far, the book that has had the most influence on) Tj
+T*
+(my public writing. Seeing the world as it is To a reader in 2027, it can seem like Moral Mazes) Tj
+T*
+(has nothing to do with modern tech companies at all. Jackall wrote about 80s megacorps like Dow) Tj
+T*
+(Chemical and Ford, which were built around managing physical factories. Tech companies are very) Tj
+T*
+(different in both structure and culture. Why, then, should tech workers care about this book?) Tj
+T*
+(Jackall wrote it largely out of disgust for the emerging field of ?business ethics?, which was) Tj
+T*
+(an attempt to derive from first principles how companies ought to behave. Instead, Jackall) Tj
+T*
+(thought that people should 1 study the mechanisms that determine how companies do behave, and) Tj
+T*
+(work backwards from there. He described his project as ?an interpretive sociological account of) Tj
+T*
+(how managers think the world works?. The enduring value of Mor...) Tj
+T*
+() Tj
+T*
+(12. Notes from December 2026) Tj
+T*
+(Source: Evan Hahn | Published: Thu, 31 Dec 2026 06:00:00 +0000) Tj
+T*
+(Link: https://evanhahn.com/notes-from-december-2026/) Tj
+T*
+(Another year in the books. If you?re here, congratulations! You made it. Goodies from me this) Tj
+T*
+(month Everyone says that JavaScript has nothing to do with Java. But when you look at the two) Tj
+T*
+(languages, they?re actually pretty similar! I performed the forbidden comparison in ?Java and) Tj
+T*
+(JavaScript are similar, actually? . I released version 9 of Helmet.js , my Node security) Tj
+T*
+(module, which topped 687 million downloads this year. At Ghost, where I work, we released a new) Tj
+T*
+(automations trigger to support lead magnets . ?Prime Slime? was my submission to issue #17 of) Tj
+T*
+(the online Taper zine . I also penned a few articles at Zelda Dungeon like every month,) Tj
+T*
+(including a couple of blurbs in our yearly ?Best Zelda Ever? feature . Finally, I redesigned) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4098 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(the visuals of this website. Hopefully, it?s now a bit cleaner with a tiny bit more personality) Tj
+T*
+(\(though it?s still pretty sterile because I am not a designer\). Goodies from the internet) Tj
+T*
+(?String operations are evil? could not be more accurate. Nic Barker : ?changing the design so) Tj
+T*
+(that you don?t even have to solve a hard problem in the first place is the core of what) Tj
+T*
+(engineering is.? Bookmarked ?The Tech Stack for My First Book? if the authoring bug ever...) Tj
+T*
+() Tj
+T*
+(13. Upgrading an old TV to Bluetooth with the ES-BT30 ?????) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Thu, 31 Dec 2026 12:34:18 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/) Tj
+T*
+(Problem: My gym TV doesn't have Bluetooth. Solution: A £14 dongle! This is the Essager ES-BT30) Tj
+T*
+(- a tiny dongle to upgrade just about any device to Bluetooth. Turn your dumb home devices into) Tj
+T*
+(smarter home devices. It'll work on anything which has a headphone socket. It's pretty simple) Tj
+T*
+(to use - plug the 3.5mm jack into your TV's headphone socket. Plug the \(included\) USB-A to C) Tj
+T*
+(cable into the ?) Tj
+T*
+() Tj
+T*
+(14. Why can't you buy eBooks with National Book Tokens?) Tj
+T*
+(Source: Terence Eden?s Blog | Published: Wed, 30 Dec 2026 12:34:56 +0000) Tj
+T*
+(Link: https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/) Tj
+T*
+(National Book Tokens are the sort of gift I loved receiving as a kid. All the joy of a new book) Tj
+T*
+(without any of the fusty Êsthetic tastes from older relatives. Today, they're pointless. I) Tj
+T*
+(looked round loads of book shops to see where I could buy eBooks using Book Tokens, but came up) Tj
+T*
+(empty handed. The two closest are XigXag who sell audio-books some of which have an "x-book" -) Tj
+T*
+(which is a ?) Tj
+T*
+() Tj
+T*
+(15. The Federal Government Should Do Cost-Benefit Analysis of Building Codes) Tj
+T*
+(Source: Construction Physics | Published: Thu, 31 Dec 2026 13:02:34 GMT) Tj
+T*
+(Link: https://www.construction-physics.com/p/the-federal-government-should-do) Tj
+T*
+(In 2024, the National Highway Traffic Safety Administration \(NHTSA\) issued a new rule that) Tj
+T*
+(requires light vehicles \(like passenger cars and vans\) to have automatic emergency braking) Tj
+T*
+(systems, which use sensors to detect if a crash is imminent and automatically hit the brakes.) Tj
+T*
+() Tj
+T*
+(16. Books I Enjoyed In 2026H2) Tj
+T*
+(Source: Fernando Borretti | Published: Fri, 01 Jan 2027 00:00:00 +0000) Tj
+T*
+(Link: https://borretti.me/article/books-i-enjoyed-in-2026h2) Tj
+T*
+(A list.) Tj
+T*
+() Tj
+T*
+(17. Summary of reading: October - December 2026) Tj
+T*
+(Source: Eli Bendersky's website | Published: 2026-12-31T17:06:00-08:00) Tj
+T*
+(Link: https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/) Tj
+T*
+("Ignition!: An Informal History of Liquid Rocket Propellants" by John D. Clark - a classical) Tj
+T*
+(account of liquid rocket propellant development from pre-WWII days until the early 1960s. The) Tj
+T*
+(book is extremely dense - almost textbook-level at times - and at the same time flowing and) Tj
+T*
+(humorous. I'd guess this should be required ?) Tj
+T*
+() Tj
+T*
+(18. Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains) Tj
+T*
+(Source: Troy Hunt | Published: Thu, 31 Dec 2026 15:44:51 GMT) Tj
+T*
+(Link: https://www.troyhunt.com/weekly-update-536/) Tj
+T*
+(We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since) Tj
+T*
+(recording this video, there have been some gobsmackingly bad incidents, and I'll try and get) Tj
+T*
+(one more video out from this end of the world with Scott so he can share the worst) Tj
+T*
+() Tj
+T*
+(19. How software development lost its way, and how we can continue to make serious) Tj
+T*
+(software) Tj
+T*
+(Source: Bert Hubert's writings | Published: Thu, 31 Dec 2026 16:45:00 +0200) Tj
+T*
+(Link: https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-con) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 596 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+36 806 Td
+(tinue-with-serious-software/) Tj
+T*
+(As I write this, I am in a state of mourning. The world of serious software development had) Tj
+T*
+(been declining for a long time now, but now it is near death. People are leaving our world in) Tj
+T*
+(droves for agentic pastures new. Pastures which I think can?t in the foreseeable future be) Tj
+T*
+(recognized as serious software development. Unabridged audio version of this article \(narrated) Tj
+T*
+(by me\) Here is the short version, but do read the whole thing for nuance and supporting) Tj
+T*
+(references:) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000217 00000 n 
+0000004454 00000 n 
+0000004580 00000 n 
+0000009248 00000 n 
+0000009374 00000 n 
+0000014315 00000 n 
+0000014441 00000 n 
+0000018592 00000 n 
+0000018720 00000 n 
+0000019368 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+19496
+%%EOF
